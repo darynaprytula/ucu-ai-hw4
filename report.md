@@ -31,8 +31,16 @@ date: 2026-12-13
 
 ### Run instructions
 
-Для відтворення результатів потрібно створити папку `data/raw/` і завантажити в неї з Kaggle файли `train.csv`, `test.csv` і `sample_submission.csv`, встановити залежності командою `pip install -r requirements.txt` та послідовно запустити ноутбуки від `data_preprocessing` до `final_model`. Усі генерації вже збережені в папці `results/`, тому ноутбуки їх лише зчитують і повторна генерація не потрібна.
-Для розв’язання нових задач достатньо створити модель `Model('gemma', adapter='darynaprytula/gemma-multiskill')` і викликати `run_model` з `student_prompt`, адаптер завантажиться з Hugging Face автоматично.
+Для відтворення результатів:
+- створити папку `data/raw/` і завантажити в неї з Kaggle файли `train.csv`, `test.csv` і `sample_submission.csv`
+- встановити залежності командою `pip install -r requirements.txt`
+- послідовно запустити ноутбуки від `data_preprocessing` до `final_model` 
+
+Усі генерації вже збережені в папці `results/`, тому ноутбуки їх лише зчитують і повторна генерація не потрібна.
+
+Для розв’язання нових задач:
+- створити модель `Model('gemma', adapter='darynaprytula/gemma-multiskill')`
+- викликати `run_model` з `student_prompt` (адаптер завантажиться з Hugging Face автоматично)
 
 ### Tables
 
