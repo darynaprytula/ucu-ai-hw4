@@ -23,6 +23,8 @@ This is a one-time step. GitHub does not copy it to your repository.
 
 Until you do this, every deploy fails with the error "GitHub Pages is not set up".
 
+<!-- redeploy github pages -->
+
 ## Local preview
 
 ```bash
