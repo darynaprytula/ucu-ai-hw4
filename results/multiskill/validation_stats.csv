@@ -1,0 +1,6 @@
+run,no_answer,hit_token_limit,mean_tokens,with_calculator,calculator_calls
+thinking-distill,0,0,28.2,,
+multiskill e1,0,0,34.7,,
+multiskill e1 + calc,1,0,39.8,285.0,368.0
+multiskill e2,0,0,37.4,,
+multiskill e2 + calc,0,0,44.6,283.0,370.0

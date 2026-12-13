@@ -1,0 +1,4 @@
+model,run,accuracy,no_answer,vs thinking-distill,p_value
+Gemma,thinking-distill,0.9413793103448276,1,—,
+Gemma,multiskill e2,0.9586206896551724,1,+13 / −8,0.38331031799316406
+Gemma,multiskill e2 + calc,0.9862068965517241,0,+17 / −4,0.007197380065917969

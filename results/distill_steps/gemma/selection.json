@@ -1,0 +1,9 @@
+{
+  "dev_accuracy": {
+    "1": 0.8852459016393442,
+    "2": 0.9098360655737705,
+    "3": 0.9262295081967213
+  },
+  "chosen_epoch": 3,
+  "rule": "highest dev accuracy, ties: earlier epoch"
+}

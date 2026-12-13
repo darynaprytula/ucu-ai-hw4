@@ -1,0 +1,2771 @@
+id,prompt_sha256,raw_output,thinking_tokens,generated_tokens,thinking_closed,hit_token_limit,prediction,status
+001d8c,8ce80f781897e21a7a7da767c5d1548c5b11f86cf04c8587ef66dfdb20781cd5,"154 ÷ 11 = 14  
+Відповідь: 14",1152,1178,True,False,14,accepted
+001ddf,7685b8e296272bf29ab77ba68d8a23b92f2e2b094c218f16f185b6a2fa5eb778,,0,2048,False,True,,thinking_unclosed
+0072d7,59bbb550821f278ab7fef77c354be1db066abf505771566099a0f923cffc233d,"6 * 18 = 108  
+108 - 33 = 75  
+Відповідь: 75",1201,1237,True,False,75,accepted
+007edc,6ba6f509d6062b98e8f83ffd57ba09935cd4c7079333bc508d7c70f926cded6c,"180 = 1 × 160 + 20  
+160 = 8 × 20 + 0  
+Відповідь: 20",1866,1909,True,False,20,accepted
+008297,58c3c8540ccdf25ab07111280e468e478e529276ca3ffd5ade44ed4e6da21f3c,"34812 : 6 = 5802
+Відповідь: 5802",229,259,True,False,5802,accepted
+009235,c54e08636db81939ef841076e035232c088a4d2d701aae30b54467c97d8e90c7,,0,2048,False,True,,thinking_unclosed
+015c1d,d9a6a4b517f71e28437ab6ae9952f663d1d990ac2b57b0e30966ce76114a800e,"85 × 17 = 85 × (10 + 7) = 850 + 595 = 1445  
+Відповідь: 1445",425,475,True,False,1445,accepted
+01c8cc,6abe3687ce49c64d90cfbe81d0a275f542edbbf4076dcc2f8a7ed65a9923f132,"22 : x = 2  
+x = 22 : 2  
+x = 11  
+
+Відповідь: 11",452,488,True,False,11,accepted
+01efc2,0905e62f5a577368765e38a6267a243c7786676dcc66c34da3400614ed155c49,"16,64 - 6,10 = 10,54  
+Відповідь: 10,54",1063,1098,True,False,10.54,accepted
+01f316,3eea86513d40d6df1c9e21900c1774e5e1658d12e8321d3bd2b8bd9e5fffe65d,"23 * 11 = 253  
+Відповідь: 253",321,347,True,False,253,accepted
+020f76,e66cf4f9f75e1a715265096d040bc2181e7b6effbd144f825b78a3b183139f6f,"5% від ціни = 3 грн  
+0.05 * x = 3  
+x = 3 / 0.05  
+Відповідь: 60",252,299,True,False,60,accepted
+026b3d,af74b73c7903eb0fef6edd20c407024a2db552e40827a9758ecde3628bc398fb,"24018 : 3 = 8006
+Відповідь: 8006",1881,1911,True,False,8006,accepted
+02b123,2f543310f30da1b34b3d5f0f622bf8ee595aaaf443a52c9de4f696c4e184cac2,"85 - 10 × 8 = 85 - 80 = 5.0  
+Відповідь: 5.0",1701,1738,True,False,5,accepted
+02c038,bcb0571c7863eecd3a46a7f238786f9ffb9a3bbfbdd205c53a768384905f557b,,0,2048,False,True,,thinking_unclosed
+02cfd0,208749f91093442fa67c8af2fb1b56524cc4adbb02d1c4c61d80276efc7f36b8,,0,2048,False,True,,thinking_unclosed
+02df98,a3a9c46c6c24682ede34bed3ca3c2d356f39cff90f4ca6fd6916e46778b4b3e1,,0,2048,False,True,,thinking_unclosed
+02e697,2269b76f190de3a8c5243d811f31e96a1c1285ed27b14aeb4c1ab26d7f13d08a,,0,2048,False,True,,thinking_unclosed
+02eaa9,95ea099addc4aac78969ddfd1ca4dd694ff1490214be874e5a7d9e60110a1165,"98 - 8 × 6 = 98 - 48 = 50  
+Відповідь: 50",165,199,True,False,50,accepted
+02f5cd,791bcb5d8641e47278f3a2b02794fc6422fc2973fa619fdf4a0f663fa3f18869,"7 * 60 = 420.0  
+Відповідь: 420.0",1729,1758,True,False,420,accepted
+0374b6,f3cf66005c30ded2572484fd8fcc1537c5eb8e532401dac76b499ee3ecdde628,"988 → 8 (парне)  
+839 → 9 (непарне)  
+741 → 1 (непарне)  
+987 → 7 (непарне)  
+321 → 1 (непарне)  
+371 → 1 (непарне)  
+931 → 1 (непарне)  
+515 → 5 (непарне)  
+
+Відповідь: 1",515,629,True,False,1,accepted
+037ed9,1cf7fbb30374ff5c41a90c2bd3e537acedea8002b112faa149ae1e2c6b58df90,"96 / 16 = 6.0  
+Відповідь: 6.0",1638,1664,True,False,6,accepted
+038d04,e5ee18d98ab71908451bfd0fec91ab98f022effb7d4eb3fbefbbb42051a2d794,"543 - 284 = 259  
+Відповідь: 259",658,686,True,False,259,accepted
+03b2eb,3fd594f1ad859cf0e719006d44965e8dc8df46ad4d522d8e13af81bfc16e6e40,"18 = 2 × 3²  
+81 = 3⁴  
+НСК = 2¹ × 3⁴ = 2 × 81 = 162  
+Відповідь: 162",1070,1127,True,False,162,accepted
+03b661,b5bb397b6c63198253888a7a40ee1e42881e13489aed4f366035cf616efcb55f,"35 + 36 + 28 = 99  
+99 / 3 = 33.0  
+Відповідь: 33.0",1256,1298,True,False,33,accepted
+03f338,959569464ca2d80dd78ffec3680e2ea6c6bc8237c9bbb8c0b3bd5a9e8f180906,"672 - 159 = 513  
+Відповідь: 513",533,561,True,False,513,accepted
+041279,2716fd7f2af0ccdb03c32984d6234de5e8f0f2092d3e77e621998b32fa5c837e,"37 + 32 + 36 = 105  
+105 / 3 = 35.0  
+Відповідь: 35.0",225,269,True,False,35,accepted
+048184,c48de0fd717dd953582968eab95f55fe1341a8e5cee99340f678b1f6c3b0275a,"314 + 151 = 465  
+465 - 379 = 86  
+Відповідь: 86",349,389,True,False,86,accepted
+04841e,b4efb94245070fe35dd160d62f79c7be6949a4267927efa128882b72a0792deb,"36 ÷ 6 = 6  
+162 ÷ 6 = 27  
+6 ÷ 3 = 2  
+27 ÷ 3 = 9  
+Відповідь: 2",482,535,True,False,2,accepted
+048704,dfa4dc19b091914abe3af3078e9f921e8708e41d372ca5dc609459ad2df498cf,,0,2048,False,True,,thinking_unclosed
+04c641,7e5d19c12b8c363a71c041bbf0548210bae28204ec848a34e71aadc76ab48cea,,0,2048,False,True,,thinking_unclosed
+0508c3,38c0a9cae52cfcb346d0dad57058a6d28efebf626cb77ddd6c844b64d5e353f4,"84 ÷ 12 = 7  
+108 ÷ 12 = 9  
+Відповідь: 9",517,552,True,False,9,accepted
+0531b3,ae2c30e4c19de19880fe8db7a0e6ef81570d6f0d293ba7180f2d66355efdcd14,"127 ÷ 9 = 14 з остачею 1  
+Відповідь: 14",346,378,True,False,14,accepted
+053d82,6d6938f732061c66d3467075ba504711a18575dcc14dfd42779c5fd2b2ddd74c,"7,9 + 2,3 = 10,2  
+Відповідь: 10,2",570,600,True,False,10.2,accepted
+056116,5fffe1484f4af70ef90ca017f4bfbc9e0eb5599b6c861c77ed0b715b63e54ade,"34 ÷ 7 = 4 ост. 6  
+Відповідь: 6",344,370,True,False,6,accepted
+056b1e,09c5f18134a2a1c4a090617a1dd4a1772e8d1776b9bd2397d739922d27f320e9,"5 * 18 = 90.0  
+Відповідь: 90.0",1625,1652,True,False,90,accepted
+059f96,ad6dbccaea41221768b0898027ceae3586027bde1e04f7a9c9ded25f817dc8b2,"23 → 20.0  
+Відповідь: 20.0",2007,2031,True,False,20,accepted
+0668d6,da00ac25c80219d12dc902b4b6474356dced13a758d27600bfc8f6217f83d647,"12 * 23 = 276  
+276 + 39 = 315  
+Відповідь: 315",385,424,True,False,315,accepted
+068c8f,dc50b435f057c6e0a1332a27927046ded9bcbf3c0c8b854af450f13419fa5955,"7,9 + 9,4 = 17,3  
+Відповідь: 17,3",382,412,True,False,17.3,accepted
+074668,8e28a1f9dd1b2f7e4551e7e0d6dc75e4e46da2fdcda90766d8aaed4414a355fe,,0,2048,False,True,,thinking_unclosed
+0747fe,239a621856424d127d10de56cf2c4a538c238afdcf8305d7631de672fdb6d48f,"x : 3 = 30  
+x = 30 * 3  
+x = 90  
+
+Відповідь: 90",197,234,True,False,90,accepted
+07758d,58300019958c579c23a91ddc5ead83a48ed74629abe05fa1286d0f1bb3c89ff1,"938 → 8 (парне)  
+307 → 7 (непарне)  
+817 → 7 (непарне)  
+223 → 3 (непарне)  
+901 → 1 (непарне)  
+883 → 3 (непарне)  
+157 → 7 (непарне)  
+437 → 7 (непарне)  
+
+Відповідь: 1",659,773,True,False,1,accepted
+078a02,35a10d1b86779d91b1d357aa071d3050817f9aed36c3ebd9e23bb4f827211937,"13 * 10 + 9 = 130 + 9 = 139
+Відповідь: 139",1635,1672,True,False,139,accepted
+07d7ba,95e24f773c81e6b5daa2c39d5f63cac8584f9e9f7a3425a9fe4d8b2d3b5b3aec,"994 : 2 = 497  
+836 : 2 = 418  
+508 : 2 = 254  
+770 : 2 = 385  
+
+Відповідь: 4",764,824,True,False,4,accepted
+0868aa,f2801e349cc08ffa499f6fdc68714aaee4df5e74a64677da9f0279af1f5e6d04,"12 * 21 = 252  
+252 - 125 = 127  
+Відповідь: 127",448,488,True,False,127,accepted
+08b6f7,56030e8762ac61ea24ece6214a177b59b3a914ecdd4cf61b28cc2f89674d6a56,"427 → 400  
+Відповідь: 400",509,532,True,False,400,accepted
+08d68e,fff82f04b9e64e3b29a6121ab98fd4b9b0140a3e2a1e5b129559e02133cea8dd,"17,19 - 15,1 = 2,09  
+Відповідь: 2,09",1371,1404,True,False,2.09,accepted
+090f28,76eeca7d9f04fd2929a46f14bb7be0067cff832b2eb24abfffd592dd0d257389,"4 * 10 + 2 = 42.0  
+Відповідь: 42.0",1764,1794,True,False,42,accepted
+094017,b605ec91152339d18a08d5edda5273cece5a696ff87a23545c5a1382ff558423,"27 ÷ 9 = 3  
+36 ÷ 9 = 4  
+Відповідь: 3",617,649,True,False,3,accepted
+0941e6,e20553a5ce954e32681ef7dcf137a7b002a74398374e7ec9f68397f91eeac715,"376 → 3+7+6=16  
+513 → 5+1+3=9  
+436 → 4+3+6=13  
+788 → 7+8+8=23  
+585 → 5+8+5=18  
+504 → 5+0+4=9  
+861 → 8+6+1=15  
+525 → 5+2+5=12  
+
+Відповідь: 3",769,891,True,False,3,accepted
+09839e,0b6d00ed6f1fe539f1afe28b6841852410dfaa3cafded85cced55753fbc48c56,"400 * 0.05 = 20.0  
+Відповідь: 20.0",1507,1538,True,False,20,accepted
+0989c8,a4bf788e6c92df0a29e7e42476216a9d3d6be4f8fff67a01743383a8aeaaea3d,"34 + 36 + 28 + 22 = 120
+120 / 4 = 30.0
+Відповідь: 30.0",1976,2024,True,False,30,accepted
+099630,b2b77b216623170a183791d39e80747a8edfc20fef200d763e01131a191a29d5,"116: 1+1+6=8  
+549: 5+4+9=18  
+148: 1+4+8=13  
+514: 5+1+4=10  
+519: 5+1+9=15  
+846: 8+4+6=18  
+927: 9+2+7=18  
+859: 8+5+9=22  
+
+Відповідь: 3",805,928,True,False,3,accepted
+0a1ce6,254054646ac347345b7324778917c8c78cae2683a011a40c7d3ce4c72a17d5e6,"150 / 2 = 75.0  
+Відповідь: 75.0",412,440,True,False,75,accepted
+0ac55c,46c88b97479557bb903bcd0a92dc38b97b509aad87e6ca69556657885e47d283,"120 ÷ 24 = 5  
+Відповідь: 5",537,561,True,False,5,accepted
+0ae1a6,53850a162dfc0959806227a6e72731dd62a4b4da6c3d5aef274312b690b63ef2,"20 * 1000 = 20000.0  
+Відповідь: 20000.0",1777,1813,True,False,20000,accepted
+0afc8d,99ecba98ed1ff0cc41414679ddd2356083c8dae9cec2daad396edcb073bde9e4,"450 - 37 = 413.0  
+Відповідь: 413.0",1737,1768,True,False,413,accepted
+0b62fb,bdaa2a2983461205ebe535fa578b8d7711775c50528e3e2fab970821aabc6963,,0,2048,False,True,,thinking_unclosed
+0b6ec6,538a1a72f1daa816cb44a09164c340ce8777fef01a267a5b510cc4d4f9e2c65d,"1,7 + 8,3 = 10.0  
+Відповідь: 10.0",1578,1608,True,False,10,accepted
+0b7db2,cb20b100f4ef34337c425c8c4d4b5a6f52304c1e704789ef45cff33ad62d3ee5,"9 * 7 = 63.0
+Відповідь: 63.0",1991,2017,True,False,63,accepted
+0c1f82,eced4baaa11992ecfc8ece004993ae63d1fc233f1cc348745cff21eda1b74464,"6*6=36.0
+Відповідь: 36.0",1059,1083,True,False,36,accepted
+0c54f1,e2c100704b4a0b1bf4db0724e3bdb5eb2107518d623b93e6123ff8d7119e0270,"НСД(63, 99) = 9  
+Відповідь: 9",444,471,True,False,9,accepted
+0c5603,b447f8bd9c1a9ca0b2a98f241e4d02d8774f2e06b32132c997e84f0959237083,"9,4 + 9,8 = 19,2  
+Відповідь: 19,2",799,829,True,False,19.2,accepted
+0c83e7,549624cfb5838250a83b8fa258b031285c1c75c406cc1196f7afaf14de45426b,,0,2048,False,True,,thinking_unclosed
+0d15bb,5db08980953ec7837ab980ef2dcaeae08b10166580ccf245e81f6d8e08db8d55,"858839 → 858800 + 39 → 39 ≥ 50 → +100 → 858900  
+Відповідь: 858900",1633,1690,True,False,858900,wrong_answer
+0d2acb,81dfbe56c5ad09484df1a56f1c1ff9e084ee0f218d063089c19918d3bbea3e78,"32 / 4 = 8.0
+Відповідь: 8.0",1830,1855,True,False,8,accepted
+0d621a,cd1e766f931b9ab2d74e26d2ebf95db5e450b5325715874ae643aff52116655a,,0,2048,False,True,,thinking_unclosed
+0da006,632aa64615c10b5db07228e251188c8bf2bcc5177ba537deb23a5c616675612e,"94 ÷ 6 = 15 остача 4  
+6 × 15 = 90  
+94 - 90 = 4  
+Відповідь: 4",1406,1454,True,False,4,accepted
+0ddf3e,83b91fcdf9a7014c6dbdc2b7e5b5ea1b9850f3bc40967c9012a5f73d129fa5dc,"19 × 4 = 76  
+29 + 76 = 105  
+Відповідь: 105",319,355,True,False,105,accepted
+0dea93,6cb86c154da502a2030de9dc48e4f56f2a4b69ba78ffa627d514cb9ef0624331,,0,2048,False,True,,thinking_unclosed
+0dfc87,a0bf3fa5eb09da6639330c7a226e229b3d873c3895cd96943a34d743bd651a49,"12 * 12 = 144  
+144 * 12 = 1728  
+Відповідь: 1728",987,1028,True,False,1728,accepted
+0e1ee3,f4f64f476d35dcfdcf4c55400399119ebaae0fb4dc7febae483c8fbc239de715,"x = 209 / 11  
+x = 19  
+
+Відповідь: 19",226,256,True,False,19,accepted
+0ee42d,8bacdf11372641737d9e51fc013882f781b05533761bd2daefc7ed83454e9662,"16,11 - 5,4 = 16,11 - 5,40 = 10,71  
+Відповідь: 10,71",1915,1962,True,False,10.71,accepted
+0fb41b,6cf21dc34a07862170a665116d36678d2a966ef177c65409a3d8f969a857f17a,"40 : 70 = 1 (решта 30)  
+70 : 40 = 1 (решта 30)  
+40 : 30 = 1 (решта 10)  
+30 : 10 = 3 (решта 0)  
+Відповідь: 10",426,506,True,False,10,arithmetic_mismatch
+1018d7,26aeba1685285c34ab682b683a5761370f454103c90700d0faa4b0d3d0278e98,"717 - 699 = 18
+Відповідь: 18",1652,1678,True,False,18,accepted
+1075a5,07da0056313b122c3279e883d7294e7dced8b664ee1ff725187703495ba86457,"5,4 + 4,8 = 10,2  
+Відповідь: 10,2",300,330,True,False,10.2,accepted
+108175,4022bb56a5b6b12f3500c9d1cf2b5abb5753443856bc171b7027e897b25a3721,"3000 / 1000 = 3.0  
+Відповідь: 3.0",735,765,True,False,3,accepted
+10d38f,6636de1f5f90917dc078642bc762e3ade6fec3ec4c4f51fd2c52a28e532bfdb1,"6 * 8 = 48  
+48 + 2 = 50.0  
+Відповідь: 50.0",1027,1063,True,False,50,accepted
+10f6c7,174eba39cf493bddec7849800b42fc0f9585625fb2090f9e8d0c41152a5ceb20,,0,2048,False,True,,thinking_unclosed
+10fa5b,0178d0b5b0e1e7de573f7cd02efbc644457796ccce90a91580faedb16e2ac70c,,0,2048,False,True,,thinking_unclosed
+111aad,f0b5311d303de9c2240689e0b3465477cb3903b5f150f6e0b41e11beaf465033,"45 = 3² × 5  
+25 = 5²  
+НСК = 3² × 5² = 9 × 25 = 225  
+Відповідь: 225",438,493,True,False,225,accepted
+114a6d,5a3dde0a0bf672c21f0f232bb3b481dc8305c248cf9fef6f7d4566de9db283a1,"40 : 10 = 4  
+Відповідь: 4",491,513,True,False,4,accepted
+116487,916522bcf6b6f4f8a86f3f8f0c2154bffc463af7b6edf4376aa69a9aaa4f2cb0,"x = 202 + 143  
+x = 345  
+Відповідь: 345",221,254,True,False,345,accepted
+117943,fee3c73e65ee395bb270a1ecee2c1c3a0266c935b270b5cdf2561e84ed2780ed,"768/2=384  
+240/2=120  
+426/2=213  
+620/2=310  
+572/2=286  
+Відповідь: 5.0",1907,1971,True,False,5,accepted
+119581,c8aa110a720c21cee262e622a9babfb564305b38b2037858155b023a88a8c394,"48 = 36 × 1 + 12  
+36 = 12 × 3 + 0  
+Відповідь: 12",898,938,True,False,12,accepted
+11af52,ba26c79b55bc73fdafc5c70957e7738be4799deb6960a68ce9094bfce390c47c,"13000 / 1000 = 13.0  
+Відповідь: 13.0",1861,1894,True,False,13,accepted
+11c1b8,21408a905182a8a3c73546d1f3f20f3345d4cc86c0c66207f80b8acae085a5f1,"67 ÷ 9 = 7 з остачею 4  
+Відповідь: 4/9",1583,1614,True,False,4/9,accepted
+11cb84,459aa2acb751ae6f99c39b54da99255a412542716af65c40bef823c28fb3f7bd,"360 : 12 = 30
+Відповідь: 30",812,837,True,False,30,accepted
+11fbec,9d93e80b2cd77186c6d55f89cd3b17c1dfcb6b46779fff5aca6e5b2b2147423c,,0,2048,False,True,,thinking_unclosed
+121abb,0537c03c015ebbf583bf45fe15fca36e114c41f7c55dceb817928e47ef0a8c7b,"3900 / 100 = 39  
+Відповідь: 39",387,414,True,False,39,accepted
+122fe7,73aa3b1d055f65dd355b83e746791aabeafce66fac8c2dc75bc7297b999a369e,"475 - 260 = 215  
+215 - 160 = 55  
+Відповідь: 55",1317,1357,True,False,55,accepted
+126337,79758fe9b0f56938926674b6aeebc4f200def48e8cde5ccc47bb2051057c7534,"63 = 3² × 7  
+27 = 3³  
+НСК = 3³ × 7 = 27 × 7 = 189  
+Відповідь: 189",555,609,True,False,189,accepted
+1295fb,ad09b5955df3410a4768a386dda886c4f66577b8b48a99f30df7eec27b1f5d7f,"16 * 7 = 112  
+112 + 3 = 115  
+Відповідь: 115",288,325,True,False,115,accepted
+12a292,399ad2e2d12d5ffea0725715d16daa50c45a8b992d32d8f982ab450ee588174c,"52000 / 1000 = 52.0  
+Відповідь: 52.0",1150,1183,True,False,52,accepted
+12b8b8,3169cfab4a558cda9414efe887f8b181c8851332a6c511197b0979147817ece4,"54012 : 6 = 9002  
+Відповідь: 9002",459,489,True,False,9002,accepted
+12c1ad,8de6fbc22146a75cf4daf850f1768e50ee0495b71f0d13522b825ebc23c167cf,"95 ÷ 9 = 10 ост. 5  
+Відповідь: 5/9",1533,1562,True,False,5/9,accepted
+12cc86,08e5630a5ad59b712f57959c8661980ecb895149126fd04f8674cf7c81b4abb2,"3,7 + 9,6 = 13,3
+Відповідь: 13,3",614,644,True,False,13.3,accepted
+130654,b6304e992ca6ab1aa53d92394267a709a2a608bed4dad19a83c43a51f69263e0,"299 ÷ 10 = 29.9  
+Відповідь: 29",1111,1139,True,False,29,accepted
+131f04,32d2108d395307cc6c0b723ff868d5daa4b3fac3b4c702ba2b1f04901f6d7a59,"7³ = 343  
+343 - 18 = 325  
+Відповідь: 325",298,333,True,False,325,accepted
+136bcb,e21192c5edf2589ca8487641cb485f97f1d031107bbee8af4ef277367d227558,"11 * 60 = 660
+660 + 39 = 699
+Відповідь: 699",1687,1726,True,False,699,accepted
+13737a,21bca943db7659f00d05be80654d5e97215df373de465fab8d7fb083375d03e5,,0,2048,False,True,,thinking_unclosed
+13dcd3,58741658940e107c2ebeb2e28e6ffecfeafc317298fb74b653855759919ed239,,0,2048,False,True,,thinking_unclosed
+1422fb,8edf85364adf0eb651940734f0a780e336f263dd1e1070e09f2a0b8f1af42e37,"782 - 689 = 93  
+Відповідь: 93",635,661,True,False,93,accepted
+142d77,da13ac055a1553c2efaef15425bb26b680c7500bea84adea8e5e95ab4828612a,"13,67 - 4,3 = 9,37  
+Відповідь: 9,37",980,1012,True,False,9.37,accepted
+142e0f,84b816e60350ff69bb2480e74762d7ee14f7165d4c37bfccf3c3be79b12b413f,,0,2048,False,True,,thinking_unclosed
+148702,3b0e46b8212ac846aae15a6481015709ec5b7f363b2392f13c2dab504b042cca,"147 : x = 7  
+x = 147 : 7  
+x = 21  
+Відповідь: 21",289,327,True,False,21,accepted
+14aa4e,4d29ae6aba447aaf3a81e624373981fb1ba68f5139268912d5c76782e8f7c77b,"408 + 782 = 1190.0  
+Відповідь: 1190.0",1486,1520,True,False,1190,accepted
+14d5a4,9f2d69976abb128826327726e53f99e8581c456e62fe232a9bb04c752e79483d,"38 * 60 = 2280  
+Відповідь: 2280",300,328,True,False,2280,accepted
+14e11e,423a6545a1cb2876509eb2146281881652d92dfd38380f1c1e78df9fc2b387fc,"1080 : 60 = 18  
+Відповідь: 18",367,393,True,False,18,accepted
+1521f6,406475ec2fd61f0bbdf7e02931da1f8ff824e3e56ea37802a1b2042ee60c8178,,0,2048,False,True,,thinking_unclosed
+157410,f386d86a2e2ef3dc2a6d72703ccc3559943b1485c04e6168ae5fcdb4dfa82326,16,2045,2048,True,True,,token_limit
+15a535,cfc21dea6824dc801c5369dc00a70b6ae7efb97740131b2477bb04e6b1ef21fc,,0,2048,False,True,,thinking_unclosed
+15adab,c5ebcb95275d2b1848f40f95d2f29c1e9c7a7442cef79e8c16b2891f9416b926,"14000 / 1000 = 14.0  
+Відповідь: 14.0",1460,1493,True,False,14,accepted
+15e5bc,c2d19e1d1d20af9c05ae69fc378d017379e352e00a4ee17bdfed053ad34849a6,,0,2048,False,True,,thinking_unclosed
+160f52,92e99b0e6ffc0cb9206dfe710530119d76b2c51b92c9e60a940b2b6f75c75df2,"11 * 11 = 121  
+121 * 11 = 1331  
+Відповідь: 1331",399,440,True,False,1331,accepted
+1618e6,1e54a8f4513731d10d8ff479bd8b4edd7ec3a91832f9b359e02537c1f81f8597,"32 + 39 + 34 + 27 = 132  
+132 / 4 = 33.0  
+Відповідь: 33.0",1008,1056,True,False,33,accepted
+16217d,ed00c56bdc96317a24b793feb4a1fe4bc2860a6da7d00d184e30272e5f56eb83,"216 ÷ 9 = 24  
+Відповідь: 24",199,224,True,False,24,accepted
+162b1b,535a30067c4bef8fb74460e204b23245c926977ac853e62b4998334976e0359a,"98 : 84 = 1 (ост. 14)  
+84 : 14 = 6 (ост. 0)  
+Відповідь: 14",1556,1602,True,False,14,accepted
+16f35a,865b4a5986c0d2d8d0a48525a6919bae86f7dc9df016d281dc31d92acaf2e555,,0,2048,False,True,,thinking_unclosed
+1751a6,b3187be89fb437c696019fc8b5499e4913edcc77fe6fdc068398cfb4ecbb32e3,"149 ÷ 6 = 24 ост. 5  
+Відповідь: 24",970,999,True,False,24,accepted
+175693,7ad24911b673d9b4381176abac89dfd308662f4dd7e384c6f164d65f4f507c23,,0,2048,False,True,,thinking_unclosed
+176d1d,0892e21bbd2aa29353c8e538b407ef2f571fa59f9de05b8a456651fa99c7ebe6,"585 ÷ 15 = 39.0  
+Відповідь: 39.0",1736,1766,True,False,39,accepted
+177dd1,487e10f0017b2d78ce9fb8327a53c9d0ef7db2d8e0611aa3df04b433877e9406,"13,63 - 4,4 = 9,23  
+Відповідь: 9,23",1324,1356,True,False,9.23,accepted
+177ecd,9855f999bddb5776896da2084961b3cf6a8c80c52f7c9b776a95442fa8208c08,"459 - 289 = 170  
+Відповідь: 170",577,605,True,False,170,accepted
+1790c5,5e1c5a7f4ad8a3b50c9420c02638d7882922e2a3ced85d7b7fd5cad21a6c1d74,"32,16 : 10 = 3,216  
+Відповідь: 3,216",309,342,True,False,3.216,accepted
+17a88d,4bbc7d8b99190dba63e3bad65a39af82d24c606c95ed4efadcc322b8623ca900,,0,2048,False,True,,thinking_unclosed
+17bc11,a9c4e126e29f17a879e0b728a2b3e8aa14618c2febf65ee22b029f963c6f7668,"8³ = 8 * 8 * 8 = 512  
+512 + 16 = 528  
+Відповідь: 528",398,442,True,False,528,accepted
+17c46f,782eb10570f176bbb8ea9bcc7d51273d7db8e37733716ef7254dbbe9758af0ce,"116 : 4 = 29  
+Відповідь: 29",387,411,True,False,29,accepted
+18357a,7a6bb7815c3bbac7f95ec39514a9a985f70dbf5b628e450ca39b7a48758dbab8,"448 - 399 = 49
+Відповідь: 49",1343,1369,True,False,49,accepted
+183b60,f5aa2b81bcfc8aa14a88edcf4a5b34bbf8ef30ab3f108971bfd207882d2073a0,"27,57 - 6,90 = 20,67  
+Відповідь: 20.67",1797,1832,True,False,20.67,accepted
+185251,98c1a1ce9b83a8b0ab857b163e33b4b495da32d37c361fa2ff4fe2e9a5c32892,"2715 : 3 = 905  
+Відповідь: 905",514,541,True,False,905,accepted
+187324,25a514d7c1f3ba3a46ef9a0b764fedcdd02ff0e2205af3ef9daa58716ef2d615,,0,2048,False,True,,thinking_unclosed
+18ac34,98ff594b4506e467e1458e2b32e7796c830881fa73f72479fbd70dcaf4f1fdc2,,0,2048,False,True,,thinking_unclosed
+18ad80,143ed191e716212b85f8576a38e6547cea9ca6c18ca32f94a6b8755920905301,,0,2048,False,True,,thinking_unclosed
+18c22f,5429723b2d9527c5be57ff62e8596d82774fde1186180692827c809c279f4f69,"765 → 5 (непарне)  
+799 → 9 (непарне)  
+349 → 9 (непарне)  
+854 → 4 (парне)  
+637 → 7 (непарне)  
+321 → 1 (непарне)  
+333 → 3 (непарне)  
+153 → 3 (непарне)  
+
+Відповідь: 1",465,579,True,False,1,accepted
+18f6e7,81d791761b3e9484b9e97394e44d2f09a46a06e0357612529057c38073194645,"3 м = 3 * 10 дм = 30 дм  
+30 дм + 2 дм = 32 дм  
+Відповідь: 32",1318,1365,True,False,32,accepted
+197123,65180e25518bcb6d2154b6b2424c5fa25219e092903f448da62c0590c50ed86d,"53 : 1000 = 0.053  
+Відповідь: 0.053",517,549,True,False,0.053,wrong_answer
+19cb1b,c8bcb65df50d8c6fd1a4951801c361e66ce3eed576935773a5594e997496937f,"50 * 6 = 300  
+Відповідь: 300",158,183,True,False,300,accepted
+19e542,b239e4bd50eb5693c46ab57a401c33ecc32418220bf0a019a711af47fe5a3652,"138 / 0.75 = 184  
+Відповідь: 184.0",446,477,True,False,184,accepted
+19eb63,f727796f24d9d97f6228c96219190a0a20c6b4824708edb3e3570b7e3bcb3bee,"104 ÷ 9 = 11 з остачею 5  
+Відповідь: 11",420,452,True,False,11,accepted
+19fc57,64354344cb1548d8851109eeac5674b3374de8454b5e0bf99685fdf684e5fb84,,0,2048,False,True,,thinking_unclosed
+1a3aee,5dea1dcd5d9bad848ae107ef8ff7bcdf6bbfac6cef105be346d743a8ab485fe7,"411 / 0.6 = 685  
+Відповідь: 685",1713,1741,True,False,685,accepted
+1a4668,5eb91b45044288cdb23f3eed547d78f9c993799da04ed7389a8e90055bab0a79,,0,2048,False,True,,thinking_unclosed
+1c567a,7b27935e3891e3e54641389c26237ef202e7de2a66fd674a4552d7e5e46c4976,"3120 / 60 = 52.0  
+Відповідь: 52.0",1308,1338,True,False,52,accepted
+1c5df9,50cb6ed4033c605dbb2342e62790c76ac2cbfd2c33d0133b54c7402b05a90992,,0,2048,False,True,,thinking_unclosed
+1d1c91,6c94459700e26001c5da1302e9ef8d7711597a98187c1af0abbceff55665f9b8,"22589  
+22590.0  
+
+Відповідь: 22590.0",1540,1572,True,False,22590,accepted
+1d3114,99f8b3be606726f7b768d87d3ebfb746e4af17d9c91388916ce6da0238ddcd83,"91,45 × 10 = 914,5  
+Відповідь: 914,5",192,225,True,False,914.5,accepted
+1d461a,136148a35dc058be8a25756dd1e9813c6c4062c80bf8fb28d98121ba6b43e1d2,"40 ÷ 8 = 5  
+48 ÷ 8 = 6  
+Відповідь: 5",355,387,True,False,5,accepted
+1d5dd9,b31a4ff44c374a635de531d503c37d59bcf7d815f9a2d4156253d985b0a3f759,,0,2048,False,True,,thinking_unclosed
+1d7a46,bcdf9720dcf2c85511cf200ef84ca4e0c0057b9f79f13dcba213f76abcaaee31,,0,2048,False,True,,thinking_unclosed
+1d9dd1,b0ee057adaec8f14a9e03ef21964140dd04a252889d18ac5f323bfe35e07b565,,0,2048,False,True,,thinking_unclosed
+1db1c5,b79255ad7a7eb40ade15623a14fed42106bbd54e59560d19d4f9b4600a9e6e7d,"364 + 104 = 468  
+468 - 314 = 154  
+Відповідь: 154",350,392,True,False,154,accepted
+1dd608,14b7360506576a8ac1e122c0b4423f4640349c74b248767a01664a6f7cd82238,"30 = 2 × 3 × 5  
+35 = 5 × 7  
+НСК = 2 × 3 × 5 × 7 = 210  
+Відповідь: 210.",1324,1381,True,False,210,accepted
+1e17b0,8a85392266ce716dc363c77f4c52a8ed9f55eb878546a52cb28541d6d3013665,"2030 : 5 = 406.0  
+Відповідь: 406.0",1419,1450,True,False,406,accepted
+1e29d1,9d64d5843b2aa2abfb755675fee1566ea24b1a9e5602e1181621befbcb242b08,"47 + 19 = 66  
+66 / 3 = 22.0  
+Відповідь: 22.0",1110,1148,True,False,22,accepted
+1e2a9f,839fb3fd2745c6742e1e84887a4340fdc1c2d82b646dd662d309b671b2272d8f,"369 - x = 187  
+x = 369 - 187  
+x = 182  
+
+Відповідь: 182",1114,1158,True,False,182,accepted
+1e607c,d0c3544f19235d9d0fa0543f4b854710fe56a7edbda994fdf0c64a919ac4f7ac,"463 - 462 = 1
+Відповідь: 1.0",1157,1183,True,False,1,accepted
+1e8efb,6127cd9ef3a19366a525218159e83ba8d68163d6ecc2c044a689cacd2bb06d47,"200 / 20 = 10.0  
+Відповідь: 10.0",1667,1696,True,False,10,accepted
+1ea3fc,95b07f3aa6a2b8bd72bb272943de568e04c435fedd40c5168ddfb96310a4c2b2,"5³ = 125
+125 + 20 = 145
+Відповідь: 145.0",1920,1957,True,False,145,accepted
+1ebdef,448b4e50aca2a33ebedcbb09c2ce8b95fe7fe572f66031318327e0fca2ac9ccb,"581 + 92 = 673  
+Відповідь: 673",240,267,True,False,673,accepted
+1ed7b7,d5732d13e4fbb5a1376b18c2fdc36c7280793be978d486b5c9d98f0b43c715df,,0,2048,False,True,,thinking_unclosed
+1ef5d5,679239f0ad6c136dcea2a7e7d5444fabaa6a1b5873f21c544a650b6a79e7a9a7,"42546 : 7 = 6078
+Відповідь: 6078",1996,2026,True,False,6078,accepted
+1f124a,496291831ecd618edf047b455ca39e944c7f0ee33ba25f489f18c9808291422a,"2,4 + 7,8 = 10,2  
+Відповідь: 10.2",1851,1881,True,False,10.2,accepted
+1f19c9,ba51670f9209add25807a683e8676064ec570906bf6d5dd367c8325671cbef04,"88 ÷ 3 = 29 остача 1  
+Відповідь: 1",417,445,True,False,1,accepted
+1f262a,003a6b17d770fc51cb65f77e2b09ee003cf5473ad2b5bfddc67cd5e6d4e4ab49,"602 - 366 = 236  
+Відповідь: 236.0",1682,1712,True,False,236,accepted
+1f40dc,6f52de1239cebf3e14646b0c47d77f56b5d62de18675b1beed78528af070b9d9,"3 × 8 = 24  
+26 - 24 = 2  
+Відповідь: 8",1743,1774,True,False,8,accepted
+1f500d,62e2699f9bbf0def495783aa72466bcebd2401b242355f1f9ab00e4a3f01bbd5,,0,2048,False,True,,thinking_unclosed
+1f684c,e7507f2559500f2dcf19977f46672d1efbbd6ac4185e59fe467ee762d4afe9ba,"49 × 17 = (50 - 1) × 17 = 50 × 17 - 1 × 17 = 850 - 17 = 833  
+Відповідь: 833",379,441,True,False,833,accepted
+1f6eb1,a31c9210c33e93655cf4595f7cc46242692b54b76e7f1ad9f0ed79dcb0df74e0,,0,2048,False,True,,thinking_unclosed
+1f7e42,b7d1b2f5c3254acc10dab640f21b59354124d8b55eeb0c5d51ebd2b62e1918fc,"452 - 287 = 165  
+Відповідь: 165",558,586,True,False,165,accepted
+1fa0b5,427cb7d2c50a6b0e0efe2e6915e41c783b9cb009fd2e08c2db3f4a404c26e130,,0,2048,False,True,,thinking_unclosed
+20188f,c476c26f346210c8280d07ad96a388bb0d788906e5623dd8613585de18610fb4,"6 / 0.6 = 10.0  
+Відповідь: 10.0",771,799,True,False,10,accepted
+2063e8,dfd738e665924d2f0409b30e697d3b12855aeb939986fdabe8780d9a8d7fd2f2,"54027 : 9 = 6003
+Відповідь: 6003",279,309,True,False,6003,accepted
+207f14,d5d2dc80318d1939d5c8021a67806615cd0a8930b7051ecd61f9bdbbbb1a87df,"28 = 2² × 7  
+20 = 2² × 5  
+НСК = 2² × 5 × 7 = 4 × 5 × 7 = 20 × 7 = 140  
+Відповідь: 140",769,838,True,False,140,accepted
+20a21c,efd625ec7a05cc69a22548144d88ff8223e30ccad0c93c8dfa787a9a72a2c01c,"516 ÷ 6 = 86  
+Відповідь: 86",586,611,True,False,86,accepted
+20a958,c14f410cad0983ceadf01c48914c62ad367a509650a3929a7905fafa87a0aeb9,"327 : 3 = 109
+Відповідь: 109",429,455,True,False,109,accepted
+20ace2,27f9545a6cc3c94e6d58a92e30e0b7710258684f521074d03c4c2d2c05dd7877,"10 + 14 + 21 = 45  
+45 / 3 = 15  
+Відповідь: 15",370,408,True,False,15,accepted
+20cbc7,cde8c77f082b77d81fc9269f0f3b555ddaeb5808c158422b7dff32fc593218dc,"155 + 10 = 165  
+165 ÷ 5 = 33.0  
+Відповідь: 33.0",874,916,True,False,33,accepted
+210611,cb2e6441fd1fb05ee8210c50107f3b37aaab3bceb74cf110ff163bc5b61cf734,377 + 6,2041,2048,True,True,,token_limit
+217899,7f2baa1677e7979fff77070b490f889cc9b46a41ca3d87917de04d232432ad3b,"87 + 68 = 155  
+155 * 7 = 1085  
+Відповідь: 1085",607,647,True,False,1085,accepted
+21a520,260a4b672f7836546af1655403062f6f185526d1a84981158c467940c2193cfa,"10 + 11 + 15 = 36  
+36 / 3 = 12.0  
+Відповідь: 12.0",1030,1072,True,False,12,accepted
+21f343,d1d16f6b037cf1c12acc91f08f7b7ff61758f182699f3a3bb4042b9dcfeeaa58,"404 - 235 = 169  
+Відповідь: 169",871,899,True,False,169,accepted
+224e22,56dfaddb90c0236d1012a627086987e5e3919e0c32c2dd12d4a68da3cbf64179,"254 × 10 = 2540  
+254 × 8 = 2032  
+2540 + 2032 = 4572  
+
+Відповідь: 4572",458,517,True,False,4572,accepted
+2262d5,38ea73b68c4a962c854be0cdbc64ebed19ef36ee2375e7407c2d47d480326429,"592 ≈ 600.0
+Відповідь: 600.0",1517,1545,True,False,600,accepted
+22a60b,491ab0d697de6882f6cb79d55dd26795b434e6dc5d0e83c0fc88a4662a4f3614,"5,4 + 3,6 = 9,0  
+Відповідь: 9.0",1794,1822,True,False,9,accepted
+22d33a,79937361519fda6bd63a0edd7289434d8bf09d9645fce38b2883ff6ce1c71600,"47 - 44 = 3  
+Відповідь: 3",412,434,True,False,3,accepted
+230dad,a2be7c931b7169754f9270c949967d059346100959eeaa0a747b2f06f97a7ec4,"21 = 3 × 7  
+35 = 5 × 7  
+НСК = 3 × 5 × 7 = 105  
+Відповідь: 105",583,633,True,False,105,accepted
+238eff,6a5c7be0751bbbbe9ebe3bcd284b431b52b43727a1e6232b106fa9f7f3d5ea64,,0,2048,False,True,,thinking_unclosed
+23b51d,4ea79a2268b0e9692faf42fd73f504a2d092299476aa5ddad3abe3a5e330dbfb,"3,743 × 1000 = 3743.0  
+Відповідь: 3743",474,509,True,False,3743,accepted
+23fd2f,6422f0c7d830155a8b67229096222638d7cbfba0b01534ee26904bbcb63e0f78,"800 / 100 = 8.0  
+Відповідь: 8.0",1303,1331,True,False,8,accepted
+2422c2,de554cf72c57e2e92e16bfe4c07acbce136d8ebd82ece029929bbdb8ae31c356,"10000 / 1000 = 10.0  
+Відповідь: 10.0",1125,1158,True,False,10,accepted
+24530e,590f78d33ae413808ca00225b0399d72cd5043567745a036a20b53620270cff1,"483 × 37 = 483 × (30 + 7) = 483 × 30 + 483 × 7 = 14490 + 3381 = 17871  
+Відповідь: 17871",289,363,True,False,17871,accepted
+24dcac,cc98e6a5860af190ac38222a5cff83ebbdb231d28d123c691c3edd503eb3e1bc,"5,17 - 1,7 = 3,47  
+Відповідь: 3,47",1422,1453,True,False,3.47,accepted
+2509c8,8b8bdd8f805d37845d0ac96f96aa612ae6dac352f910a9e57d27b6afab7b34ca,"5 * 19 = 95  
+95 - 29 = 66.0  
+Відповідь: 66.0",1295,1333,True,False,66,accepted
+250e0c,b95f92afb9df76c09d16c83f1b93c55ab1e7c38bdcd92b51d944a17a19499f6b,"24048 : 6 = 4008  
+Відповідь: 4008",2011,2041,True,False,4008,accepted
+253676,7af56084e945affc18f610cf3d31d428270c7836b292ab9c07a4582ca5c9b374,"610 : 2 = 305  
+Відповідь: 305",308,334,True,False,305,accepted
+2585b4,14af5b741616dbe2e2c43f017881f2f4081e668b5e759a4494fa34867003ae6d,"450 - 114 = 336  
+Відповідь: 336",331,359,True,False,336,accepted
+25ce93,1af47c72e54d46bdccfb9af23aafb0ff3ae8186740812533a7595716b188e6cd,"493 × 60 = 29580  
+493 × 8 = 3944  
+29580 + 3944 = 33524  
+Відповідь: 33524",592,655,True,False,33524,accepted
+260679,8dc1178bb9bfc14cbf50333205c88800747c2f79afd786671341a831dc392629,"4,6 + 7,8 = 12,4  
+Відповідь: 12,4",743,773,True,False,12.4,accepted
+2623d5,a5daa1e6da2b5c3cf775e24f4a1e94c9bc0c994806e39abe413bd5340375e654,,0,2048,False,True,,thinking_unclosed
+263328,8a2c993e7f7186f16c11c96a247b7d4d2c11559128cb6f403aaa1922de82015c,"20 : 20 = 1  
+240 : 20 = 12  
+Відповідь: 1",481,515,True,False,1,accepted
+263ef4,27e26e55731c10434f1f1ebf3b9cbb35fdfce8017812f1f05af864242e516816,"72 : 40 = 1 (остаток 32)  
+40 : 32 = 1 (остаток 8)  
+32 : 8 = 4 (остаток 0)  
+Відповідь: 8",459,522,True,False,8,accepted
+26413f,f3ef34dfa0774bde24409f81c392ffdd95d70c0ceb8f9b875a9aa300002f7590,"310 ÷ 10 = 31.0  
+Відповідь: 31.0",1753,1783,True,False,31,accepted
+265c28,bed6a69b2948ed0875626954cee072630bf1a6b8d4eeb4f45faadf02b3303519,"168 + 417 = 585
+Відповідь: 585",941,969,True,False,585,accepted
+269de5,d296f084ff218dfcd209f8e8f1536a602acc1655c66c95d2b8ba0734e25e2e89,,0,2048,False,True,,thinking_unclosed
+26df8b,47ec5c53c6bca9798555d979c7bb40cbef4850e968165c145114b32b3f42cff1,"8 * 8 = 64  
+64 * 8 = 512  
+512 - 5 = 507  
+Відповідь: 507",294,340,True,False,507,accepted
+26e8ff,93ffee821cef454a00b74c70d0a47902b64508e2c45aa056096ab495e2dde78a,"4,17 - 3,3 = 0,87  
+Відповідь: 0.87",1324,1355,True,False,0.87,accepted
+275e1a,371dcc5ec069c59c399daf856c71f033731e3e6cd51142d071c6527ad5f3ad76,,0,2048,False,True,,thinking_unclosed
+2775b0,6ed1440be9f756d7595bdfe93a3609dfa18b746b6f6bcb66c3cf4ea487795f8a,"356 * 0.5 = 178  
+Відповідь: 178",431,459,True,False,178,accepted
+277b5b,d9afc747ab0d36951b661b68054dbfeb7277e5c240ad7983fd2cf4cddb70abec,,0,2048,False,True,,thinking_unclosed
+279e69,23573a43521b30f8cbb6aa16cb02b58e05fcb4ac0e24efecd08a580e9f5e6e9d,"7,7 + 2,5 = 10,2  
+Відповідь: 10,2",539,569,True,False,10.2,accepted
+2815bc,d90c05714045552e590438a6badbc5e364a51e6613ff230cd6177d7016f4640c,"102 ÷ 0.6 = 170.0  
+Відповідь: 170.0",1797,1830,True,False,170,accepted
+2818de,79a1795cc4643b730836f862eb3c2c4b7b5efa4123e4a03b6620640f8fa3353b,"191 / 0.25 = 764  
+Відповідь: 764",386,415,True,False,764,accepted
+2839de,fdcaf66b134cf37e4a2559a88c392e31b0468d6e36e67bc0443134c9f7afc469,"200 : 10 = 20  
+Відповідь: 20",197,222,True,False,20,accepted
+28bd45,a44906aeac9988f23080343bfad99c53589d15934bc97777e2ed88f00defeb55,"129 ÷ 5 = 25 остача 4  
+Відповідь: 25",432,462,True,False,25,accepted
+292956,80ca155f667d7c53422519c269735e84bc62859630fe1df43d69f3c17c1e7806,,0,2048,False,True,,thinking_unclosed
+2986a3,d06e53378f688ec8a8c841e8c44139b780a000467cc6fb99379f83168ce22aa9,,0,2048,False,True,,thinking_unclosed
+2a5242,67654d3fcd7dfef447b7329d0b3ea5982ae820faae45801a78315ea32fdf723f,"10 * 10 * 10 = 1000  
+Відповідь: 1000",991,1023,True,False,1000,accepted
+2b0809,c93f5481f6e7c4f06874c6c0fcaec7169762e67dce5d7eb75b40e831691ef6c7,,0,2048,False,True,,thinking_unclosed
+2b81ad,32c5d7b04803dc974cd9d1f1fae75ebe2178ec305b49618726c7b70b2edc262b,,0,2048,False,True,,thinking_unclosed
+2bc19b,1e29b0f124ece2cee7143c8ee56d703badbd13e44a554c8a0661152a3d62bd10,"122 / 2 = 61  
+Відповідь: 61",362,386,True,False,61,accepted
+2bd8af,b3b3e100d4d9d83c1c8a06496624a6946c98ceafcf0e91ddb7b75e6105426d27,,0,2048,False,True,,thinking_unclosed
+2bf8ff,75a58f063b0dc7c283fba8d8460aee03543f9a718b954e1c6013f5eaf80789bb,"34 * 100 = 3400  
+Відповідь: 3400",267,296,True,False,3400,accepted
+2c47ba,a42f5779ce241de0761a1a66328dba37b731f2d6ad83f2e026a1a39f3cbcfcf7,"13 × 6 = 78  
+15 + 78 = 93  
+Відповідь: 93",457,491,True,False,93,accepted
+2ca20b,6af6f88137626914365d1ff2eea717fa4585d47f5643f397fc2fb18d9ff6b636,"79 + 3 × 5 = 79 + 15 = 94  
+Відповідь: 94",301,335,True,False,94,accepted
+2d903b,fa2350a70ad956ac66cf97ccdf7aa2908e73eeabb43417da68ac8bbc7eee2680,,0,2048,False,True,,thinking_unclosed
+2d9330,18b56411e909a70c7f106a2a42b8376666e2015c3731df7bab0b9bafd24ab118,"419 + 117 = 536  
+536 - 497 = 39  
+Відповідь: 39",413,453,True,False,39,accepted
+2db505,84d3016428fa7c2189eb4b0fc2a0a2de27592ee450fde24a4760c09aa54c4bcb,"132 ÷ 33 = 4.0  
+Відповідь: 4.0",1214,1242,True,False,4,accepted
+2e2a71,fe2064cccdea85c6a662c8df5ec7eed5cc0ed4c9e3a00ee76c8077bfc0e8caaf,"62 + 65 + 53 = 180  
+180 / 3 = 60.0  
+Відповідь: 60.0",1530,1574,True,False,60,accepted
+2e338a,6e1ad4c78a16351a8153aa0e244382c9dfdf5a92649faa430d85ea2bf4864636,"857,1 × 100 = 85710
+Відповідь: 85710",1790,1824,True,False,85710,accepted
+2e57e3,c2988c0a9b46f5f4888804d94aa4f149441ce16cbe19712b89e6bf13dde8e5e6,"60000 ÷ 1000 = 60.0  
+Відповідь: 60.0",1816,1850,True,False,60,accepted
+2e5dc8,fd926f99852407753677fb52bfffe9eb9e89bf3bc031bcd9b6f92afaa848f9f2,"126 = 90 × 1 + 36  
+90 = 36 × 2 + 18  
+36 = 18 × 2 + 0  
+Відповідь: 18",1015,1070,True,False,18,accepted
+2f0f52,1e2a26f3ab313a22c1d2201cd0fb9aa2589edd443a40295599b36de215ebf300,"34,57 × 10 = 345,7  
+Відповідь: 345.7",899,932,True,False,345.7,accepted
+2f6d14,e652dcafcd118d4bd9dcf468328ad1a13f5f1f146a03201dc333493d69bf23c8,"75 - 10 × 4 = 75 - 40 = 35.0  
+Відповідь: 35.0",1459,1498,True,False,35,accepted
+2f7bf9,eb73ef054e42b6322d1564253fc2e4b5018296737db1b5281999e2131f5168ec,"52 : 4 = 13.0  
+Відповідь: 13.0",1326,1353,True,False,13,accepted
+2f7c9c,c1258a01ae18c18d1e9dd62811b8ada0a316841cae732c5187e5b5a5531fd3ae,,0,2048,False,True,,thinking_unclosed
+2f85b8,9e6aa15b2a91ec2ec71e08499b20b8851393e531f752ef7c3e3ff6366ceaa965,"21,73  
+- 5,20  
+-------  
+16,53  
+
+Відповідь: 16,53",1544,1581,True,False,16.53,accepted
+2fb13d,792c0a42c636e0ea08c5cbcba589a7edf0a7140d87545a6862e2818098573fdf,"19 * 1000 = 19000  
+Відповідь: 19000",762,794,True,False,19000,accepted
+2ff0f4,92ec3a67fd566962ddd5d78dfd7d728af0fc076525abe6ba7b62a42041f117d3,"√841 = 29  
+Відповідь: 29",644,666,True,False,29,accepted
+300acd,a305ff8753d39ae8027d16dab60455e65d55d7b0101f4863e59b94aed4375371,,0,2048,False,True,,thinking_unclosed
+30124e,f3d563514267080c6145f64b439b1e16956223c9bc834adad8f7f0f4c0936426,"78 / 0.4 = 195.0  
+Відповідь: 195.0",1771,1802,True,False,195,accepted
+3075ea,5b5efe4c2cf20df424971491a1976eeda1aafbb5f3320af26efbbbd129f21636,"22,34 - 1,5 = 20,84  
+Відповідь: 20,84",777,811,True,False,20.84,accepted
+307c59,b39e22d6d150a81883df9f277279945697be8fa1fdf402fe08aefb5e9e1c9785,"45 * 1000 = 45000.0  
+Відповідь: 45000.0",1652,1688,True,False,45000,accepted
+30b24f,847c7fa8ea6d461147218ea4ba89fc1170b7ba238b220fb0c1762dadc625afaf,"100 ÷ 20 = 5  
+140 ÷ 20 = 7  
+Відповідь: 5",318,354,True,False,5,accepted
+30cce0,2134694348be6f030a1ca088ef0ec810b4a02bf05470e745127a4d26a22df4e1,"24 ÷ 12 = 2  
+132 ÷ 12 = 11  
+Відповідь: 11",405,442,True,False,11,accepted
+30f140,3ee65de2cdb2827646e64b752c6593bd3eb74f9eabcd5815770e4c496e5dbfa0,"150 * 0.2 = 30  
+Відповідь: 30",501,527,True,False,30,accepted
+317d9a,40f5d11dbde84c5e1b67cc57a26769d0b9fed9ad864ed040cab2c06c8e6b6645,,0,2048,False,True,,thinking_unclosed
+31c18c,3afdcd5c043cd4c8ff82675ab7be33cf1a0ba9aad3dc3701840a86dd39420401,,0,2048,False,True,,thinking_unclosed
+325abd,2f861b4ef86c063e96df2ccb8d0e8f77f84a55b741dad437288256038bc3a44f,"8,8 + 7,8 = 16,6  
+Відповідь: 16,6",804,834,True,False,16.6,accepted
+32654e,3840d9cd9571803b2c4d7bc07ce7e248fada0866020bec1e930cabbe52822327,"11 ÷ 3 = 3 з остачею 2  
+Відповідь: 3",370,399,True,False,3,accepted
+32bd7c,bde7a86b450073d2b708d41ac460aa822ec80451d8eb667be8ffc52cc5ebec4a,"12 * 1000 = 12000  
+12000 + 605 = 12605  
+Відповідь: 12605",1576,1626,True,False,12605,accepted
+33034c,818442de06697721a3782305f5f743b3e1dbc74aa2ac0165951db3e72ee5d9f6,"9 * 9 = 81  
+81 * 9 = 729  
+Відповідь: 729",363,397,True,False,729,accepted
+33574a,0795f2c883312abccc6a32aca091ac5808e989e7df1552c7edd1cc4f915e9b91,,0,2048,False,True,,thinking_unclosed
+337028,66d52b90155220eb66c0bf8086455b44238e896e0d8667d010a9a97e52240cf3,"107 + x = 559  
+x = 559 - 107  
+x = 452  
+
+Відповідь: 452",317,361,True,False,452,accepted
+337362,efdbb0a71f70c399d556500be3608b8eaa359f4f3a1065bbfc33921351daef04,"83 × 63 = 5229
+Відповідь: 5229",1623,1651,True,False,5229,accepted
+33942e,1f21e9728beff9ca3582f4ecb659e46500be66ada74c0f45775b16bc841757d5,"x = 42 + 27  
+x = 69  
+Відповідь: 69",516,545,True,False,69,accepted
+3460a4,e9bd8a4b1b4d576376e6501cab262a17e8521d501d1f5f4609fff4e44cc8a3bc,"260 ÷ 12 = 21 з остачею 8  
+Відповідь: 21",715,748,True,False,21,accepted
+349368,2696a8f2f26c04349b3bdbca462037ba162330357ff6e76ceb77dcc2efe2a11a,"64 ÷ 7 = 9 з остачею 1  
+Відповідь: 1/7",489,520,True,False,1/7,accepted
+349f5a,1103b313e9f566e93fde0e19e9d190a01c1a05d78785d59cb526a40af8794007,"15² = 225  
+225 + 3 = 228  
+Відповідь: 228",520,555,True,False,228,accepted
+34c778,ba93675c1d79d226f1316104c282efd03e08ef78310c19155440b6a61fd6c88d,,0,2048,False,True,,thinking_unclosed
+352589,8b847862ea95e1e860ccec2a79017b3ca00e91b2251c82ebd4476bd0fe027d45,"x = 360 - 350  
+Відповідь: 10.0",885,912,True,False,10,accepted
+352ab7,6286078644181112e82d93f649a755d01329571b5456e1c63d58dddb16d8b641,"41 + 33 + 43 = 117  
+117 / 3 = 39  
+Відповідь: 39",419,459,True,False,39,accepted
+357c97,b3b6fbe5b6ae7c3bc269ee521cde35729b5faa4004f956d2998bcef7b3dead70,"90 ÷ 18 = 5, залишок 0  
+Відповідь: 18",1894,1925,True,False,18,accepted
+36079a,95f471c6ed986cf71699b8a3061389613920835d4b4328d1227d960a984017aa,"25,95 - 8,5 = 17,45
+Відповідь: 17.45",1232,1266,True,False,17.45,accepted
+3609b2,856426b81e3a2872b23a1e24718def17b35dd7cf6388eb6d6c6a5874033f3a5c,,0,2048,False,True,,thinking_unclosed
+367467,5ce0112682b1dfd76e465d34065ed016d1859c38b7cf3300ed6cb8be60bd7adb,"18,31 - 14,2 = 4,11  
+Відповідь: 4,11",907,940,True,False,4.11,accepted
+36a00e,4a5dee817c00ab2e7c339fbee4ac97cf73f53dc336d39cfbf334b52eac92c64a,"635 - 379 = 256  
+Відповідь: 256",1860,1888,True,False,256,accepted
+36de65,03c304b3259b1bac322c21ca67674b7bdce5e0cbd875a3cfd1f1a68b63937de5,"826 - 299 = 527  
+Відповідь: 527",843,871,True,False,527,accepted
+36e005,212b4465a443446f8a800e141f569e09bba0d08d212e72cad48bb3d04613d8c3,,0,2048,False,True,,thinking_unclosed
+372a3e,b942941bd2bd5938e8e4055ced5464952b6af27e6c759108b580be43318027a0,"31 + 24 + 35 + 33 + 22 = 145  
+145 / 5 = 29.0  
+Відповідь:",2002,2048,True,True,,token_limit
+372a9f,808a0e02762342ab695bedee6589cc304d50b0c08d478f42a8daebee6ad5bf75,,0,2048,False,True,,thinking_unclosed
+3733ef,d3b076e559f75ea3e01282666a39e566a7e53fa522077ea4ed9a57a914208efe,"214 - 138 = 76  
+Відповідь: 76",804,830,True,False,76,accepted
+3769b6,2d3a13aa7672002d35b61f7e1289229da04c8602094f913555537ef5ea6f5dcf,"20 * 1000 = 20000  
+20000 + 64 = 20064  
+Відповідь: 20064",234,283,True,False,20064,accepted
+376a60,8815d0ade8a562ce379cef7e8ebed3c3214f58f960bd20c8ed07e731f9e42f1d,"1800 / 60 = 30.0  
+Відповідь: 30.0",1507,1537,True,False,30,accepted
+37864d,173722649230d54ed1b3ecc6e3c2ab7904182c0f77ee779157233fdbbedd6280,,0,2048,False,True,,thinking_unclosed
+379558,c0d6fcfa357f4608c48c40cddc64a1a93162403bd2d29ea222de6b85c5fb5889,"48 × 13 = 480 + 144 = 624  
+Відповідь: 624",1103,1139,True,False,624,accepted
+37a413,109577c4c663f37484daa9236be3cbe59bb3113c03dd4ccd833dfbd1c11ead68,"730 / 10 = 73.0  
+545 / 10 = 54.5  
+175 / 10 = 17.5  
+724 / 10 = 72.4  
+233 / 10 = 23.3  
+342 / 10 = 34.2  
+929 / 10 = 92.9  
+612 / 10 = 61.2  
+Відповідь: 1",1650,1774,True,False,1,accepted
+37c6ea,f662bb25a637c9076a63519655cafed4b176f1e13fec2f26fc46c8bdb8628976,,0,2048,False,True,,thinking_unclosed
+3806a8,816e5b29452d5ce20efc77c29f3d712e7eb40e07afe5b202b93251f388521228,"7 * 7 = 49  
+49 * 7 = 343  
+Відповідь: 343",622,656,True,False,343,accepted
+3849f5,699c3323500fbd9bec475a949925f9e27d00162d5ed3566073ce7cec51f0d864,"60 : 6 = 10  
+66 : 6 = 11  
+Відповідь: 11",360,393,True,False,11,accepted
+38761b,ef61a90b38d1500d9b7b2dfdd9289ccf92e475d5e92118646ec60e378e08a3ad,"400 % 10 = 0  
+460 % 10 = 0  
+940 % 10 = 0  
+Відповідь: 3",1230,1275,True,False,3,accepted
+389644,aac3fe8e727623b4c6be7698b0889a932652a30a98b6f4cc580c39df0853c035,"9 * 100 + 1 = 901  
+Відповідь: 901",408,437,True,False,901,accepted
+3911c9,483391a97326b2a4f0c2382c0d4f71e0bd86eccb2ff208be943348e0ead35d17,"6,5 + 9,9 = 16,4  
+Відповідь: 16,4",518,548,True,False,16.4,accepted
+3942af,1049bdeafed240afc505e4f237fc1770ae6f203c18abd2bfe40ba0cdd8b283ac,,0,2048,False,True,,thinking_unclosed
+39d2ba,55e61a32a49fd18a6831ecbbec30bc2104e6d59b3cee3e669ee493f593f6db3e,"115 : 5 = 23
+Відповідь: 23",1315,1339,True,False,23,accepted
+39eb50,d592d7c93b8a6def1634e8778639dc4d098162a458a8c86dc0df855112cae016,"105 / 0.6 = 175  
+Відповідь: 175",773,801,True,False,175,accepted
+39f757,782e1e8f69b9767fff85fa99e279c7b73ef44d4be5a96723f8ac1bb90f88cc90,,0,2048,False,True,,thinking_unclosed
+3a2337,917cfeb919bce7bbba11f7fbc9baed71f2ee04094c88b6a35762764f19378424,"24 + 147 = 171  
+171 / 9 = 19.0  
+Відповідь: 19.0",1482,1523,True,False,19,accepted
+3b1c57,166808052bb17224416dda230444f9dcd78739523e45b5941ec684732f9d516a,"24 ÷ 8 = 3  
+64 ÷ 8 = 8  
+Відповідь: 3",395,427,True,False,3,accepted
+3b3a03,503bac4aec78d43399c04be2db3ed1777544f8af35e75c59299389ba76837c01,"56 - 12 × 4 = 56 - 48 = 8.0
+Відповідь: 8.0",1118,1155,True,False,8,accepted
+3b6799,8ffe53e59fc7b1c561a6e5cca74f8c521b5f77ecddf1ac32c2c4d6d53e9369fc,"36 + 35 + 19 = 90  
+90 / 3 = 30.0  
+Відповідь: 30.0",1758,1800,True,False,30,accepted
+3be343,fb76ee45d9b697d4f314de3fb019ff08a400566def73a61bd3bf79ea19d8fe2d,"81 : 45 = 1 (остача 36)  
+45 : 36 = 1 (остача 9)  
+36 : 9 = 4 (остача 0)  
+Відповідь: 9",433,496,True,False,9,accepted
+3bfa9e,d7718dc563fad56a4603ebc02786876c6c89d4963a88486d2dec41dc27bb7057,,0,2048,False,True,,thinking_unclosed
+3c46bf,5f97557ca7ca9fefd390a1522a8e41a7488a6933c7bf631fa024dd182971ff15,"601 - 165 = 436  
+436 - 283 = 153  
+Відповідь: 153",1724,1766,True,False,153,accepted
+3d0b3d,990fff5a96f4cd131d0246f3cc0830320bd07adaaee873a0485d3276a6d239a1,"60 ÷ 15 = 4  
+75 ÷ 15 = 5  
+Відповідь: 5",413,447,True,False,5,accepted
+3d207f,48da69dba6bb4e323c7c11adea1cc4bed83b7a7ecf1e25b8cb2e70361c4fab43,"x = 94 - 55  
+Відповідь: 39",465,488,True,False,39,accepted
+3dab50,4d2c602f24bf32f0c78e9b0fe19f3c1639aa0b5c764220e5a9dd1e756089faa0,"15 × 7 = 105  
+60 + 105 = 165.0  
+Відповідь: 165.0",1642,1684,True,False,165,accepted
+3e1682,a7af2c10888a913321932d6e835fbc2b3817bc5b7dda005c7051b2b1b4775622,,0,2048,False,True,,thinking_unclosed
+3e18c0,971870fb76e00d22e3ad7b254952f12c47995570ea23788dd41b6bc8087ab1ff,"256 → 6  
+286 → 6  
+830 → 0  
+684 → 4  
+Відповідь: 4",780,820,True,False,4,accepted
+3e1e8b,e5f8fae6a8a8810b1eb27eac225edb5e833fa225236bcbd71b7391676e675159,"7 × 24 = 168  
+174 - 168 = 6  
+Відповідь: 24",1510,1546,True,False,24,accepted
+3e3221,442e9ee61825b882ad4c3645b1376df2cfa152beaff2685660e4942c38f5c6b3,"207 - 124 = 83  
+Відповідь: 83.0",1314,1342,True,False,83,accepted
+3ead4f,685f2a37dd2616d8d25a21b9176ae93d2b3a27c5f03bd3e5aeb542a3668cdb39,,0,2048,False,True,,thinking_unclosed
+3f03a4,5607eb94a099a4a65d8f4a1171ddea6e1bdde2d770b1df140d31ef2c12069e49,"40 * 60 = 2400.0
+Відповідь: 2400.0",877,909,True,False,2400,accepted
+3f2dde,4b1d37cac95fe4b4717040b767a46ff0e02f6ae27453513759ed3e91233be65f,"162 ÷ 144 = 1 (res 18)  
+144 ÷ 18 = 8 (res 0)  
+Відповідь: 18",1163,1212,True,False,18,arithmetic_mismatch
+3f44d7,081f3d4c777466d83317f8e52447a971543b261b1f49417631ab329447600783,,0,2048,False,True,,thinking_unclosed
+402916,c8c269421993bccddcd69c67d7978eafd84a7d56dcc2a900a8b1084e1ca81df0,"864 - 157 = 707  
+707 - 131 = 576  
+Відповідь: 576.0",1574,1618,True,False,576,accepted
+4041f5,6ce436071cd1e4d6632da19d9d5b823535de3997ba981c62972e029524835269,"529 + 411 = 940.0
+Відповідь: 940.0",1988,2020,True,False,940,accepted
+40724b,db78abe844138b0ed3cf72938b366b6b80a6b639a8a89527bfbc53959b7e40c1,"144 = 128 × 1 + 16  
+128 = 16 × 8 + 0  
+Відповідь: 16",812,855,True,False,16,accepted
+40960c,63c809cfa5519428fba2fd190b0413bcc6bd47303870e68c0e1e25836b74efe9,,0,2048,False,True,,thinking_unclosed
+40f313,8479679acf365ed8980ffed3628274ccdee7331f19468effdb489e31383db1e9,"10 * 3 = 30  
+30 + 4 = 34  
+Відповідь: 34",268,301,True,False,34,accepted
+4106ac,90cf431510494bc4938fb32bb4f94e2c7830d821e70d0d618c2238b721df9620,"101 + 375 = 476  
+Відповідь: 476.0",1676,1706,True,False,476,accepted
+415e97,8b7008d4173b048f871830beb9254f72bfdc3e3619dec708dd75603d40911f41,"130 - 11 × 9 = 130 - 99 = 31  
+Відповідь: 31",786,823,True,False,31,accepted
+415e9e,0ab9f52317f1ac9a6762b74516c3be0628dd061dd6144fba2749dc29c224ceaa,"571646 → 571650  
+Відповідь: 571650",698,730,True,False,571650,accepted
+419159,7f824b767b315391f7e02993a725c6a8afe99adf3f91f7fbd44316877f9055a9,"753 - 455 = 298  
+Відповідь: 298",1012,1040,True,False,298,accepted
+41c75d,ba83d9ccb45dbcee2fbad3bddb1b7de1fc7baa617323fb8f628eca4b4e057edd,"7,154 : 1000 = 0.007154  
+Відповідь: 0.007154",681,722,True,False,0.007154,accepted
+41c9fe,54589f6a9dd04a15ebbb4c928591524010d3b73ff04fc5ef410705c662936afd,"34 + 31 + 39 + 40 = 144  
+144 / 4 = 36.0  
+Відповідь: 36.0",1699,1747,True,False,36,accepted
+41e2a2,a6b484f505e5a3c484d66ca1e604cf47ca73eaf1013a6fc50a45ae7cc45c59af,,0,2048,False,True,,thinking_unclosed
+4242c2,bf8f6ed74e812b080644491ed0c72b9727ccca13ad376e89d2db3fb01794806c,,0,2048,False,True,,thinking_unclosed
+42969a,23cb4024de927dcb2830f8a05bfb7851685078e9c74cb70bfed567b4c3c6eb13,,0,2048,False,True,,thinking_unclosed
+42c79c,25acb76d40bd8d462ee5df142903030f2916771d34127a98279f68d665592ad5,,0,2048,False,True,,thinking_unclosed
+42da36,95f6a319ea821fe0382ce01ef66b20d6a57c73a65036a767e8b6594925862d20,"250 : 10 = 25.0  
+Відповідь: 25.0",1232,1261,True,False,25,accepted
+42edff,aeca835889254c877156211819c2f758550758fcdacf7ca291f975209406671f,"35 × 79 = 35 × (80 - 1) = 2800 - 35 = 2765  
+Відповідь: 2765",978,1028,True,False,2765,accepted
+42fef7,25f1e7c02baa8e9fb1572e0c3242f1855b9061d4a0c593f47236a4e442086ab6,"1680 / 60 = 28.0  
+Відповідь: 28.0",1359,1389,True,False,28,accepted
+43710b,56acbeb7bb8f047f785b91479b23537ad67ca2554f1d3b183795dfa23d186518,"500 - 155 = 345  
+Відповідь: 345",1175,1203,True,False,345,accepted
+437bb9,49ee54eb3fb578c0eb85cbc7010f23d0ab6757965b19521b481027eaccceb643,16 + 1,2042,2048,True,True,,token_limit
+437cca,936120c475301af7c47ce85c807ec39b8f045219250b63cdab5cb87656dcd10a,"1632 : 4 = 408  
+Відповідь: 408",1736,1763,True,False,408,accepted
+438973,9b69edf5b6223b2a975b62e6e8d8cc850338b9ed301c6b18ef54927008afc7dd,"120 × 25 = 3000.0  
+Відповід",2025,2048,True,True,,token_limit
+43a38f,0eea08bedb3edea44f94c6dc4073339dd63faa1ac674ae0334378fe5b8a5f763,"475 - 44 = 431  
+Відповідь: 431",379,406,True,False,431,accepted
+43fced,65e247f6a162fffdb12854ffbb028bb4befff510944635c3c6f8541d7128b332,"853 - 154 = 699  
+Відповідь: 699",657,685,True,False,699,accepted
+445db5,b33244414824a480bc7b5ad8340e5fe50ef61fdaa1d26bcd90bbaf09446b63e8,"81 + 7 × 5  
+7 × 5 = 35  
+81 + 35 = 116  
+Відповідь: 116",631,675,True,False,116,accepted
+446e48,0ffc3d4cd80c2ad9cd13a66792914a785d049affa29a36e0fb7d7efa810ed629,,0,2048,False,True,,thinking_unclosed
+447eb7,f3e7fe4a521059f5582626622d9345d2528566dcf913c167d5f17f4cb0a55d84,,0,2048,False,True,,thinking_unclosed
+4495c0,f334a63eba50a2d0ab4ba0231acbe5258e3a0fe0a9748e8b2fc2b36162f7749e,,0,2048,False,True,,thinking_unclosed
+44abbd,cad03da79ef0d76abd7ce2359c54ce6615205cdbc678cd476d6faf2e3c1b5e9a,"9³ = 9 × 9 × 9 = 729  
+729 - 14 = 715  
+Відповідь: 715",282,326,True,False,715,accepted
+454b78,c11cc499ba800fd55f6e915992640a4cced07b8d89e2d8b1e8a9c2ea53033d0c,"74 - 6 × 6 = 74 - 36 = 38  
+Відповідь: 38",348,382,True,False,38,accepted
+45580a,990350a9716b70e8144f81604cd33a3728f2f1f0e37b63eea16bb465ac91705e,"4 × 5 = 20  
+52 + 20 = 72  
+Відповідь: 72",1224,1257,True,False,72,accepted
+45eaec,578ec509fac9ae7a779841a76d3cbd9d39e22f2a3c6b86604181805a84715b11,"54000 ÷ 1000 = 54.0  
+Відповідь: 54.0",1783,1817,True,False,54,accepted
+469d0e,dbb27b4f2e2462a69359a0b0c1be573bbd93b9ee2e8ab0b125a2288a2b150524,"13 * 60 = 780  
+780 + 6 = 786  
+Відповідь: 786",293,331,True,False,786,accepted
+46a02d,77278a7b6fd11c8fc76fbabdd8e610611e474cceefa6aec894b598e8e202a8ec,,0,2048,False,True,,thinking_unclosed
+46ab5e,865050414edaca47c6933e53d3ec069b6ca41d1c73742225943d64b0e14801b0,"8³ = 512  
+512 - 19 = 493  
+Відповідь: 493",344,379,True,False,493,accepted
+4782df,88933ae480543cdc644683bbc721adee0ba235d3750e5fd72e5f56c7feff0abc,"8 * 60 = 480  
+480 + 36 = 516  
+Відповідь: 516.0",1704,1744,True,False,516,accepted
+47d0f6,adafd28ff65e6bf596fd732f3474a96bf629f41df318a35bfeb1b741bcaa4e17,,0,2048,False,True,,thinking_unclosed
+491bb1,5357b9ee7ee81587be1beabb5b8a452f2c2f9be82711707fdb2b8e6075b76722,"272 × 3 = 816  
+272 × 70 = 19040  
+816 + 19040 = 19856  
+Відповідь: 19856",768,829,True,False,19856,accepted
+494110,7d4bc4b4ebe26eb6294aa70667f0eff6ff213a8bb4877c203b3d7dbbee155f43,,0,2048,False,True,,thinking_unclosed
+4943e7,8dd814beceb8167f2adca6f64cacf84c21e9d8e0652b8a0f4fb28858fdf26a8f,"153 : 51 = 3  
+Відповідь: 3",356,379,True,False,3,accepted
+494cf9,49e08850749e8bd4f4c9d03fa4de33b437b2d73683982d66fa783c08ea082958,"288 : 8 = 36  
+Відповідь: 36",276,300,True,False,36,accepted
+49609b,9c38f70cc180ac0556429486e30721c5be9eb1fac9ec59767b9ce25a44f7c385,"6 * 60 = 360  
+360 + 28 = 388  
+Відповідь: 388.0",1097,1137,True,False,388,accepted
+497dc1,5e09123fe36314a85204a349c3c98ec1153ae415014d297f17904330d2ed9eb0,"25 = 5²  
+10 = 2 × 5  
+НСК = 2 × 5² = 50.0  
+Відповідь: 50.0",1717,1765,True,False,50,accepted
+498079,40eb73987739d18e0c2e742b089e94c5da2b55961164490136295d7eb7d19b4e,"18,47 - 17,7 = 0,77  
+Відповідь: 0,77",1252,1285,True,False,0.77,accepted
+49a047,5f576b228caba1cf207d00af55d0f1090c23440a80dd401bd86a6d2b9d399dc6,,0,2048,False,True,,thinking_unclosed
+4a0367,bcbed7f96079fee79777ce5d8161055c0dceee4d7e2f3e4fa599da2642f08097,"72 ÷ 6 = 12.0  
+Відповідь: 12.0",1090,1118,True,False,12,accepted
+4a36b1,1aa5feca6e5cf87e40bbafd4744a0758c496efaf3b39fb6efc7fb67126ab396f,"15 * 100 = 1500  
+1500 + 13 = 1513  
+Відповідь: 1513",243,287,True,False,1513,accepted
+4ac87f,cea5cec6efbf1eaffa22b54c82ab7997f79a0431adceaef0da03d5c5442438c9,"301 + 389 = 690  
+Відповідь: 690",419,447,True,False,690,accepted
+4acc73,86c030ab472e06ffa8572e500b3d8c87771ac88bb88001269f67db95613c19b9,"57 ÷ 10 = 5 (ост. 7)  
+Відповідь: 5",668,697,True,False,5,accepted
+4b79e6,db4519476df8ce09f653a2aacdd4828318c49b56fe8523030646bcada2e8d6d0,"720 * 0.6 = 432.0  
+Відповідь: 432.0",1767,1799,True,False,432,accepted
+4be3bc,7171d38cd01334636335e7aadab71239ed3e26198a8982dc5296b8ee6d31d317,"412 → 2  
+862 → 2  
+667 → 7  
+655 → 5  
+915 → 5  
+791 → 1  
+773 → 3  
+277 → 7  
+
+Відповідь: 2",518,586,True,False,2,accepted
+4c716f,0ae8da37fc83ccb319b1b80ef5bab74015cc689ad4f36d9833b01547bf4c59f3,"57 + 16 × 7 = 57 + 112 = 169  
+Відповідь: 169.0",1931,1971,True,False,169,accepted
+4c8da3,904d1beec9e2a1bd91146d0fafcc51924dc0545fcc851123f4b002d9370f3fdc,"59 × 82 = (60 - 1) × 82 = 60 × 82 - 1 × 82 = 4920 - 82 = 4838  
+Відповідь: 4838",545,610,True,False,4838,accepted
+4d2ecb,ca01b2ee72a0ac36520baafd166228e97a97cee792efd6837f64579c4dc6e1e2,"16584 : 8 = 2073  
+Відповідь: 2073",465,495,True,False,2073,accepted
+4d32a8,4b10d99d165aedc15fa8ad10cfae5ea605bac833a5c877187fb1b4fd9b7aef33,"361 - 340 = 21  
+Відповідь: 21.0",1935,1963,True,False,21,accepted
+4d5fad,c89a5fe6a8c18967bf666b13f15a8809769a7c3e3893bbb8b828eafea3c7b861,"38 × 59 = 38 × (50 + 9) = 38 × 50 + 38 × 9 = 1900 + 342 = 2242  
+Відповідь: 2242",1072,1138,True,False,2242,accepted
+4dc1de,9cd6bf92520017d21907061531aee98fbd2458964d1694f3b82858daff18b3b7,,0,2048,False,True,,thinking_unclosed
+4dcd35,73c08fc90031958876f92d5b757546fa366a028b55fd9280b39c2911d2091e7d,,0,2048,False,True,,thinking_unclosed
+4e0e88,9e9ed7a5aed7024928a609702e6007b54c858196ed733967301f8cb008564dc1,,0,2048,False,True,,thinking_unclosed
+4e99b5,f0e7bfe47183d4bb48d14d8baa70ed481df250066941599d1e50b21113f83653,"20 * 60 = 1200.0
+Відповідь: 1200.0",1333,1365,True,False,1200,accepted
+4ec0a9,526dfd0db16ede4f6a67294b9739ea134deb4ea07e5df6d69c8d44db35713977,"829 + 693 = 1522  
+Відповідь: 1522",311,341,True,False,1522,accepted
+4f0bcb,cfe66559b1836fc7a6838129f28420ff3e145efdca4aea281a439a2aa853fbe4,"x = 283 + 241  
+x = 524  
+Відповідь: 524",440,473,True,False,524,accepted
+4f5d61,824e54f9df7af13545f1518bdb125c4ecb7f04c041eb6fccf8d15f9eeac6e460,"626 : 1000 = 0.626  
+Відповідь: 0.626",473,506,True,False,0.626,wrong_answer
+4f77ab,143823ad4784adedfbe42fcd4428b64c019788f0a4b505817622d2427e3361e6,"285 × 33 = 285 × (30 + 3) = 285 × 30 + 285 × 3 = 8550 + 855 = 9405  
+Відповідь: 9405",664,734,True,False,9405,accepted
+4f8ef6,1cfdcdf248dfb207a9d402e53152ed4e60c9518333d2e63693a5f616186cf536,"27 ÷ 18 = 1 (ост. 9)  
+18 ÷ 9 = 2 (ост. 0)  
+Відповідь: 9",830,875,True,False,9,accepted
+4febec,2ea4a10b9df3e11ade2cf31e0ad0017da0cd67860fd4c270a41f10c2400afbf0,,0,2048,False,True,,thinking_unclosed
+5007b4,95f2fa5835630d80777f51bec59e2363ea03994bfafa7e6d550299c53f2b5623,"5006 → 5000  
+Відповідь: 5000",1404,1430,True,False,5000,accepted
+50145f,4b07cde716beadd987228c7b5923ab63396361cb62a87f4c63c6cb31303cbd56,"794 - 316 = 478.0  
+Відповідь: 478.0",1969,2001,True,False,478,accepted
+502a93,15418c66e8d7a446b3493fc99b783c826c5a0e8b0442493cff9c286dca97aceb,"300 → 300 % 10 = 0  
+Відповідь: 1",520,548,True,False,1,accepted
+504d7d,92b579b2b328b50c24e4e208a929d8faa435134b5887298813c855ac7c6b371c,"1818 : 3 = 606
+Відповідь: 606",1767,1794,True,False,606,accepted
+506719,d5cc8720a9f6456d600b2ccd5896de1855c362497850f824b81c8e6309508458,,0,2048,False,True,,thinking_unclosed
+510591,751fac405f2aab4057ee60f1b49c16f6cf549de5fefa5b7d71b207281088da7a,,0,2048,False,True,,thinking_unclosed
+513c69,2d332768f88ae06d54e81c15ae078af5cb1b1adbf6325ea6c8df26c962bacacb,"x = 439 - 72  
+Відповідь: 367",291,316,True,False,367,accepted
+51478b,7a7cd9fa1d7abfe12d09f26c82e619485a892abcd722fc8ec1252c5dbca83fe1,,0,2048,False,True,,thinking_unclosed
+51b493,03c111d93f80572b2b853bd81d1c53bc33025cc6c8cb0cb81f55360d2b103c5d,,0,2048,False,True,,thinking_unclosed
+51cc27,4d1bf7434e7b1534dd4e8ca4c54377fdde06d3b86957cc9eacfecf6169cf8274,"320 / 32 = 10  
+Відповідь: 10",613,638,True,False,10,accepted
+523901,27f80ddaa8e528e7b9eec0109b54ebddc8feea7a7a2ce74ee738daeccc0a4b46,"7 * 10 = 70.0  
+Відповідь: 70.0",1720,1747,True,False,70,accepted
+529a3e,704f68c8ffe41d7fdead49e7253e2f4c9c09ccbd751e418cf32962e65f106431,"162,4 : 100 = 1,624  
+Відповідь: 1.624",329,363,True,False,1.624,accepted
+529c0c,6d3d9f733702b7548335353bbf0a205b91ab932a0d2f73b402babbbd25fff919,"1208 : 4 = 302  
+Відповідь: 302",282,309,True,False,302,accepted
+53069b,ba2ecd92944bbe40889ccfc9e36cd70230049c1efbbe01212cd0a14842cefc7d,"11 * 4 = 44  
+44 * 5 = 220.0  
+Відповідь: 220.0",1614,1653,True,False,220,accepted
+5334c8,903a9d083ef2ed046743c6211e01e10bc32d8009fb329c574543318e548fa4c8,"3 * 4 = 12.0
+Відповідь: 12.0",1439,1465,True,False,12,accepted
+534f73,15eb2940a63db5c1f367a2392c74c23997e6fa84756398e7df63bd251ecac1fc,"320 % 10 = 0  
+420 % 10 = 0  
+Відповідь: 2",801,835,True,False,2,accepted
+535d36,edaf97004371a5052364978acf0edb781c9e3e7a0392b36e0185a17736fcf440,"243 : 9 = 27  
+Відповідь: 27.0",1524,1550,True,False,27,accepted
+53758e,8733fa458aeb9c740eae0e16d99767e65bc39d3376086b41589354f2688ab596,"30 ÷ 10 = 3
+50 ÷ 10 = 5
+Відповідь: 3",875,909,True,False,3,accepted
+538539,cfd1d1e5158cccd360904bf530ea64013926270c2a5b1f4de4df248b5f2d28a6,,0,2048,False,True,,thinking_unclosed
+53b875,068bcc0850077fa49d1dd846f9ab21bdd4d5b2b222db609b2bf5d29b1e38de5f,"17 × 3 = 51  
+83 + 51 = 134  
+Відповідь: 134",778,814,True,False,134,accepted
+53c0d8,74787e7fcde3d61bc882976742434b4c31243096480bd421bd74be61f0cc18b5,"162 * 2 = 324.0  
+Відповідь: 324.0",1424,1454,True,False,324,accepted
+53cf06,1cfe54ede96d96675203b20d852516c5bc3c524ed9c77d841126423692a2e813,"9 + 18 + 19 + 6 = 52
+52 / 4 = 13.0
+Відповідь: 13.0",1130,1174,True,False,13,accepted
+544f40,b97146222c6d91a45fa8d44e5609cdc85fa44def581016c3e0d866099dd841b7,"92 * 0.25 = 23.0  
+Відповідь: 23.0",1438,1468,True,False,23,accepted
+5497db,419b2813c18b883f86ad970e7aa99ab7e10d3859edd4f44863610af28bafafd1,"765 - 658 = 107  
+Відповідь: 107",559,587,True,False,107,accepted
+54b323,1dd0d1f6708d7806e1639b6aec42b5f51f4c527eea4b9188704210065da694b9,,0,2048,False,True,,thinking_unclosed
+54e4e4,c1ffaea610e7c42daefbba86c66e369082652adfe979ceb4ebbd0c4ddb9f2d80,,0,2048,False,True,,thinking_unclosed
+5581eb,757d06f6c353b193097c1966e75652f274ee5f1a54ba5e08a594ef273b8958da,"112 - 14 × 4 = 112 - 56 = 56  
+Відповідь: 56",208,245,True,False,56,accepted
+55bce3,a776ebd18651ab5e23a869ec25d65a5406547e4116f2fac80360b419a3e5b68e,,0,2048,False,True,,thinking_unclosed
+5614a0,bb84b465f70625788dddc69c922331a8d85bb936d322ab49dccef1eb7f7c86e1,"10 см = 10 * 10 мм = 100 мм  
+100 мм + 7 мм = 107 мм  
+Відповідь: 107",150,198,True,False,107,accepted
+5620e8,deeb3444637801713922fee3d09a9ba0a344b2f154b5aa82394006236490b33d,"64 = 48 + 16  
+48 = 16 × 3 + 0  
+Відповідь: 16",823,860,True,False,16,accepted
+564ba8,276ce1859835575856817b4b37e73bd32d2afd53fc8a6778a7359c4e44cfe5e8,"41 ÷ 4 = 10 з остачею 1  
+Відповідь: 1",483,513,True,False,1,accepted
+565dbf,e3d912ecd1d25c9e9a9c7af909b67242a6586eae142a2d04233ff13658d70378,"17 * 1000 = 17000  
+17000 + 263 = 17263  
+Відповідь: 17263.0",1427,1479,True,False,17263,accepted
+566273,f67d18ad47e5b5a4a79da6051fcecb9ee92c99857e62945b84e69ceb0da19087,"2+7+2=11  
+7+9+6=22  
+8+1+5=14  
+2+2+5=9  
+5+7+6=18  
+7+2+8=17  
+5+4+6=15  
+4+9+6=19  
+Відповідь: 2",1949,2032,True,False,2,accepted
+5678db,fe6c92b6182a1b4721987d2d407b9aa1ec14d9f500db42bd17ef121297f494ee,"12 * 12 = 144  
+144 * 12 = 1728  
+Відповідь: 1728",451,492,True,False,1728,accepted
+568d8b,08ccc397f8fd5ee4cb275b0fa322709363c7e80d3ba0201247db3c4c0c6bc420,"39 + 38 + 49 + 50 = 176  
+176 / 4 = 44.0  
+Відповідь: 44.0",1837,1885,True,False,44,accepted
+56a5b0,b92a335463c8ae6a53f321062eb5616056ebdaba2c51dff33a88ad81fb7b827c,"25% = 0.25  
+0.25 * x = 94  
+x = 94 / 0.25  
+Відповідь: 376",352,399,True,False,376,accepted
+56c19f,98e6e804beaad5898ef45a532bc383bf8a9c8685107b768106e4bec72f128b89,,0,2048,False,True,,thinking_unclosed
+5738f7,0a4e3a5770ea7543570bac3f514f021f643a2ffdcb3e8f766b9ee159ba0bd8ae,"394 × 40 = 15760  
+394 × 6 = 2364  
+15760 + 2364 = 18124  
+Відповідь: 18124",1137,1200,True,False,18124,accepted
+573f51,e214f97a5fd60bbe4a5a0851ca5c89d4b1e96c4299062900c77b5cb070f87a59,"126 ÷ 7 = 18.0  
+Відповідь: 18.0",1714,1743,True,False,18,accepted
+577d37,77e4ca627dfe28a6b5ee923d542cefdd7041a8f4b2fdefd0738bcd20690bae5c,"931 % 10 = 1  
+242 % 10 = 2  
+232 % 10 = 2  
+557 % 10 = 7  
+741 % 10 = 1  
+155 % 10 = 5  
+390 % 10 = 0  
+587 % 10 = 7  
+
+Відповідь: 1",711,811,True,False,1,accepted
+57c990,bada948e5036627468845bd9a55fdff25ef04ee8e9b9b4c6d3a6868abf1e970d,"494 + 135 = 629  
+629 - 289 = 340.0  
+Відповідь: 340.0",1944,1990,True,False,340,accepted
+57f36c,4712cb8a25a515cdc8224ae12a0a283caa12aa1acdb16d36a09a83997e1e08b6,"7 × 9 = 63  
+65 + 63 = 128  
+Відповідь: 128",822,857,True,False,128,accepted
+5814b5,49b1d083cbafaf201b03a863684edef087d7af568a6afcdfc2bedc20b3b0f8a2,"520 - 100 = 420
+420 - 30 = 390",2021,2048,True,True,,token_limit
+58260a,60be39d6c211b72b3d3ebfc78a8b1d077c098725df077e94a569441ee23d01c1,"6 × 27 = 162  
+165 - 162 = 3  
+Відповідь: 27",1821,1857,True,False,27,accepted
+585158,6b0dc0ed722a20aebd748088c3474241081ee050d41248526e87e46d1f6d4e96,Відповідь: 7.0,1317,1331,True,False,7,missing_reasoning
+58fe90,1fbb5977d7af56af458cb2b8d4f18229d36b5b3cb868bcd79e2d870e03ed3518,"228 % 2 = 0  
+372 % 2 = 0  
+328 % 2 = 0  
+312 % 2 = 0  
+
+Відповідь: 4",771,823,True,False,4,accepted
+592357,c532069db0836a0dcb1e1bd77da1302201d4b187183c9bf3ad48df740b9d94af,,0,2048,False,True,,thinking_unclosed
+593840,de51bb4fca75a81111b7087413d02a180944ee5d561b4fbf52dba445e65acc37,"1600 / 100 = 16.0  
+Відповідь: 16.0",1817,1848,True,False,16,accepted
+59961c,2119cc4728081ee993ba7587b38b52c0a8af06bdd86d87f9814aa2f0551b8430,"15 + 12 + 19 + 21 + 13 = 80  
+80 / 5 = 16.0  
+Відповідь: 16.0",1693,1743,True,False,16,accepted
+59a071,a946be4898ac1a72955ef32ebab85147841b488322f63364bb2d43e20a160c14,,0,2048,False,True,,thinking_unclosed
+59a4d8,161042d14736d0b7f3e972602aa29eeaf6e8287723fc72b24975aac4332bf5a1,"927: 9+2+7=18 → 18:9=2  
+585: 5+8+5=18 → 18:9=2  
+484: 4+8+4=16 → 16:9≈1.78  
+912: 9+1+2=12 → 12:9≈1.33  
+989: 9+8+9=26 → 26:9≈2.89  
+792: 7+9+2=18 → 18:9=2  
+981: 9+8+1=18 → 18:9=2  
+675: 6+7+5=18 → 18:9=2  
+
+Відповідь: 5",1418,1615,True,False,5,accepted
+59c901,4c001c288a1c23d3979ee9a0735c73850cdf6c1470fbc0102c3f6192be44c80a,"545 % 5 = 0  
+809 % 5 = 4  
+484 % 5 = 4  
+987 % 5 = 2  
+672 % 5 = 2  
+139 % 5 = 4  
+233 % 5 = 3  
+943 % 5 = 3  
+
+Відповідь: 1",595,687,True,False,1,accepted
+59d689,6781b505db620ca908f9838394724e7d2fa667fb8294e011b1db6c8399416779,"470 / 10 = 47.0  
+Відповідь: 47.0",1257,1286,True,False,47,accepted
+5a091f,44984b7b207f7f0425acc11ec32dc09a21617c0589850fcef6ea7286dc548f74,"610 - 498 = 112  
+Відповідь: 112",623,651,True,False,112,accepted
+5a5fea,256387655eb087e04f9df2377dc0d5c1d3bc924a540989a91821f0558a6eb02f,"5,13 - 4,4 = 0,73  
+Відповідь: 0,73",882,913,True,False,0.73,accepted
+5a7cfe,e587e87d79aae5dbaac83c1524ddeeb3ad8962c3a681b25e905093fb0a6d34ab,,0,2048,False,True,,thinking_unclosed
+5a9157,07de666184caea233a1b1040788d927363bb981032411d4e18de0a5eb33f7b50,"51 * 60 = 3060  
+Відповідь: 3060",374,402,True,False,3060,accepted
+5a9aad,34d60b53b12f39ad4acb9da818417223087976cdfb679a01c03d8bf16bf82b77,,0,2048,False,True,,thinking_unclosed
+5aabbc,8064daa6bc1f519ea6ac18b0c1e0f538b7986913f4dfed4e909324536641aeac,"9,87 - 1,4 = 8,47
+Відповідь: 8,47",1273,1304,True,False,8.47,accepted
+5abc12,2be4fa78b127873dd4f64f69a98b02562cfbaff343fc839735fd5cee1d03ed23,"422 × 29 = 422 × (30 - 1) = 422 × 30 - 422 × 1 = 12660 - 422 = 12238  
+Відповідь: 12238",788,861,True,False,12238,accepted
+5abfb8,270e6d821ad7b968bc3021277664862fd148d095b2e1e6fde5774952ff07c977,"58 + 110 = 168  
+168 ÷ 12 = 14  
+Відповідь: 14",321,360,True,False,14,accepted
+5ad494,8165ea83db76df84bca06c2cdd92fbb17890067b89f6db88b171ca3e509d7241,"58 * 1000 = 58000.0  
+Відповідь: 58000.0",2005,2041,True,False,58000,accepted
+5bc84a,18062a82366b945bc04455087e6f858c23dad1da572bc34dedb080a9c88348ef,,0,2048,False,True,,thinking_unclosed
+5bc8a8,8e0a700cf79645d8e8b1eff45fedfacb9c13ccf4b2229f2176d0e1639eab0469,"62 ÷ 7 = 8 з рештою 6  
+62/7 = 8 6/7  
+Відповідь: 6/7",694,736,True,False,6/7,accepted
+5bd50c,53610cd6b8d51510dbcd5a2a4f21727da3cb3223512ebf53ad3721a9bf565b4b,,0,2048,False,True,,thinking_unclosed
+5c10bb,8dd7cbbbed674e8cd6c4f5976c3f750ca716dbc87d8bb43a7b48e21e8af1e597,"9³ = 729  
+729 + 24 = 753  
+Відповідь: 753",1033,1068,True,False,753,accepted
+5c3403,6de901f5d0125e009fd9d0118f92b843e901b50081cfdc5845cef3b59a8be72d,"28 = 2² × 7  
+8 = 2³  
+НСК = 2³ × 7 = 8 × 7 = 56  
+Відповідь: 56",496,546,True,False,56,accepted
+5c61c9,7267b6bc64c7590093c2706f550115978c5481148786499682bb84b878dcd660,"27 ÷ 5 = 5 ост. 2  
+Відповідь: 5",1111,1137,True,False,5,accepted
+5c969c,88e6d66d0cbeebd1e018b84d4cf908593ddc9745cf89c21e1deb9525e6ad779f,,0,2048,False,True,,thinking_unclosed
+5d0b5f,b76bcc450edea78ca40587afc5b728407ae0456e4d0ef9a23bff283a75a1543b,"15 ÷ 2 = 7 з рештою 1  
+Відповідь: 7",478,506,True,False,7,accepted
+5d4458,cac586e4e6722c5cf1d464a815a30f130f27e5e1ef3f582d96de5cbb8cec739e,"100 ÷ 20 = 5  
+120 ÷ 20 = 6  
+Відповідь: 6",492,528,True,False,6,accepted
+5d501d,79cf8a5391d5bd089504dc986ef95b6f26d86bfaaf70ea39eb98612a0a048d5f,"944 ÷ 16 = 59.0  
+Відповідь: 59.0",1112,1142,True,False,59,accepted
+5dac4e,3f99cfc30d6300145aecbe43190f3ac86e9c76889f72c4b0f5944ab61db488f2,"348 + 65 = 413  
+413 - 56 = 357  
+Відповідь: 357",342,382,True,False,357,accepted
+5dc770,ed710b84e08390bbb325f63c77377ba59e21e8443b970c9c9bc2c6416b774137,"23 + 16 + 15 + 30 = 84
+84 / 4 = 21.0
+Відповідь: 21.0",1482,1528,True,False,21,accepted
+5dfb9a,54ad37fdfd179f8dbcd78b1db55dd91a037969803fdf65b9b9ab9800c427f9f2,,0,2048,False,True,,thinking_unclosed
+5e2d70,92f7c7f6b887761fa7e88d05adec9254bd23dd47857284f886185bf8e77321ed,"322 - 99 = 223  
+223 - 30 = 193.0  
+Відповідь: 193.0",1792,1836,True,False,193,accepted
+5ec0c2,b3d0c40aef2acffef849cca846925d3283bda0261498ccd303835d85bffe40c3,"5,8 + 4,3 = 10,1  
+Відповідь: 10,1",484,514,True,False,10.1,accepted
+5f08a8,1bd325c7a8bc12d84f4382b6a68364403bc23019279702fe676b394b62751225,"43 * 60 = 2580  
+Відповідь: 2580",281,309,True,False,2580,accepted
+5f5271,6d405820cb7b083331f94691f73542ae8f89c741982bc250bc0b89cea75d7bd8,"220 / 10 = 22.0  
+Відповідь: 22.0",1315,1344,True,False,22,accepted
+5f649a,49895386acfae177924ee5b0434e274cb4d138f0b960a99ef90e753ad329349e,"56 = 2^3 × 7  
+16 = 2^4  
+НОК = 2^4 × 7 = 16 × 7 = 112  
+Відповідь: 112",1574,1630,True,False,112,accepted
+604574,d3e2aa5239d6e42eaab4f51c1f0f0f654127dbb5e18f397d409da4c65b366bc2,,0,2048,False,True,,thinking_unclosed
+608f02,d9bf056c9c9580cf9fee796d72dac4bf5f63d0e81d4fd8206571acd4da35bd80,"74 × 65 = 4440 + 370 = 4810  
+Відповідь: 4810",1302,1341,True,False,4810,accepted
+609d6f,48e73e193fe007e47b6608780907e4d98354b901c9415830fde085ad4afdc60d,,0,2048,False,True,,thinking_unclosed
+60c700,81df66b21d7381481ca4b6a4f5a931f871eda95904ef88d47bef6356e8ba403c,"240 ÷ 5 = 48  
+245 ÷ 5 = 49  
+Відповідь: 2",1294,1330,True,False,2,accepted
+60d9e4,af3813e2e23ed967abb9ffce382d63e4d9f01503307fb297e41f5db3b92c2eaa,,0,2048,False,True,,thinking_unclosed
+60f823,d15fa3426a1f07ede369666517e0c581caa08d92e194b8badba8fa7f2810f00e,"240 / 4 = 60  
+Відповідь: 60.0",1474,1500,True,False,60,accepted
+61924d,32c975422e57174166d0231a33c2d925d5286542abf428e961bb2a25bd55f9b3,"118 ÷ 6 = 19 ост. 4  
+Відповідь: 19",893,922,True,False,19,accepted
+61b259,c7188163aee87944e81a21dbf2c40a6e8fdbe355e23fe6101d07aea141c13bd1,"52236 : 9 = 5804  
+Відповідь: 5804",1195,1225,True,False,5804,accepted
+61bf2f,9a31b7f6561d42e00fa25800a34c00629c9f5849f697123f56f16355b7f82604,"1026 / 57 = 18  
+Відповідь: 18",374,400,True,False,18,accepted
+61dba7,4301540880201efa3a9ff8db63677be892a58b9218abfa5fca032774e46fecf4,"65 ÷ 7 = 9 з рештою 2  
+Відповідь: 9",544,572,True,False,9,accepted
+624958,8c3d0e14f06e5ea4acae4db7d33770a02673db070a3d69bcb2570f524557caff,,0,2048,False,True,,thinking_unclosed
+62536f,302b1b0723b6ec7d88019acacd5f72419fdddb72d8ecc611317f6b5d6e262544,"171 / 0.75 = 228  
+Відповідь: 228",651,680,True,False,228,accepted
+628a4b,ec23c90259392014b836f903a4cac09e725bfd38300fb4f48a3b575857b05a2b,"56 = 2³ × 7  
+64 = 2⁶  
+НСД = 2³ = 8  
+Відповідь: 8",603,644,True,False,8,accepted
+629f7a,14ee1e224b11e98b2cc68fb016f2e5e8f81d0407dc36992b3750a6517aa0c309,"24 + 22 + 32 = 78  
+78 / 3 = 26  
+Відповідь: 26",600,638,True,False,26,accepted
+62d987,17977d7f383d14675bea92c3c15f655b22ce3f0d167cd7186d52831ab5f688fc,,0,2048,False,True,,thinking_unclosed
+62e782,ee2e13803200681e8d9be3e0e07f616f32cbf99feddda4ef8adbfe0ffa452ac5,"56 = 2³ × 7  
+64 = 2⁶  
+НСК = 2⁶ × 7 = 64 × 7 = 448  
+Відповідь: 448",644,700,True,False,448,accepted
+630c9a,cd9fb1bc90e9ed4f8ab7c35290182da1810b4d6c4821bbcf0c43c6e718c3c94a,"3 * 12 = 36  
+36 - 9 = 27  
+Відповідь: 27",378,411,True,False,27,accepted
+632d57,d4b2dea67912020fb8adeaa75651d2461e569a959f2d8e1aa40c638554431dbe,"636 → 6+3+6=15  
+529 → 5+2+9=16  
+815 → 8+1+5=14  
+175 → 1+7+5=13  
+245 → 2+4+5=11  
+853 → 8+5+3=16  
+270 → 2+7+0=9  
+174 → 1+7+4=12  
+
+Відповідь: 1",648,771,True,False,1,accepted
+6381b6,630c0419fe7be8d72d80e0c31106786f8377136c01336ead8b79f02e3da61b60,"24 : 6 = 4.0  
+Відповідь: 4.0",1100,1125,True,False,4,accepted
+64815e,3bb7ca3cda88687bb97de077473091012463709123eddafc3f327577b7a0fa26,"4³ = 64  
+64 + 15 = 79  
+Відповідь: 79",211,242,True,False,79,accepted
+64e572,7d8abe139cd6bd1310bf197038d922bae064e286250a9663c81b418426758785,,0,2048,False,True,,thinking_unclosed
+6504eb,742073126f7b356829e81776e54ec4edb45220da695b6fd3b98652122e903dc5,"844 → 8+4+4=16  
+361 → 3+6+1=10  
+144 → 1+4+4=9  
+347 → 3+4+7=14  
+118 → 1+1+8=10  
+549 → 5+4+9=18  
+423 → 4+2+3=9  
+156 → 1+5+6=12  
+
+Відповідь: 3",1620,1742,True,False,3,accepted
+653af4,6828368004ba6decc37d85a681e426d04cc8db3cb279f07e3ec5a5c4459db4f2,"494 - 219 = 275  
+275 - 152 = 123  
+Відповідь: 123",405,447,True,False,123,accepted
+65b00a,040dc7253a09c1357e08899bf8fdede8251b0b4ebca766e2c5dce852eba0949b,"289 + 717 = 1006
+Відповідь: 1006",1664,1694,True,False,1006,accepted
+65ed0d,10e1104619b83bb46288656606ecfb4569245f6fd5480e981f14b278781bcb7b,"869 + 746 = 1615
+Відповідь: 1615",1625,1655,True,False,1615,accepted
+661602,8e1651e2c49530740f3627a58f9893ecab82158f982b97f5d63cd186c42037db,"676 + 366 = 1042
+Відповідь: 1042",458,488,True,False,1042,accepted
+662f28,75a0ba39c9cd267004e0106f789e458a04eb04e7269f64084531911ae607672a,"8,4 + 6,8 = 15,2  
+Відповідь: 15,2",616,646,True,False,15.2,accepted
+664aaf,4e39a7e9da43a60463610905d7d504cfaf07219bd912f601f85edbfb950f847b,"1800 / 60 = 30.0  
+Відповідь: 30.0",1426,1456,True,False,30,accepted
+665903,814dd16d18570fe872e6566dc8d15eb66539cb515358534ea0e11e81bad8f5f9,"x × 2 = 20  
+x = 20 ÷ 2  
+x = 10.0  
+Відповідь: 10.0",1385,1427,True,False,10,accepted
+6664a0,134c6e42228bb5563c652ebcbcd09dc482193c79df4dc2e97efb19fed78fce33,"60 ÷ 6 = 10  
+66 ÷ 6 = 11  
+Відповідь: 10",280,315,True,False,10,accepted
+66ba35,81b0281485f66f7eff3a1ed81da27aa0b8c8bc523fd36afa91bf008e4a397633,"70 / 5 = 14.0  
+Відповідь: 14.0",874,901,True,False,14,accepted
+67117c,f5eb7d1eb4b9b16ba3263ea65d20ca2618748244d0ceb2328f7ca7bc85287c57,"156 + 702 = 858  
+Відповідь: 858",520,548,True,False,858,accepted
+674a60,934165f2cef093e000101c19486943bb06d1c00d92cfa3faf838c5af98965539,"355 - 311 = 44  
+Відповідь: 44",463,489,True,False,44,accepted
+677819,3de17bb94836d3ee330887586399bbf159b783a9bdf8d57ca1abd1ffa17e812a,"12 * 60 = 720  
+720 + 58 = 778  
+Відповідь: 778",279,318,True,False,778,accepted
+681dce,6c77bc242db28dae61d5e2bd4f04745880cfc0afeb1c62af13f8b2363d8432b2,"25 * 9 = 225  
+Відповідь: 225",361,386,True,False,225,accepted
+682a99,12e36e36dc121d92eb54bcb5892cc68c9ddcd46aa12d01cce0f1750e9a15ccd9,"126 / 0.2 = 630  
+Відповідь: 630",369,397,True,False,630,accepted
+68348e,a453000dbc6d01ec2e659e00706d40dc89b0e9e5b9f78ee3a6ab0a0cfa260924,"30 : 15 = 2  
+45 : 15 = 3  
+Відповідь: 2",326,358,True,False,2,accepted
+683c56,09f50eb34c40e84971940890eb32e8f9825ff50fcca93d1bea1bff183e3ce088,,0,2048,False,True,,thinking_unclosed
+6858ef,51a5a1142c190d8648ab3220468f99cb9034e3480172865758c8794d4d36b406,,0,2048,False,True,,thinking_unclosed
+685be8,6bd480422a4560861384e607c350b413cf9f46635fd9600d17105800501e99b9,,0,2048,False,True,,thinking_unclosed
+6872d9,0d8d72ceec90b387e4ec1f85b45cea709cbe4911b0acba881b95e6d6c17710a9,"856 - 548 = 308  
+Відповідь: 308",639,667,True,False,308,accepted
+68b98a,b7d7dbd8100cefd30425eec7f316f09d545b1aa200cbbc604ef3d40dc7cb714d,"39 + 41 + 47 + 53 = 180  
+180 / 4 = 45.0  
+Відповідь: 45.0",822,870,True,False,45,accepted
+694bef,89fd8d209993d16a064d633000e2d28a62a137d4ad528a377ccb4d7b0c93dd07,,0,2048,False,True,,thinking_unclosed
+694d3a,fad90b4678acafd1d7d9f64dace785ad928d998e2d042f9bcbb1fb5282f18d9e,,0,2048,False,True,,thinking_unclosed
+69d529,9a8df007c9f02d08ac8769b4b3f6c371376e280b2f232f1ae14cda1786bb2e86,,0,2048,False,True,,thinking_unclosed
+69f396,9d9fd36272350ede3050ff9fab0744668ac15d372e16b23c0648a88a266c1317,"64 : 24 = 2, остача 16  
+24 : 16 = 1",2021,2048,True,True,,token_limit
+6a1e86,70f0f45be0283e2cc966ed8d17268ce40cb0e7ad959bbb5f4e24e68634805dd2,"611 - 178 = 433  
+Відповідь: 433",513,541,True,False,433,accepted
+6a797f,0ca3408f2652fb1b6c0f0fd6f5b29e6ed308403c213997788c538439fd6b3816,,0,2048,False,True,,thinking_unclosed
+6aa8b0,8162b93ca2636c05f2c3971f5da5785a2abaf83250b7917e6f0c052cd69942e1,"524 - 279 = 245  
+Відповідь: 245",664,692,True,False,245,accepted
+6ac8da,c823866da40802da077d09df10ca480f909474a2be768700cca4275b72a7e150,"20 * 3 = 60  
+19 * 3 = 57  
+60 + 57 = 117  
+
+Відповідь: 117",325,371,True,False,117,accepted
+6ae60d,1e55b6bbbb47105986f7dbf374454e381548fbaf1c4fd195e2d79b5d777cc604,"6 ц = 6 * 100 кг = 600 кг  
+600 кг + 44 кг = 644 кг  
+Відповідь: 644",429,482,True,False,644,accepted
+6af0fe,abd439b68b2437b6f4495045a68bff50c9e20197a56d8e013546e09f89e1b76b,"46 + 184 = 230  
+230 / 10 = 23  
+Відповідь: 23",542,580,True,False,23,accepted
+6af38f,e05e6325871d566bc0e32576756adc0312b9d8856ba0c029d0b6ad85e836f498,"9,7 + 8,9 = 18,6  
+Відповідь: 18,6",500,530,True,False,18.6,accepted
+6ba679,79100711be482d19f8ceb8c08ecd9e4fdfe25bdb5a652b121fe066a557e7e3c1,"250 : x = 10  
+x = 250 / 10  
+x = 25  
+Відповідь: 25",984,1024,True,False,25,accepted
+6bad6b,b7d28ace96e4485d7312d929fbe6331b601e2147e094f0b0875a867cbc3d35a8,"604 + 688 = 1292  
+Відповідь: 1292",1373,1403,True,False,1292,accepted
+6bc99b,f739068ca4b4ae71173f3b514cc5a576a63d8f92a737658468848205881ddd08,"265 * 0.6 = 159  
+Відповідь: 159",685,713,True,False,159,accepted
+6c3451,79c053bf0ce1d29e311f010346e81e1ace2183fe53cb8c944031d05c67a085ff,,0,2048,False,True,,thinking_unclosed
+6c3f40,cbb9c52f67bb0d5b7bfd132d9833163ca7133827537b7d6e349bb8d815e5747a,"28,44 - 27,5 = 0,94  
+Відповідь: 0,94",1880,1913,True,False,0.94,accepted
+6c4e7f,f47f5530e79be9b84c58205cb340b6dba2bee02a863a2c9ca3b8d665a36aa876,,0,2048,False,True,,thinking_unclosed
+6c7000,d4bf8f0f4f115e56157f4ea46bd17a445862fe9079b8d38edd7087cee9ae38a0,"60 : 45 = 1 (ост. 15)  
+45 : 15 = 3 (ост. 0)  
+Відповідь: 15",523,569,True,False,15,accepted
+6cb34e,57b698efde3dfe81b3ffdc73a3cbe449ce6abea24a628d937a64d7a96e478da5,"32 : 48 = 1 (остача 16)  
+48 : 32 = 1 (остача 16)  
+32 : 16 = 2 (остача 0)  
+Відповідь: 16",318,384,True,False,16,accepted
+6cb984,9147ffb072af8922d4afca04e2011a75dd16fd7a4ed70de824642f3794725957,"НСД(15, 60) = 15  
+Відповідь: 15",365,394,True,False,15,accepted
+6d5916,873e5190892346daa7015505d25d5dc73bade0e5850525e5df3af8d7257229a7,"90 ÷ 6 = 15.0  
+Відповідь: 15.0",1667,1695,True,False,15,accepted
+6d5cf5,8b3b8fdd98e39f58fb4c3cdcd0a1ce781b621db02bc7268a45c1ba7d5494361a,"3 кг = 3 * 1000 г = 3000 г  
+3000 г + 31 г = 3031 г  
+Відповідь: 3031",323,377,True,False,3031,accepted
+6d8aa7,a17c56e25cbc9ed46558bb363a8ca7a93eebd741fef84b4f5d9b656a55e7a999,"4,61  
+-2,40  
+------  
+2,21  
+
+Відповідь: 2,21",472,505,True,False,2.21,accepted
+6e0436,f27555ebffed4deed5c9c47f5ac5c01ec57cb2e8c1580952c202de5d4be8b691,"3³ = 27  
+27 + 26 = 53  
+Відповідь: 53",400,431,True,False,53,accepted
+6e45b3,1394087bfab9b879a0a1d9ff1b1715c9729d53001449ec99d7b25322bc1dea14,"3300 : 5 = 660.0  
+Відповідь: 660.0",1273,1304,True,False,660,accepted
+6e762f,c330f6589b330752f5431cb6098761c2758071c750b346f3dc811060f924b83f,"161 : x = 7  
+x = 161 : 7  
+x = 23  
+
+Відповідь: 23",864,902,True,False,23,accepted
+6e8484,55d42eb9146227334bb7b347c1241ef5a6a9796d708443d7eec34d5d47e26132,"5701 → 6000  
+Відповідь: 6000",718,744,True,False,6000,accepted
+6e8786,2e830578f0a3ec9cd933d4525ec57090c1eb34f8bfb4a239ccd5d435c2e6580c,"40 = 2^3 * 5  
+56 = 2^3 * 7  
+НСК = 2^3 * 5 * 7 = 8 * 5 * 7 = 280  
+Відповідь: 280",712,777,True,False,280,accepted
+6e9e5c,61f100f0bd4238cc92ee1afa3bacbfb185c61547efcfebc25b86c3c085e0b998,"12 км = 12 * 1000 м = 12000 м  
+12000 м + 139 м = 12139 м  
+Відповідь: 12139",258,319,True,False,12139,accepted
+6f59c5,30dad31230e5e19e6615ece026d164db06e2c43c9cfb181db0e78ab1f8719d2e,"2700 ÷ 60 = 45.0  
+Відповідь: 45.0",1453,1484,True,False,45,accepted
+6fa525,135abe77933547a67a0e015ecd00f69dc51bb858512ada44f0202260ceb35cd2,"72 + x = 427  
+x = 427 - 72  
+x = 355  
+
+Відповідь: 355",173,215,True,False,355,accepted
+703e53,583dc03c9ae73c3f14a8b5bfdcbcf0936c371c7abb976481eab41288c223c6ba,"5,5 + 6,9 = 12,4  
+Відповідь: 12,4",586,616,True,False,12.4,accepted
+70c313,89ea67178e0bcff399d1350cf33c45298c4dbe9864b8a75dabe50d88564b2fc2,"6,25 - 5,1 = 1,15  
+Відповідь: 1.15",423,454,True,False,1.15,accepted
+70eb9a,d27687322226eed0f08f47a836b3e93937df43a020704dfb4665f573eb643bdd,"208 + 465 = 673
+Відповідь: 673",400,428,True,False,673,accepted
+70f1a6,925157370c325690c5e0ebc6cb0528a7de3ef046988fb6e52518f40d442ca38f,,0,2048,False,True,,thinking_unclosed
+7158b3,0cb5db1bff6ec13140b61fba6bcedad98d026315c8554ca504e0e4b66b04efca,"2,716 × 1000 = 2716  
+Відповідь: 2716",1415,1448,True,False,2716,accepted
+7173f0,1cc20189b0ec86a791989454a51c815dc2fbaa6fdd6a9be338a5bac5158ca7cc,"28 ÷ 14 = 2  
+154 ÷ 14 = 11  
+Відповідь: 11",374,411,True,False,11,accepted
+718013,8f2f8b9751e6fcf651106be7173ec70cc07aab465ea0ed348bfd8e53e90703c2,"54 ÷ 48 = 1 (ост. 6)
+48 ÷ 6 = 8 (ост. 0)
+Відповідь: 6",1479,1522,True,False,6,accepted
+718a3f,a465c1c7f44de1157855c025abbb67aa4ec0fe8f22510bf5f1826d43305525b7,"3480 / 60 = 58.0  
+Відповідь: 58.0",1776,1806,True,False,58,accepted
+719578,540780ad830c024171ec6f577baae7cbaa849b4acf0c24a5a008fae0c8500596,"63 ÷ 9 = 7  
+Відповідь: 7",419,441,True,False,7,accepted
+719f9c,bec9c9f505d45a1f0a50fd2225e68d4d3638a24ec71aac845abf512fce83190e,"310: 0 → ділиться  
+845: 5 → ділиться  
+490: 0 → ділиться  
+890: 0 → ділиться  
+498: 8 → не ділиться  
+374: 4 → не ділиться  
+493: 3 → не ділиться  
+803: 3 → не ділиться  
+
+Відповідь: 4.0",1646,1760,True,False,4,accepted
+727f0a,55ae39998b33f68748ef0bb0da99a2540256d24cb3d1383212ec006d59c17afa,"36 + 29 = 65  
+65 × 9 = 585  
+Відповідь: 585",487,523,True,False,585,accepted
+72888c,2860f618c1e70c463c8a727c5fc0a1ae7aae68925db62897298bce6c7546b166,"17611 → 17610  
+Відповідь: 17610",1096,1125,True,False,17610,accepted
+73025d,39f499ad4d8f053255380bb1adb9769336776a440379844258072c27f44e172b,"768 + 43 = 811
+Відповідь: 811",936,963,True,False,811,accepted
+730b89,52a09f839add730dd06d1575e2a9711247adcd2b769ada36f9165dd0efadf8e9,"8,7 + 8,4 = 17,1
+Відповідь: 17,1",1241,1271,True,False,17.1,accepted
+733c66,96e03c15861f2cda9593e69d60f05c61f27bee306c2cf6c06a8c439d8c6b6042,"5,9 + 9,8 = 15,7  
+Відповідь: 15,7",516,546,True,False,15.7,accepted
+7344fe,3333487460655a4acc94e4ece3528f59bc8e8d1b3ce0df0368ef4e0abb7900da,"34 + 36 + 23 = 93  
+93 / 3 = 31.0  
+Відповідь: 31.0",1624,1666,True,False,31,accepted
+73aa88,947c041cf41ef0a1479af46745cb62ce9b6d5adbccabc154d3a5ad059e0d3f7a,"1,9 + 7,2 = 9,1  
+Відповідь: 9,1",516,544,True,False,9.1,accepted
+73e72e,527393d0836babef0e3cb7b1480d694e3df9de1d6f56b4327b005dcad21fe725,"11 * 11 = 121  
+121 * 11 = 1331  
+Відповідь: 1331.0",1375,1418,True,False,1331,accepted
+73ff69,6c17418d459219d08640e1d810b697eede56aceb4c8c3486144406417a2f8636,"36 ÷ 6 = 6  
+66 ÷ 6 = 11  
+Відповідь: 6",478,511,True,False,6,accepted
+741152,bbc634af272a6827ed7041e992f6e090a14c6b73044d4d5258efe39e4bedaee1,"18 = 2 × 3²  
+14 = 2 × 7  
+НОК = 2 × 3² × 7 = 2 × 9 × 7 = 126  
+Відповідь: 126.0",1330,1392,True,False,126,accepted
+744be5,998d7410cd4ea1dcb5e93924f88928bbf37df3faa42a8a1fd57e241729e9d847,,0,2048,False,True,,thinking_unclosed
+74d0ab,37b8716c0c971446b19141b941aa548a739fbfbe2c660f045ef2f130a4d2e105,"9 * 7 = 63  
+63 * 3 = 189  
+Відповідь: 189",486,520,True,False,189,accepted
+74f09a,f63118947411b952b0755a985269080732c041c38eb3f16aab90dd0b3693e8dd,"476 + 604 = 1080.0  
+Відповідь: 1080.0",1411,1445,True,False,1080,accepted
+7506e7,77bc57154b353864d66fdd17ba19152532ac0a6ae210f7d3efb147033c0ceed7,"55 + 9 × 4  
+9 × 4 = 36  
+55 + 36 = 91  
+Відповідь: 91",285,327,True,False,91,accepted
+7510c3,936fbce2349392d68a49027533c162c78d25d211c1b088c403b6b249fe899580,,0,2048,False,True,,thinking_unclosed
+75113b,d1d4268450bd3abcfc8410d1e93fdb2612f8e7cd9ef97579a03bf2be0a12a1a5,,0,2048,False,True,,thinking_unclosed
+751b4c,3144813b318aae89d0ae10d3e37e04bd3897a65f3a17df2a9385a7a77f6b4c91,"699 + 665 = 1364  
+Відповідь: 1364",393,423,True,False,1364,accepted
+7543ad,c38c19e3182f40149c7672a06724c7cc8ee043df022df3e59525ea53a35bf7f5,"212 : 2 = 106  
+Відповідь: 106",480,506,True,False,106,accepted
+754b82,cb9fc469dc9dcac60848392dc24719d954472214b9671c162f10382d33b7a0a1,"249 ÷ 10 = 24.9  
+Відповідь: 24",1062,1090,True,False,24,accepted
+75572b,67e46dce131b75a0733e5add4998bec04ece5752a94c156ce690cdd4f95d75ab,"490 : 10 = 49.0  
+Відповідь: 49.0",1503,1532,True,False,49,accepted
+75d0ac,70d401387714bfce2f75109b979569100fc57783f24ac3f64586771ac87735d9,"58 * 60 = 3480.0
+Відповідь: 3480.0",1822,1854,True,False,3480,accepted
+764564,04da0284af38388f0aadb7c32c5673d253a3bde6e819a76487018b17a93c74d5,"13 * 13 = 169
+Відповідь: 169",1488,1514,True,False,169,accepted
+766a65,0961f6e3b0f4fc9ff4771f2b8f67e4d1ae9bfd5d51c33317423d3218f35e87bd,,0,2048,False,True,,thinking_unclosed
+76c326,977d04948d0cd84be839aa4fc886bf2a9b3b791e726288cc9acc18295facd142,"740 - 648 = 92
+Відповідь: 92",1098,1124,True,False,92,accepted
+76c79a,e362bf55bfd0cc20ed0a83233970b585db54d73afac2ff69baee0f2c0e148327,"8² = 64  
+64 - 11 = 53  
+Відповідь: 53",216,247,True,False,53,accepted
+7725d8,8a831c68adc6f20a1afa167615aab0bb90fef0b80ddd627ab7994b9a39200242,,0,2048,False,True,,thinking_unclosed
+77322a,662e2e024b048698b595376478768a833f2ec2296b67cf7a8ad7e146f0944a4b,"90 ÷ 30 = 3.0  
+Відповідь: 3.0",1032,1059,True,False,3,accepted
+774a47,3d1961794a0026200f10d06b0ffa78af6edab3fcd0f73bc9d3d39b532ccee8f7,,0,2048,False,True,,thinking_unclosed
+776d2c,5bc1c5b294db7b522e5e56f01546eb553e831e74b8b6b747abe6b16814b91e0e,,0,2048,False,True,,thinking_unclosed
+77908a,985f2c0bb6759bb33d3873c4eea79ff397a9efa668c24f7b23f9d1cf73e593a0,"4,544 × 100 = 454,4  
+Відповідь: 454,4",739,773,True,False,454.4,accepted
+779265,f7b4d82c981a25b3317a680bdffba0444861740069c0e8f49f22c486cef38241,"240 : 8 = 30.0  
+Відповідь: 30.0",1022,1050,True,False,30,accepted
+7793bb,aec3ee2588e93869d37a099b27e5726b787c26f3279c98f542a200c89b46c252,"0.2 * x = 144  
+x = 144 / 0.2  
+x = 720  
+Відповідь: 720",454,498,True,False,720,accepted
+77f381,d80e4b405840965e639ea5dcc8ea42258f5a7aea642d8448731ebb67a2aeaf71,,0,2048,False,True,,thinking_unclosed
+782afe,e52267b26b98f5775a1365058c5dc3e62ffda1dc2813b35d3bf567958b76de85,"608 + 149 = 757  
+Відповідь: 757",214,242,True,False,757,accepted
+785490,fcc449e6cdfad51173290efd04eac850388ec07a91273de0e7a8e614d4f71015,"495 + 127 = 622  
+Відповідь: 622",699,727,True,False,622,accepted
+7875a4,1a8575f478d47308da36fcd8a5aeb33058aac331f21b854b067cc3f1054bc8a5,"93 × 66 = 6138  
+Відповідь: 6138",708,736,True,False,6138,accepted
+78845e,ebd3a90610eca159d81bd13c0531e001d2020bed9f09fca1292df713850aade1,"43 - 13 × 3 = 43 - 39 = 4  
+Відповідь: 4",469,502,True,False,4,accepted
+789cd1,dd27968c086627d8bb31c995b221e730efa9635929eae26673cbde3c000ecb25,,0,2048,False,True,,thinking_unclosed
+78ac05,0f49e0b757f3eac94ca9e25bd2d94c3f7c0d05f60c8ffb4467c6081a9df7ed76,"29 ÷ 5 = 5 ост. 4  
+Відповідь: 4/5",1866,1894,True,False,4/5,accepted
+78ef5c,7a32d2d0bf29d2ca5746a9e23630bd24e9357b828786f3aa846bbd4705e91d3b,"19 ÷ 11 = 1 ост. 8  
+Відповідь: 8/11",512,542,True,False,8/11,accepted
+791572,6924e3fc613baa58cd4ce8358d3860aabf9286bfd933208018ec1a3c3cccbd94,,0,2048,False,True,,thinking_unclosed
+797108,cc1a08f133b0902329ca35298fac1e72e56d74a985e8b09ad03a72c9a1b14158,"927 : 3 = (900 + 27) : 3 = 900 : 3 + 27 : 3 = 300 + 9 = 309.0  
+Відповідь: 309.0",1798,1864,True,False,309,accepted
+797a33,96c163bed4aac7cd9e210e26a45c97f072e38aa5fc5287d999d9eccfce618347,"20 * 3 = 60  
+Відповідь: 60",316,339,True,False,60,accepted
+797be4,2e550ae587ecb1de76f761140c6ec68223239d65dd6be398618d59f5c362df43,,0,2048,False,True,,thinking_unclosed
+79bf3d,543605dbb430b8fbb11a22e9540d6a56ea51e055ab671311c656045367f99e7a,"135 : 75 = 1 (останнє 60)  
+75 : 60 = 1 (останнє 15)  
+60 : 15 = 4 (останнє 0)  
+Відповідь: 15",526,596,True,False,15,accepted
+79d762,67ef7371801b70c0006ad54860c001308f849597efcdb6f51c2320071f4bb16e,,0,2048,False,True,,thinking_unclosed
+79e394,77ab3e3829a952930b2f2423416f64a7619a85fb887d9f3249d6f828f67d2fb1,"130 * 0.4 = 52.0  
+Відповідь: 52.0",1463,1493,True,False,52,accepted
+7a5d86,56834d1bbeaaed85d936f2cf9f674dd9ad4f6b1f691a0fef39c3bbcf56658a43,"63 = 3² · 7  
+45 = 3² · 5  
+НСК = 3² · 5 · 7 = 9 · 5 · 7 = 45 · 7 = 315  
+Відповідь: 315",1452,1521,True,False,315,accepted
+7a8789,619674ce40c96dfe45c84f7da8f9f638e0d448ef0987c765ea9c62bd996f1015,,0,2048,False,True,,thinking_unclosed
+7aac31,da4103a2c05a2f4647f4dd9a49fdb9848b0919db13facd75b35aace8987d461c,"867 + 244 = 1111
+Відповідь: 1111",737,767,True,False,1111,accepted
+7ad479,b8440268f078290eea51d6f1b4745dbfa1992d620f18ffdcf524012edc117ae8,"36 = 2² × 3²  
+81 = 3⁴  
+НСК = 2² × 3⁴ = 4 × 81 = 324  
+Відповідь: 324",567,625,True,False,324,accepted
+7b272a,543c6083e774854cbff0be1d2cbfb38aaf516930508574cf99c2b7385e5673fa,"192 ÷ 6 = 32.0  
+Відповідь: 32.0",1186,1215,True,False,32,accepted
+7b34cb,79dcda2f0fd0d73c28e039c69f1505bdb1b08462df9634267d0d948d2c9d9df6,"296,2 : 100 = 2,962  
+Відповідь: 2,962",548,582,True,False,2.962,accepted
+7b3654,8567bd6847a8a571f9cf033fa546f1afa6065eba75d73099d15c16522867a754,"8,234 × 100 = 823,4  
+Відповідь: 823.4",407,441,True,False,823.4,accepted
+7b6465,58d1cfcfbaa7a6e5e26cffcefd74efaf75b2947ce586ee763dada64028e57e68,"1152 ÷ 96 = 12  
+Відповідь: 12",594,621,True,False,12,accepted
+7b67cf,14c23454610c0806a43777b24e34707d8e9b04970a3decec14c632f91b86ab3c,,0,2048,False,True,,thinking_unclosed
+7ba481,f5fbdd5b6ec8516b314f4acf5c5413598213f27af2f078f343d7a1811ec1a74f,"2 × 11 = 22  
+22 × 4 = 88.0  
+Відповідь: 88.0",1325,1362,True,False,88,accepted
+7c1f91,cd0c59dacb3f36314467938096042ad608329427747a944405eb4adc7eb908b0,,0,2048,False,True,,thinking_unclosed
+7cf1bc,0ab27f765bd6769d434b2642341e9c399cefbf4a7e5a717694da0f412b564c7d,"5600 / 100 = 56.0  
+Відповідь: 56.0",856,887,True,False,56,accepted
+7d13d0,ddfe8140505f1172b5323c125183e3a1a00cea45c12dccdf8dfff2373399dea3,"94 - 12 × 6  
+12 × 6 = 72  
+94 - 72 = 22  
+Відповідь: 22",406,450,True,False,22,accepted
+7d29d3,917cc0858a1ea6427ddc4e9e5846104a60816a371af21a6fd2424d87b2ff3d1c,"28 + 26 = 54  
+54 × 5 = 270.0  
+Відповідь: 270.0",1488,1528,True,False,270,accepted
+7d52ab,87e3ff33d658674a60fa93c3fe770dd05b89927413564b942bb91831750348d2,,0,2048,False,True,,thinking_unclosed
+7d5ca4,74a0fda0ee1110451de83381581bc1ed55414890051ca97f54abc58e9b95eb17,,0,2048,False,True,,thinking_unclosed
+7d5fc0,f3f57734d5926a8571ea95a8b57d5bb058c00f420e6273d6af7c9996e327c9e5,"9,48 - 6,2 = 3,28  
+Відповідь: 3,28",1763,1794,True,False,3.28,accepted
+7d70f3,8688f38ad5da90ad90f49b74f99aa6bcb0cd75f4e5f7b3db03940e89f28b8e20,"146 - 12 × 8 = 146 - 96 = 50.0  
+Відповідь: 50.0",1779,1820,True,False,50,accepted
+7d9fb3,d87deee8f0a9e9b140e42cc0d4226a669988886e41220f98b5d564207395ae0c,"140 + 35 = 175  
+175 / 7 = 25.0  
+Відповідь: 25.0",900,941,True,False,25,accepted
+7dabe9,b97ec882e6907275ad438992afc6be5cb3ea259f358f434b63d973d68ccdeff0,"466 + 824 = 1290
+Відповідь: 1290",1603,1633,True,False,1290,accepted
+7db2ed,84c5b7ca8be1af94ae646768165b092d9ed397e6b88cc46b28e7b555147eadf5,"40 + 48 + 42 + 47 + 38 = 215  
+215 / 5 = 43  
+Відповідь: 43",767,815,True,False,43,accepted
+7db430,b3062868f6af9a3604ba2319b7feabd8476d4ba5adf60f8cb0f50cc292609581,,0,2048,False,True,,thinking_unclosed
+7e1680,88090b8cc009db4171820a871f718b427dcb53c91d0b09169b0e8222af460c93,"345 * 0.2 = 69.0  
+Відповідь: 69.0",1456,1486,True,False,69,accepted
+7e24ec,8f5be6577228363963e215bf21bdd33ffbe79df440d500746d05409facd99726,,0,2048,False,True,,thinking_unclosed
+7ed627,1d44a07b0e689b3fe121c44fa6e4b8964e26ad4cb702df83c5a4fd6ae8629c69,,0,2048,False,True,,thinking_unclosed
+7f45b0,8a1e7fd42ba7e92e692096b7572e71f7f23e525b14dc7b9aff7adac79d0d7794,"589 + 265 = 854
+Відповідь: 854",1491,1519,True,False,854,accepted
+7f6f2a,31f47b65cba2eea05c32bb144976460a45b8d5098a8f916ac1f97c5eb4439187,"70 * 22 = 1540  
+Відповідь: 1540",398,426,True,False,1540,accepted
+7f7e29,5069ecd166e40790b6e47073df8361416692a6ed9d780738ad3d08fb4f152dc5,"50 ÷ 8 = 6 остача 2  
+Відповідь: 6",814,841,True,False,6,accepted
+7ff19a,c7da6b5e32f8e6dd8adc23e2cf9e66f696703b5c27b92f1b996e51a9cb72c510,"5400 : 100 = 54.0  
+Відповідь: 54.0",1546,1577,True,False,54,accepted
+809211,de18ca09978fa765277266fb95f67e26dbcccf6c999a21628a21f1006dd55dcd,,0,2048,False,True,,thinking_unclosed
+80a4df,b51784436335b3047c8ed08d06b470bc7dd55efe7084508718d0c9ae5231d634,,0,2048,False,True,,thinking_unclosed
+80aad9,30a7be86942ae1b786cc1995a8348e693109f3d82a7e195cde7b91bb28067c57,"48 ÷ 16 = 3  
+80 ÷ 16 = 5  
+Відповідь: 5",292,326,True,False,5,accepted
+80d5de,b3de8f952e09f8e23411d3743be09777a5abc45d2a60e7226ebe6655dd7522c8,,0,2048,False,True,,thinking_unclosed
+80e81a,f367b255f01fd140b023a0085e011a2cf243fb5b0fac448f2f3934fabf67d5f8,"x = 8 * 10 = 80  
+Відповідь: 80",1620,1646,True,False,80,accepted
+8101b2,1ec1861a76df9f02617b7a5bca94fa664332b549377f7476ed8b9f6b5b254d1c,,0,2048,False,True,,thinking_unclosed
+81356b,43d37d7bba62ba4cc540cb823fe42332092bc52b9297c246279fdde2945e8328,"8,7 + 5,7 = 14,4  
+Відповідь: 14,4",692,722,True,False,14.4,accepted
+8193bf,bf2ba7260a9c8e21d4c7c83e560df86f27db847a7b410ff0ce8fae1caed8d92f,"149 : 100 = 1.49  
+Відповідь: 1.49",984,1014,True,False,1.49,wrong_answer
+81a84b,c09454322ea1a9aed96d7c34aa27ae3e084fa7f74d17dd131fd25e8f9a8c3583,"43 + 38 + 47 + 36 = 164  
+164 ÷ 4 = 41.0  
+Відповідь: 41.0",1676,1725,True,False,41,accepted
+821be2,4331a89e321876db547d3559f305d34ec3eab65a7df003bb66b75da782c42a9d,"10,99 - 4,8 = 6,19  
+Відповідь: 6,19",443,475,True,False,6.19,accepted
+82206b,cc155ea7445cc56d2133e6d9152d4c4333414ba774590b2a6b1e25b8bb68300d,"2460 / 60 = 41  
+Відповідь: 41",338,364,True,False,41,accepted
+82228a,75bc6bdff89319220d26b9a50d748a68ad5796df710f7753cbe628ddeccafea4,,0,2048,False,True,,thinking_unclosed
+82383c,a78c48b3ace8d05db73241bcabd44b3990fccc7cd20f91946124caa42864971e,"241 → 1  
+985 → 5  
+484 → 4  
+121 → 1  
+965 → 5  
+231 → 1  
+523 → 3  
+148 → 8  
+
+Відповідь: 2",738,806,True,False,2,accepted
+829d70,48f620abf597a062f9dec224717e35d3023032326dba15da724b64b1d42efbbc,"8 * 18 = 144  
+144 + 31 = 175  
+Відповідь: 175",566,604,True,False,175,accepted
+82a8c7,53ea49f48194e9cc2efa16ea0a34b438f8e1182727f6584688c29eba4f250769,"8,7 + 8,3 = 17,0  
+Відповідь: 17",534,562,True,False,17,accepted
+82b172,370a9b3e45a52f2d44336e98370cafe29e59173feb41701a9065c8f89fa326b1,"72 : 12 = 6  
+132 : 12 = 11  
+Відповідь: 12",802,837,True,False,12,accepted
+82d6ee,3995dee15730e64b7cd97738a21f2022f2e7959b2a67471d0c9909cbb5f2ed0a,"25 * 3 = 75.0  
+Відповідь: 75.0",1543,1570,True,False,75,accepted
+8318e1,8eb3d4f8fd3293533f03f60663154cfde83efee4471dd619ac58b6d685ee2460,,0,2048,False,True,,thinking_unclosed
+8325ae,937616e1c3db27c59228b4bf00c077cdab4e63a6f131f57f46f3fd1476616344,"61 - 11 × 4 = 61 - 44 = 17.0  
+Відповідь: 17.0",1562,1601,True,False,17,accepted
+8326d3,f118be9aa88db8f0f2aaeabc045b138d5327bfff34f9c84a6633863ad6e21e84,"116 ÷ 9 = 12 з остачою 8  
+Відповідь: 12",903,935,True,False,12,accepted
+837a79,6fc61cbe925eda7c1fe21c81c1f8f99607f9c2c433a7f4ef263e6ef45e5b9d4b,,0,2048,False,True,,thinking_unclosed
+8380a1,d6a0167bb2ceb344ccbd34e42b1b014b36a7113292a0d81620703a8f0c0d9222,"85 - 16 × 3 = 85 - 48 = 37  
+Відповідь: 37",492,527,True,False,37,accepted
+844e30,d8ca2a0e1f2a5fba813ba9d882699b94700d82febd056073f1d71081a7dfce77,"256 ÷ 9 = 28 з остачею 4  
+Відповідь: 4",486,517,True,False,4,accepted
+848320,c93e7d50d43d75706fc024bda6521089a7832f226dd88edae02facdc99ad62cb,"320 : 10 = 32.0  
+Відповідь: 32.0",770,799,True,False,32,accepted
+850535,753d2e3960915cd8e24e0d4ae7f8b21e8bb849a4c3a3c93adb059c40f704bf05,"(69 + 79) * 4 = 148 * 4 = 592  
+Відповідь: 592",500,539,True,False,592,accepted
+850567,031b5a3f53568779a6247b6ae61a492acbf8adb0a2b9f4f1f8f627dd2d53692a,"5,9 + 3,8 = 9,7  
+Відповідь: 9,7",286,314,True,False,9.7,accepted
+851f34,aaea8b3171dae07f0d7b02da3ec16f42d95ef981d246be244cc5ff3765d13e1a,,0,2048,False,True,,thinking_unclosed
+8520bf,9a84621531eb44d1cc28c4816bcafa244b8888897cd512d1172bfd6dbbeb5fc1,,0,2048,False,True,,thinking_unclosed
+8555bc,b6484bc09f309ad2bea2c0279c9f2d05a6908b9dd3ffd2e7ca393c94102523f1,"x = 399 - 113  
+x = 286  
+Відповідь: 286",240,273,True,False,286,accepted
+857f2f,323e90498591e5fe1b77cb54ad4fa96515c4424f8860c26bf6b6dee33ee5877a,"18 * 1000 + 420 = 18420  
+Відповідь: 18420",295,332,True,False,18420,accepted
+861bea,d29794be93287e2cd6fef7e301f3ea90e8adfe920317c82c36333c3de40769c6,,0,2048,False,True,,thinking_unclosed
+865424,79c1ccde877853bdf6111b8b92b70f8e114b7ef557cfc2989c3c865dd3797a9d,,0,2048,False,True,,thinking_unclosed
+865dbe,e366f05688c3a0364621659d96c9a55a98374aa4938f0d31272545ee0eb3362a,"620 * 5 / 100 = 3100 / 100 = 31.0  
+Відповідь: 31.0",1928,1972,True,False,31,accepted
+86b8b9,1c51739da9f9866401fa8e4383ec2468ca3ea2a4a57765de334c88e0495ab3e8,"240 : 10 = 24.0  
+Відповідь: 24.0",1316,1345,True,False,24,accepted
+86ffc4,308e09ebaafe1707ef23960494bc478cc6c591a2166b82797fb6b55c75dcfa90,"72 : 32 = 2, ост. 8  
+32 : 8 = 4, ост. 0  
+Відповідь: 8",1617,1658,True,False,8,accepted
+870772,e66c9ad9592051d25d0ee0f4af37288da746a6ca90841ff3fed0abe42a898ef7,"224 ÷ 11 = 20 з остачею 4  
+Відповідь: 4",368,400,True,False,4,accepted
+878fc1,7c81f7df687d0b594cabbbb12049c3204ecf1cbe1448fa2af3f18669d88689de,,0,2048,False,True,,thinking_unclosed
+87c6b3,be2e28993227b824ecec23efe2fa99d09b6509a61b9ec7ec0b3c7a727bbcd050,,0,2048,False,True,,thinking_unclosed
+88467b,d48e23bf2397e4168e687a9522edc6b46e0435764c82e2ee29d954af491ef06f,"826 ÷ 118 = 7.0  
+Відповідь: 7.0",1591,1620,True,False,7,accepted
+885655,147a966415e937db009374b405e625620e614deb2ee7f2e67d0d139ce176971d,"13 + 11 + 3 = 27  
+27 / 3 = 9.0  
+Відповідь: 9.0",1300,1339,True,False,9,accepted
+887cec,ed1a22e7d439c8420eae1f90010e3c47dbe8d277f33c09f5eff170b5115f7257,"20 * 100 = 2000.0  
+Відповідь: 2000.0",1099,1132,True,False,2000,accepted
+88dca2,f4b355f527048487ca84a3a3281022831c5f7e177259297eb75776b05dad2c4b,"20 / 4 = 5.0  
+Відповідь: 5.0",1445,1470,True,False,5,accepted
+88e682,3d44e5b0921be0588d7cdfa8a0a5da4b68fd3eb3394cffe721c767d306281fc8,,0,2048,False,True,,thinking_unclosed
+892e3a,9926cde7d474228d0a6da66ade5354213808609f5685338e6450ab19a25bc096,"26,73 - 8,9 = 17,83  
+Відповідь: 17,83",1909,1943,True,False,17.83,accepted
+8957fa,d86c668f3a3f5fbe43db4f6e255dfe5e851565d4e7fb5d94b599d54ff51bcc91,"598 → 5+9+8=22  
+210 → 2+1+0=3  
+199 → 1+9+9=19  
+828 → 8+2+8=18  
+970 → 9+7+0=16  
+776 → 7+7+6=20  
+612 → 6+1+2=9  
+706 → 7+0+6=13  
+
+Відповідь: 2",666,788,True,False,2,accepted
+89c90c,432ffce0939beb468bbc556a4e96c9ce4707b5a1cfc42d0f991b7473fbae4053,"910 % 10 = 0  
+940 % 10 = 0  
+220 % 10 = 0  
+
+Відповідь: 3",1450,1495,True,False,3,accepted
+89d330,d2f36d93af5bc0ab4f77a1a4f2b71ee89ea9cddfe3d95a6e7f4016609ecb2217,"680 - 112 = 568  
+Відповідь: 568",761,789,True,False,568,accepted
+89f95c,72d9c1813a9e43842a46695504e847c0893ad1be2af95fc670b14b440bd27e8c,"4 × 4 = 16  
+61 - 16 = 45  
+Відповідь: 45",1130,1163,True,False,45,accepted
+8a020c,146ba8796a909f38532b77ca501874400b013dfd78fb51ce5999c4ce0dc98389,"15,62 - 10,80 = 4,82  
+Відповідь: 4.82",1626,1660,True,False,4.82,accepted
+8a0239,cfff29f83def585d67799571a7a4ebb8855e4c552ad682e1f84fba0792aefbfe,"32464 : 8 = 4058  
+Відповідь: 4058",483,513,True,False,4058,accepted
+8a4ba0,41d2ee98b7e106e08b82807b43ba1b213e6c67cbb1821d590d1b14123df862ff,,0,2048,False,True,,thinking_unclosed
+8a5608,126fb2ec5fed6451daf0244dd546bd88b4a741f19fc68270de4e3533df226e45,"10 = 2 * 5  
+16 = 2^4  
+НСК = 2^4 * 5 = 16 * 5  
+Відповідь: 80",545,594,True,False,80,accepted
+8a658a,53eee9d158c3436bf08fe05384880cbeb0ba889ce28016b012b5385da76a206e,"216 - 157 = x  
+x = 59  
+Відповідь: 59",499,529,True,False,59,accepted
+8a7f89,d1c2782a5a4905e62e9fc5da9d2aee0ce2e51801f1abca2a21af92d9ecb20cb0,Відповідь: 25,648,661,True,False,25,missing_reasoning
+8ae91b,bb48f10f4182f7e1cfe529a362400ea3b24d2ae0523dfbcc675078b49fd3b4cd,,0,2048,False,True,,thinking_unclosed
+8b1725,a2ab6ecfc6e5f61b7c30ccdf4cd987e80a04b079cf4023bc47c709e85d33988a,"12 т = 12 * 1000 кг = 12000 кг  
+12000 кг / 100 кг/центнер = 120 центнерів  
+Відповідь: 120",348,416,True,False,120,accepted
+8b86d6,26ee4f91904d45b5dc7b705bb6b8a1e1891362c0bd72e74c85320098c8d40d34,"90 ÷ 40 = 2 (остача 10)  
+40 ÷ 10 = 4 (остача 0)  
+Відповідь: 10",588,638,True,False,10,accepted
+8bb9c9,e78f85b238c8d393cc3235116318ec27ec8af6547738c96de3af699f98c9c597,"1,6 + 8,6 = 10,2  
+Відповідь: 10,2",639,669,True,False,10.2,accepted
+8be19a,f630adf06bda0b4b2cd4fde120c4fb7e129a401be6b07021429d80a4a9471754,"5656 : 7 = 808  
+Відповідь: 808",347,374,True,False,808,accepted
+8be40e,24c8b07c0c88035df970c671c5c34328e33ac0d1f1df6c6c504ddd54d2f94d4f,"5,7 + 9,5 = 15,2  
+Відповідь: 15,2",1123,1153,True,False,15.2,accepted
+8bed5b,10dcd916f00e9ded99222710bcaed9b09a9d1bfd8ca4f1af61e834af68eeefe6,"3,4 + 9,8 = 13,2  
+Відповідь: 13,2",1312,1342,True,False,13.2,accepted
+8c25ed,793ab2c82b8334cc7df9db3a7856176d9e3e665cece4e373300774b8e869f2b5,"116 ÷ 5 = 23 остача 1  
+Відповідь: 1",345,374,True,False,1,accepted
+8c43dc,a291029d233fce69f8608e07649d10f998fa90963671c875f2979e476a1877f9,"236 / 4 = 59.0
+Відповідь: 59.0",1844,1872,True,False,59,accepted
+8c4cb3,d9c1b1928eff5646a112453bdc4de475f4351b27df9f76e6386c386217fbc81c,"535 * 0.6 = 321  
+Відповідь: 321",412,440,True,False,321,accepted
+8c5376,f27e6464049047ee362bc4bd2b97bfc38f1fdf8b6f9d4655247a29236406b42c,"259 + 587 = 846
+Відповідь: 846",326,354,True,False,846,accepted
+8cb91b,29a78666c0651ddeefe1d2fa20773d399adf7d08e1c5b4941d78c1d3dff3e45b,"1454 → 1450  
+Відповідь: 1450",1915,1941,True,False,1450,accepted
+8ceb31,4b7c935396e65f0d29985eada81933627a4fa8a91008c3e69210f9f05454e364,,0,2048,False,True,,thinking_unclosed
+8d1845,fc604b184219cba398fcc5919cb1e8582e2bab81dc0a4d1bf1665f662b0d434f,,0,2048,False,True,,thinking_unclosed
+8d5c7f,bdfdd69e987c0ba2a899436f0d8c8438419fdc133cde8c713a83bafa97e7e25d,,0,2048,False,True,,thinking_unclosed
+8d632e,5877557b02e53961dc44a2d231d2674faeb53547c2ca7bd9df5174cea381ad38,,0,2048,False,True,,thinking_unclosed
+8df05f,6b415e86bf2f24aa2bb811d5611eb3f2b0829eba71d1e75df2d7d3612ec1f103,"503 + 489 = 992  
+Відповідь: 992",205,233,True,False,992,accepted
+8df0bc,f867308d7520c6168c04496c9f95905684ace735721880e0199700cad8bdf5ad,,0,2048,False,True,,thinking_unclosed
+8e0dce,6c02be9d986679043570f9f0c1979118dab3087497add5316ab45b438b33f5db,"148 × 82 = (148 × 80) + (148 × 2) = 11840 + 296 = 12136  
+Відповідь: 12136",430,492,True,False,12136,accepted
+8e3b57,074be4cc4dd747684598bcfb89a4b62726852b246a05ece8575527e208e23f34,"2424 : 6 = 404  
+Відповідь: 404",477,504,True,False,404,accepted
+8e447d,aa87ea184e807858fcd8d0ef71798214723e1b1e4e7d30994001dba925adde52,"36 ÷ 12 = 3  
+48 ÷ 12 = 4  
+Відповідь: 3",1209,1243,True,False,3,accepted
+8eb851,61f6e83a86494c11c7746091d0b766953debfab1a8f16e97d392f6446ce20801,"16 ÷ 16 = 1  
+48 ÷ 16 = 3  
+Відповідь: 3",440,474,True,False,3,accepted
+8f0ba6,1d3e73e572fa105e8428633779a14c6fdbb1b83c5614115df0da74f848eed198,"13,24 : 1000 = 0,01324  
+Відповідь: 0,01324",983,1022,True,False,0.01324,accepted
+8f3206,903afd1ea5ab41006739d12a2931b952a19d47221cc64c95e91dfdf058d50e3e,"108 ÷ 18 = 6  
+198 ÷ 18 = 11  
+Відповідь: 6",525,562,True,False,6,accepted
+8f68dc,253893c289425ea0e442364ee7eb8c2269f50e0700b132778fd508a886d8ae0d,,0,2048,False,True,,thinking_unclosed
+8fc372,4fb87cf54f2b32cdf84f16610f0197411c49d7aec6e6d22a9ef41c85be722b9b,"3672 : 9 = 408.0  
+Відповідь: 408.0",1788,1819,True,False,408,accepted
+8fd56b,d07d4b3115c2b1fd65529907e8f819b16e7a402e5decff313a9efa0d47c887ed,"63 = 3² × 7  
+81 = 3⁴  
+НСК = 3⁴ × 7 = 81 × 7  
+Відповідь: 567",587,638,True,False,567,accepted
+8ff062,76c5fde2ca02a193dbed4d4a3a0f66924f7ee975cd37651dee5d203b9459e799,"4³ = 64  
+64 + 13 = 77  
+Відповідь: 77",412,443,True,False,77,accepted
+90f2e2,a137b784919f640fdbac77aa961a537757de87bc292cc0afa7bd3b5800a94dfe,"50 : 10 = 5  
+Відповідь: 5",166,188,True,False,5,accepted
+90f6c9,43bbf54130d8ea1d36fbda21a6b92a8200c5a5d9bc0c1c03c2d2b09d332cc03a,,0,2048,False,True,,thinking_unclosed
+9116dd,b35e9397bc0344eaf661efa40fe6e57d08508392208dcd101c234b2d4cab2c1d,"46 : 12 = 3 (остача)
+12 * 3 = 36
+46 - 36 = 10
+Відповідь: 10.",261,310,True,False,10,accepted
+911fcb,cf396bab6485fd326bc076b630e5a837bbb5729751be945e73bd81f6b5a30b4f,"54 ÷ 5 = 10 остача 4  
+Відповідь: 4",437,465,True,False,4,accepted
+914122,308a7212f33089d2e8ee34b46fe9605f3209b627981dc9a862e264e9c103c8f9,"271 + 23 = 294  
+294 - 129 = 165  
+Відповідь: 165",305,346,True,False,165,accepted
+91ac2f,2483edfc0e1afe470261211a30bf3ac34f8fab5e9eb8e9c3012c873c79ea1593,"400 : 10 = 40  
+Відповідь: 40",228,253,True,False,40,accepted
+91b0ea,7b296d1bddf62cbf271fba490f44ee6b26f2070e4f80525457c0b6c596cf92fe,"35 + 36 + 22 = 93  
+93 / 3 = 31  
+Відповідь: 31",1848,1886,True,False,31,accepted
+91c41c,cffface9877bc2cd6f53b6324315ae9fec40b7ba2dd289f9a4f85b4431cfc3a9,"10 = 2 · 5  
+4 = 2²  
+НСК = 2² · 5 = 4 · 5 = 20.0  
+
+Відповідь: 20.0",1283,1336,True,False,20,accepted
+93043f,3acadbbf70c70301ef3abd4bec0283be7f2311b3ecb2bfad7d10c7c146adf1f4,"4,9 + 5,8 = 10,7  
+Відповідь: 10,7",602,632,True,False,10.7,accepted
+93137b,ccdbd012aedd818e73ae3ecf36e1e716a598b9a4cbd9129776b9f7c51223af82,"1113 : 21 = 53.0  
+Відповідь: 53.0",1604,1634,True,False,53,accepted
+9336bc,8c0e86a6ac525c71ad45f21c30044a31a7229ec7797001b6c58f4f0f37fff76c,Відповідь: 11,945,958,True,False,11,missing_reasoning
+937876,ceb108375ff1a11bd231db6f08b1426040259215f007b071a38f302ddab8a827,,0,2048,False,True,,thinking_unclosed
+9382a4,d30e5722af8bd2002e47946fc56d8513ac1e6ca7f9ea0ad1c6b7e2bdb8810e31,"244 * 0.75 = 183  
+Відповідь: 183",534,563,True,False,183,accepted
+949173,0a6f8bdefa1a9d6304d5e77cf608458b8fc1f0a05764ae54ad2207b7544c135a,"90490 / 1000 = 90.49  
+90.49 → 90  
+90 * 1000 = 90000  
+Відповідь: 90000",1183,1244,True,False,90000,accepted
+94aa24,cfa8cc880ea230de001d8a87217c451bb5b6057546175584fae33fb99920e5db,"44 * 4 = 176  
+Відповідь: 176.0",1407,1434,True,False,176,accepted
+94b255,8aa84536a0ee7688cfdce63c2efe37d7aa3ae660559dc0cbdd1e44332d50abbe,,0,2048,False,True,,thinking_unclosed
+950c61,79fb84e105a2d60e74ac5f14b8d3f0306ff7ce4e7918ce53cc774632a4a5c6d6,"2220 / 60 = 37  
+Відповідь: 37",454,480,True,False,37,accepted
+95572d,19711dc0194bf23502269dbd6386162c3a1f8bd37620ae48292007d9319ac6da,"14 * 60 = 840  
+840 + 23 = 863  
+Відповідь: 863",345,384,True,False,863,accepted
+956e02,15116af3d884d1ebfd84a5dc550a0c87a27a20879201f36622e46a58314deed9,,0,2048,False,True,,thinking_unclosed
+957d38,8ba90830c6116f0ce5e96acaa462c0516301039e799882c018ce659806cb8c67,,0,2048,False,True,,thinking_unclosed
+95edc9,3c24cca6b6c2f50d51c20d09951a36813fd079904359689f603704ebf32fc9cc,"14 * 60 = 840  
+840 + 46 = 886  
+Відповідь: 886",370,409,True,False,886,accepted
+95f19a,5466039a32599c871dfb8a9da409d3b921c758eff3501c997c229cd402ff2cf1,"486 + 258 = 744.0  
+Відповідь: 744.0",1816,1848,True,False,744,accepted
+95f59b,b2bb7cec860858793853dce072cb4a94fe162b0b2b1782448892dace032091e6,"6 * 100 + 47 = 647  
+Відповідь: 647",241,271,True,False,647,accepted
+964326,42106fb017987fb47924b423a48caf683942065ddc0de4e7ea773bb02cd2e5c7,"48 : 4 = 12.0  
+Відповідь: 12.0",2022,2048,True,True,,token_limit
+9677e5,26bc36bbaf5d3ac25f5be0010a18efe717a05d359771ffcefc43870c3cdf2428,"422 * 0.5 = 211  
+Відповідь: 211",318,346,True,False,211,accepted
+969fa2,09aae5341aca98b16e119cffe30f5deb5d009e06d7ba943f340d51699e670ff9,"5320 / 1000 = 5.32  
+5.32 ≈ 5  
+5 * 1000 = 5000.0  
+Відповідь: 5000.0",1501,1560,True,False,5000,accepted
+96a093,009c20bd603c355c29759cb604182421f47ca8005dff366c22780769cb863091,"24 ÷ 12 = 2  
+132 ÷ 12 = 11  
+Відповідь: 2",314,350,True,False,2,accepted
+9717e7,f2818f33ba9838ba2916da262fbfabc0f411d11cabc98cd7192473d29cf27d2a,,0,2048,False,True,,thinking_unclosed
+975cd6,b8ad7ccfa06f88e8c948d4a73f1d63b35d29ac4efda51685867e9d6e2cdd639f,"179 - 7 * 25 = 4  
+Відповідь: 4.0",1575,1603,True,False,4,accepted
+977406,551fdc33fb39fb70237e9fa71992eb86f502d790783f24ce46d76e39e6d4a5fe,"48000 ÷ 1000 = 48.0  
+Відповідь: 48.0",1204,1238,True,False,48,accepted
+97bc9f,6e74f697010d3933d8d91893291ae05fbd77e000ee538fa9ffb9b8eaa4be851d,"97 × 75 = (100 - 3) × 75 = 7500 - 225 = 7275  
+Відповідь:",2002,2048,True,True,,token_limit
+97f0c2,61d33b882abecc6e7100c035c93034a3125edd08941b503b222ebcf02675a0f5,"287 : 10 = 28.7  
+Відповідь: 28.7",700,729,True,False,28.7,wrong_answer
+98286e,b9e0ac939e6bcbfc0f34f6c7cbf1bf4dbd68b990afaa1f873db29b8cde351d04,"x = 210 / 7  
+Відповідь: 30",262,285,True,False,30,accepted
+983225,ed2e82dbfd3fa5fba021ea008e0712cac81883c8f745a2a01ce5232d360468a3,,0,2048,False,True,,thinking_unclosed
+983bab,d383a0f34a56df81a26d3f8d13ac57aa9e7993447c796ae4ff069d33e79627e2,,0,2048,False,True,,thinking_unclosed
+98d1e3,d5505afd6bbf02bc89a3260c8ac9c5dd8a10055b7d40812430e3a6d6df0ee5dc,"30 × 88 = 2640  
+Відповідь: 2640",1432,1460,True,False,2640,accepted
+990c82,8ff50e99ea0a30ccb8493c2af08e75c905b9f877ae2ec9fdb96626dee387658f,"400 / 80 = 5  
+Відповідь: 5",627,650,True,False,5,accepted
+993892,aa111b018b2159d9656663a8a25b7e0bf724f7b8c6fda0121bfcb525dfcc6223,"47 * 10 = 470  
+Відповідь: 470.0",1984,2012,True,False,470,accepted
+995bc7,f2509f1789117d193da4703b5be4af0d1371a7d3907e05001c8ce2b91d5e5d1a,"30 * 12 = 360.0  
+Відповідь: 360.0",1583,1613,True,False,360,accepted
+997c34,c18c732262d7ecfeb39de6b913f1e71c8a5b3e790f990463e8ad49f18f5ebc21,"7 + 3 + 4 + 14 + 17 = 45  
+45 / 5 = 9.0  
+Відповідь: 9.0",1199,1244,True,False,9,accepted
+99a46d,a789a0acdafcb1cb69013ce3f1b1bb302de1cac1e7bb6bd7d3de6c9c734283b1,"534 + 467 = 1001  
+Відповідь: 1001",1545,1575,True,False,1001,accepted
+99d29a,8629751bfda147659be8f33d7d811d25e0f7e5f959350e87b181940c07f4cd7c,,0,2048,False,True,,thinking_unclosed
+99e61a,de2c690d5dc8a981abc47e7b47b7a93fa4cf4f31858687dbad067d9bdbbc342d,,0,2048,False,True,,thinking_unclosed
+99fb2c,8317e831e732284d6ba6a12fad26b19a4db843c8d2d4504a5dab7500a19d59e8,,0,2048,False,True,,thinking_unclosed
+99ff51,2c1ef64b06e9b3f20ed1430748d72db477f84beba1fe62b0e5b6d0819ec51943,"629 → 6+2+9=17  
+272 → 2+7+2=11  
+837 → 8+3+7=18  
+643 → 6+4+3=13  
+705 → 7+0+5=12  
+168 → 1+6+8=15  
+887 → 8+8+7=23  
+102 → 1+0+2=3  
+
+Відповідь: 4",1159,1282,True,False,4,accepted
+9a19e0,bbf861c3932c208a1a1491965b5c39cfbb32629f155adde2a32d448ca5a178bd,,0,2048,False,True,,thinking_unclosed
+9a904b,5bf9d4753b8f8a4bf9a9b0e73f5b5336030d40ef87846bae59134fb186c5d0f7,"60 : 10 = 6.0  
+Відповідь: 6.0",1479,1505,True,False,6,accepted
+9b7511,53ad49104da3c4c680549543b8debe748c02b2e70fdfc2d1ba9cf6e33ee5f087,,0,2048,False,True,,thinking_unclosed
+9b7839,392756abc482669e2ce9acc1427edd1f4ed8c08523a9babde534b18c703b5997,,0,2048,False,True,,thinking_unclosed
+9c0e98,44c0f64cabd229fb9027021677dd7b4ed6705e03b6f689dadec131d7d3eecaf4,"40 : 24 = 1 (остача 16)  
+24 : 16 = 1 (остача 8)  
+16 : 8 = 2 (остача 0)  
+Відповідь: 8",429,492,True,False,8,accepted
+9c31b9,28f339f9a2a61a21a3dec12109681eca131064ea608ad9a202e194ac50537c22,"3,8 + 1,7 = 5,5  
+Відповідь: 5.5",465,493,True,False,5.5,accepted
+9c62fe,89e2020f2d250f6925d17987eec236cd7fef8c24a183728b5b701c4849a752ef,"2,983 × 10 = 29,83  
+Відповідь: 29,83",270,303,True,False,29.83,accepted
+9c63eb,c18345d0254c710a7237db694698627d4a0bf4244a93f545603d91fe37bcdb23,"5 + 8 + 17 = 30  
+30 / 3 = 10.0  
+Відповідь: 10.0",1086,1126,True,False,10,accepted
+9c9925,1e7f5f7a2cdc292d8c36d4c8bc91bb799541b6487534625bd367337ea304e305,"90 - 11 × 4 = 90 - 44 = 46  
+Відповідь: 46",371,406,True,False,46,accepted
+9c9b3b,5a0645aa6f2f91b889d33f2da58b44ddd1abcb2c8bdfdc65d0433b4982a815ba,"19 * 8 = 152.0
+Відповідь: 152.0",1665,1694,True,False,152,accepted
+9d94db,8d6c5d248a7e381bdebaf067bc0aa7c1abb14f0d15269e432433d7b7feffc687,,0,2048,False,True,,thinking_unclosed
+9dd481,e0092c5db19b529ed45a773a26bfbc34289fae73eace42445bf2dc0bfc22b0e4,"48 / 16 = 3.0  
+Відповідь: 3.0",1589,1615,True,False,3,accepted
+9ddbdc,8e6caed9ba705da3ce567cf3a1ac9f2053bb31a81a1287f68059afdfc771f2e2,,0,2048,False,True,,thinking_unclosed
+9df867,8b40cf40dd24a5d34cf461caf2eef4973b5f31d46808fdce17bcbf344154fa51,"28 ÷ 14 = 2  
+42 ÷ 14 = 3  
+Відповідь: 2",342,376,True,False,2,accepted
+9e266b,ac0268c35470f763f8dc8a8296fec75d8d5af117d66e78507bbef06ee95fb940,"260 % 10 = 0  
+Відповідь: 1",954,977,True,False,1,accepted
+9e5cf6,994c44b9e54a84bcbb05f1bb6d6b7a32765d12707e06ebc13906d143483631cd,"8,8 + 2,7 = 11,5  
+Відповідь: 11,5",447,477,True,False,11.5,accepted
+9e74d6,4f553cdb6c4066259652a11fbcefc4df0fcdfbd29c6de1cd1597e1eedbad14d8,,0,2048,False,True,,thinking_unclosed
+9f1995,20faea8f91cc338bef52f5a8424d67405409c17722db91742e84fe2c840bf8fe,"187 + 695 = 882  
+Відповідь: 882",1509,1537,True,False,882,accepted
+9f7181,a732999dbc2f0f1858f88dcfb89c6e96db2ad8f886d6215f944555603d6143b0,,0,2048,False,True,,thinking_unclosed
+9fb4d1,ac2d3208c943f92de333ad3b8dd639186578635dbfc261e87b443325f306bd6f,"13 * 19 = 247  
+Відповідь: 247",547,573,True,False,247,accepted
+a01707,2351ad2776d62731af81252f771a5c5f833e66f85fc4b9dd4d84cae8d4ffe38f,,0,2048,False,True,,thinking_unclosed
+a0c5b2,8959fcde0f1f182cccf172265cbb8fd6de2aa11b06c4e7081ede3793622b0177,"180 × 80 = 14400
+180 × 3 = 540
+14400 + 540 = 14940
+Відповідь: 14940",1373,1434,True,False,14940,accepted
+a0c8dc,f88066e0832ecf37d1c4f8259ca1acbd80b9180a509ab8b0fbadff963cb31278,"164 ÷ 41 = 4  
+Відповідь: 4",465,489,True,False,4,accepted
+a1012f,d89d2443c79eb1743a47235ae75bc5aed66d6ccb6a21001c8bdbfd8c01d4f822,"6,371 × 10 = 63,71  
+Відповідь: 63,71",320,353,True,False,63.71,accepted
+a15943,ba57ae701124e95b6181b4a521c8dc319869ef5a5b2536c74ffade5db7d177a7,,0,2048,False,True,,thinking_unclosed
+a1db67,05474b7a43bb9618d8111d78fb95d7e616901d6db3f3c351e16a871a26ab28f6,,0,2048,False,True,,thinking_unclosed
+a1f654,76b852285a78ce3345f3998182326bda9e721ecbd9086641fd3a45cc9ff1e14c,"3110 : 5 = 622  
+Відповідь: 622",327,354,True,False,622,accepted
+a22539,58efeb9567f803a008205cd1dc9fdbb99753cdc9f7bb2b42ca59993b9c99df93,,0,2048,False,True,,thinking_unclosed
+a23d39,ed0b943c628dc9717f5ace9d751fcdede15a7686784b72f66938a3f2785ad361,"126 : 28 = 4 (залишок 14)  
+28 : 14 = 2 (залишок 0)  
+Відповідь: 14",470,521,True,False,14,accepted
+a27457,e673a46ae6cc469bf499bfaf99c99a76746ea1d631d8269d56b4ec11b0214693,,0,2048,False,True,,thinking_unclosed
+a2965e,c206fe7c0f81313a30622942bbfaa8b00fea81803c33ccb0d1b563c79bc7ac9e,"89 ÷ 7 = 12 з рештою 5  
+Відповідь: 5/7",1087,1118,True,False,5/7,accepted
+a2b577,e6c84b98e98d00dc6f2790c205a8aca99211ec036b378abb117217c99938ff15,"18 * 27 = 486  
+486 / 9 = 54  
+Відповідь: 54",896,932,True,False,54,accepted
+a2e299,16d3da75499467b8cbefa58a390be51559939dacfb0006b0c461f12145ff63c2,"47 + 3 × 3 = 47 + 9 = 56
+Відповідь: 56",328,361,True,False,56,accepted
+a34173,e45a05c64ac33703b9e215cb9e3a2fc157530f41faea6ebe1239beb7b76689be,,0,2048,False,True,,thinking_unclosed
+a36743,b32a755ae141d2a9c5d7efa67038f3e2f3d14df909f3c6468e8d8e45c8e5f71c,"55 * 10 = 550  
+Відповідь: 550",187,213,True,False,550,accepted
+a439d7,28d7d834cf516e3a1f0737874c6930343595117e86e40df345792ed8d2055c85,"49 * 100 = 4900.0  
+Відповідь: 4900.0",1416,1449,True,False,4900,accepted
+a44c82,0c5ed290ec906d3119354ca09d7623c813b6338cac756eca61dab07e85246a6a,,0,2048,False,True,,thinking_unclosed
+a4828e,b3b81ed33e76ccfda2f9276744230be2f4e8fc71be908c802138b2c9d6f77252,"13 * 10 + 7 = 137  
+Відповідь: 137",486,515,True,False,137,accepted
+a4965c,37d5c59c641107c1b8d21d69028096cbf7d3fec236470bf7d1ebbd2e0f101478,"676 - 248 = 428  
+Відповідь: 428",356,384,True,False,428,accepted
+a4c5fd,d99214cdca3d143844cfd1f6ba503638a5bf85671e570c6654c9ee32236dc05c,"81 = 36 * 2 + 9  
+36 = 9 * 4 + 0  
+Відповідь: 9",475,512,True,False,9,accepted
+a51e80,795d4615c7b1543ee86428396a9de1fc406f30477fca37db2957710a617b9b0d,"4 * 60 = 240  
+Відповідь: 240.0",1422,1449,True,False,240,accepted
+a54b3b,cc2cd3aeee7999670d78bf11dcf823f839c7c2e6044e1e1a6b82753a142b8969,"320 - 228 = 92
+Відповідь: 92",1529,1555,True,False,92,accepted
+a55c24,3e5704e196b0408973f9e57484f847e9f73b11fc1314ea1ba414814ef06df13d,"38 + 31 + 39 = 108  
+108 / 3 = 36.0  
+Відповідь: 36.0",1139,1183,True,False,36,accepted
+a5774f,2aec93bfc34030723d53acb8d41617e98da513b95837172c067fa4414578683d,,0,2048,False,True,,thinking_unclosed
+a59ec3,93e4eb1ca4b90cd2c4be06d6dd568068f764cf0ef2f7d0def82402d6499207bb,"36 : 30 = 1 (остача 6)  
+30 : 6 = 5 (остача 0)  
+Відповідь: 6",458,503,True,False,6,accepted
+a5c58c,ab180bc434098154ca5030b9b8ee8fdc99d211d37b90523db84cc806203c10d5,,0,2048,False,True,,thinking_unclosed
+a5f218,c03f7e6207d7f12c6f6550097186cc49454e3b18890e2ba926904b5eaf2ddeb3,,0,2048,False,True,,thinking_unclosed
+a6745f,4c64cbdef18744582d637bae1518ca25e0777e55fc292b2d338d2b46093cf127,"449 × 92 = 40410 + 898 = 41308  
+Відповідь: 41308",1904,1947,True,False,41308,accepted
+a68509,dcd01b7e25446026df7ab1209dd786660f4a6cd65802eeab6cdb1ca760a7a17a,"87 ÷ 10 = 8 з остачею 7  
+Відповідь: 8",358,388,True,False,8,accepted
+a69fce,b7baad4cec2b7c62f0c16d91228f76770e962e7dfbedb8ef93b693ded2c45df6,"7,14 - 4,1 = 3,04  
+Відповідь: 3.04",703,734,True,False,3.04,accepted
+a6b12d,de5738b0c44bbb6887213820c5256d92095a66604d3ab34797756614ff6ff8e3,,0,2048,False,True,,thinking_unclosed
+a6d757,3205365ffe22e4d9137546ca9640e4f05ff8246a678595a761cb47a03f72d9be,"3 * 11 = 33  
+33 + 38 = 71  
+Відповідь: 71",314,348,True,False,71,accepted
+a6d83e,271c4ef000759a05ff2966eaf2dd151eaf0cd04e0fd3f0030fbd737234f9a956,,0,2048,False,True,,thinking_unclosed
+a72c6d,1fe7539e233de5fe6b1054fbb86ed1fb5ebe8c52b66e34a3c0f300cb80038d06,"6 * 60 = 360  
+360 + 35 = 395  
+Відповідь: 395",1841,1879,True,False,395,accepted
+a812a0,f295d0c2242a7c975aa409c01666334109d967a4e180483bc82c84db934ae2a2,"61,77 : 10 = 6,177  
+Відповідь: 6,177",363,396,True,False,6.177,accepted
+a82ff8,57abe2fa2020899580230ae45d8809a8ecf598651d0a939b59b6fdc08b465894,"30,83  
+-23,90  
+------  
+6,93  
+
+Відповідь: 6.93",1198,1233,True,False,6.93,accepted
+a941c3,081c354580e530087fc0ce4ff3e7d907612db1bdbe9d6728ec379abcea7b82f9,"13 + 19 × 3
+= 13 + 57
+= 70.0
+
+Відповідь: 70.0",1765,1806,True,False,70,accepted
+a945e7,a169326632e4093b127735573f90d1bb946bbc6212f850aa34e6e34998551bc3,"3,4 + 8,8 = 12,2  
+Відповідь: 12.2",856,886,True,False,12.2,accepted
+a969bd,a7f87ba0cf23b16b4cb3eb126a12678d3414aa7152d462c010f5e9f440ca0ac9,,0,2048,False,True,,thinking_unclosed
+a96a11,59853ea2205c7e4389d6849c076db88e805784593af833f2ca0d305828b37622,"16 + 20 + 27 = 63  
+63 / 3 = 21.0  
+Відповідь: 21.0",1921,1963,True,False,21,accepted
+a988de,d447c91f9eb4bc4dadf7d53187a1098088742e1938c74f0d0d7b59bd29abd03f,,0,2048,False,True,,thinking_unclosed
+a9d487,e2e62d49a299491932bef0947452a24ef31a29c9578f55b337d6baeecfe6390f,"16,44 - 6,20 = 10,24  
+Відповідь: 10,24",558,593,True,False,10.24,accepted
+aa1bc2,35c75a9c2af52e84a8528065a003a052d16b285732b86aeafc4d15ed1cf4a0db,"68 - 12 * 5 = 8  
+Відповідь: 8",1428,1453,True,False,8,accepted
+aa3075,aa86925cb0627d4727c53ff77331a03cf09db31fac72b5c22aa42a6581e23e85,"52 * 10 = 520  
+Відповідь: 520",762,788,True,False,520,accepted
+aa3265,6cf1a92e805faa78572949842a463ff6902a2d884fd8d11a1d079bd108adb766,"465: 4+6+5=15 → 15%9=6  
+816: 8+1+6=15 → 15%9=6  
+459: 4+5+9=18 → 18%9=0  
+478: 4+7+8=19 → 19%9=1  
+819: 8+1+9=18 → 18%9=0  
+108: 1+0+8=9 → 9%9=0  
+828: 8+2+8=18 → 18%9=0  
+323: 3+2+3=8 → 8%9=8  
+
+Відповідь: 4",1242,1426,True,False,4,accepted
+ab1ca5,ad1f92603195ad8fea3c89690409258cf66604bb30e2526474e967572c6ad86a,6 + 13 + 11 = 30,2034,2048,True,True,,token_limit
+ab496b,de439f0b6c417843541fd0866ebbc3e0049158c8fcf4c03cc2d6406994511da6,"168 : 4 = 42  
+Відповідь: 42",1717,1741,True,False,42,accepted
+ab74fe,f67a6ecd709f4b025def0b10b509bb321a561eca3cff336a26692a670c7dc6b5,,0,2048,False,True,,thinking_unclosed
+ab87eb,4c5949a675f908d90b4b5bf91a81bd3dc06ea7aa491240e26ccc7a900c5529e9,"3 * 10 + 2 = 32  
+Відповідь: 32",1225,1251,True,False,32,accepted
+abbbcf,59f38b390dc7437cf36ab6c4e87461217cb14f6e4a7afc861e601ab7cd2b47fb,"96 : 5 = 19 остача 1  
+Відповідь: 1",415,442,True,False,1,accepted
+ac2835,604b1763b60c0e92572a029312f65b6ac528c4f859c7b2d7c91e293c2c53be41,"402 / 0.75 = 536.0  
+Відповідь: 536.0",1713,1746,True,False,536,accepted
+ac70e2,52a595810c641bef57e0cc6cc2a182dd42073bb7e62832a5edc88aabc8b624f0,"23 * 60 = 1380.0  
+Відповідь: 1380.0",1065,1097,True,False,1380,accepted
+ac92ec,6f2ab66b0ac09d983fc25943f368871063bc38a9ab6e6230d53cb935536f0f58,,0,2048,False,True,,thinking_unclosed
+acb300,f06663a5a3eafb805dafd000acf6703620194bbc28d288fc74c68865cdddb012,"28 : 4 = 7.0  
+Відповідь: 7.0",1172,1197,True,False,7,accepted
+acc42b,f12deecbbeee07c38d572ba9147dca9914e4babbdc5ddfd05af7ece6e02bf9ab,"118 ÷ 10 = 11.8  
+Відповідь: 11.8",1557,1587,True,False,11.8,wrong_answer
+ad9e4d,2fcefb8dcdcfb467cc1a8dc0f80172491e9b02634ff6e0bfa75d0681c2956cd5,"91 ÷ 10 = 9.1  
+Відповідь: 9",410,435,True,False,9,accepted
+ad9ea6,ef494c59c27fa3899fa4db98362521103d05cc5c9209396880c6620a6bb96637,,0,2048,False,True,,thinking_unclosed
+adaf64,a898512daf917a8085cba1681c51e89b8eac3025695195c27df9b4d596f7ed96,Відповідь: 9,354,366,True,False,9,missing_reasoning
+adec6f,60c2d8dce23bab3e9efc500ac0ab05c2b8d68596e17dd44e4662f8f7b16a6b83,"221 + 279 = 500  
+Відповідь: 500",401,429,True,False,500,accepted
+ae50a5,a286ccbc5f44a2ee89844a8d2cb8a45b4a7a8e24d69de6ec720f8526d9bff28a,"460 → 0  
+260 → 0  
+112 → 2  
+713 → 3  
+695 → 5  
+429 → 9  
+900 → 0  
+830 → 0  
+
+Відповідь: 4",858,926,True,False,4,accepted
+ae80d8,19594bfe0efc2f769b53c43222e22a113d6793d07383da33159b844b7a2b8f89,"163 ÷ 9 = 18 ост. 1  
+Відповідь: 1",489,517,True,False,1,accepted
+aeb41a,d87054fa2acca538ad79dad7f44edcac98e56c2bd2dad9c1cdb3dda8efb73e7e,"6 : 2 = 3, 18 : 2 = 9  
+3 : 3 = 1, 9 : 3 = 3  
+НСД(6, 18) = 6  
+Відповідь: 6",547,608,True,False,6,accepted
+aecb9e,530e74878fe2a41f8cb9abd25bc09a8baca647ea3268b964c2cd1fbe4d89729f,,0,2048,False,True,,thinking_unclosed
+af0399,97377161f87f17b1b29850663ccfb58584798a80467dff5eabdb45c2056fe6f3,"342 ÷ 9 = 38  
+Відповідь: 38",1765,1790,True,False,38,accepted
+af3e7d,969437c5e36253f79b517b917d248b9f64797d498962433dd0a337ef28977682,,0,2048,False,True,,thinking_unclosed
+af6f72,42ea6d8e3ca721a39f02005d440459ccf83049376015bc33e10abac7cb1c297b,"39,6 × 10 = 396.0  
+Відповідь: 396.0",1359,1391,True,False,396,accepted
+af943c,fa9a60d9b63e22d1ecd0c8b931c6f2473aa844c03e524da019a163c74ead280c,,0,2048,False,True,,thinking_unclosed
+afcc4d,f7dd3c54c8d18c545b6a082d0ec38f9eb6bfa51d34bfbd53b69de117bdada52b,"9 × 18 = 162  
+164 - 162 = 2  
+Відповідь: 18",1789,1825,True,False,18,accepted
+afe987,142d52f9d847c4a2110be0d59b6c3073cba198848c05f7fb3b747ccd90cec3c5,"261 - 155 = 106  
+Відповідь: 106",665,693,True,False,106,accepted
+b07822,6d97dfc5a879cabe993de7a4f05c706169b9794d7d003a19f0b848e4420fcb03,,0,2048,False,True,,thinking_unclosed
+b08ed1,72098e0772ab3403584a60fa5251e50e30deb420d3ec9582c694e7786add3501,"766 - 180 = 586  
+586 - 202 = 384.0  
+Відповідь: 384.0",1718,1764,True,False,384,accepted
+b0a148,895cc7cbdf51db76849a79c83638c4ac0ddb686d80a361a31a371b598a86c4d6,"276 + 41 = 317  
+Відповідь: 317",300,327,True,False,317,accepted
+b0ec53,c8794d69b67d8b8d2eb2b0339617624a7b16f7e4e616406d5eddc6146da52bc1,"15 ÷ 15 = 1  
+180 ÷ 15 = 12  
+Відповідь: 1",380,416,True,False,1,accepted
+b0f01c,de0c246c1b48ddf47b0e34531e5fbbe2cd9d6e86ea29d08b226bb62011272313,,0,2048,False,True,,thinking_unclosed
+b12c9c,80f74265577c63ada6d944d121aad2d695eb861c753888c6c98b55acfdd93d4f,"578 * 0.5 = 289.0  
+Відповідь: 289.0",1509,1541,True,False,289,accepted
+b14358,ca1111f5b74d7ea4d6428f6b1183d349da6acd52fa62def16c0ce328844a5a73,"88 - 8 × 9 = 88 - 72 = 16
+Відповідь: 16",386,420,True,False,16,accepted
+b16734,0393a46896507ca3432fe6a8f5d38747f043c20f893d65956386ea687dbbdec6,"8,38  
+-4,10  
+------  
+4,28  
+
+Відповідь: 4.28",752,785,True,False,4.28,accepted
+b16b89,36943cf75a62823236f38a06c2003f1322f829072b3903326148b4530d36b300,"117 ÷ 10 = 11.7  
+Відповідь: 11",1703,1731,True,False,11,accepted
+b17de8,cefadd5576f2598ac1c2c26295e27aa22dab7ecab0791f6fd1c2962987162c91,"46 * 60 = 2760  
+Відповідь: 2760.0",1919,1949,True,False,2760,accepted
+b18523,a7f05c3fe8732e64d8c4ef4ef480ea7c624c0120534395ac2c03df345d478820,"307 : 11 = 27 (остача 10)  
+Відповідь: 27",522,555,True,False,27,accepted
+b19051,a22e045d7c4df6e9dd340a12648504babd9d455b63a61374d21c3ceaa290426d,"81 ÷ 9 = 9  
+99 ÷ 9 = 11  
+Відповідь: 11",430,464,True,False,11,accepted
+b1a117,67e8c939159647ef2e28ae85ebf862728574fd5f1f54e7f7e9cdfbb174ba7002,,0,2048,False,True,,thinking_unclosed
+b1c562,9bcb98721a7735ac4a1ac6353f28950619effd9f69920327611c87e5f7e6ab0c,"x = 17 * 3  
+x = 51  
+Відповідь: 51",184,212,True,False,51,accepted
+b2036a,da0d170f0884579c18c6d871692e2ff03916739604e7ae68cb5cf75cae182819,,0,2048,False,True,,thinking_unclosed
+b212db,c11d5e90cd18f7c7d9c7ad48c4f590dbbf07f74a2f80003bcaeeb3fc9723d7d6,"27 × 42 = 1080 + 54 = 1134  
+Відповідь: 1134",1925,1963,True,False,1134,accepted
+b264b7,3a865e9c3e1537a3fa8ffa3d30504dd55af3e3c6efb0bf6c22d6bde510231f90,"363 ÷ 33 = 11  
+Відповідь: 11",489,515,True,False,11,accepted
+b279f5,65635a35b7c2c9ca1bc9ff14176c2b3d7a34300c3208b9b771fdff83d6146714,"100 = 80 × 1 + 20
+80 = 20 × 4 + 0
+Відповідь: 20",1986,2027,True,False,20,accepted
+b28a59,84aaeebc33e5ff24e6d8839fd2422d72da5e7c71ecda35081e48997cd1849457,"27000 ÷ 1000 = 27.0  
+Відповідь: 27.0",1879,1913,True,False,27,accepted
+b2cedc,26e63a0820a9eb3ee5c08af99cb2387d432ebfdc10a6eba6907b8e8b9251e60d,"8,59 - 1,90 = 6,69  
+Відповідь: 6,69",1560,1592,True,False,6.69,accepted
+b2e2e9,4413bbf9daa376bb9bf0b5bb5c8c9c08c6983fd9218ba5247577f8a6a78c93d0,"11 * 100 = 1100  
+1100 + 95 = 1195  
+Відповідь: 1195",295,339,True,False,1195,accepted
+b2f1ee,6aefd1e0846bbb65af05200915cf472494ecf53a26cecd1efce56b4af82f45dd,,0,2048,False,True,,thinking_unclosed
+b2f53e,aa96e02166004d3d63b40fe9320abb18fe079476fdb9eaeeea605392f5aa4702,,0,2048,False,True,,thinking_unclosed
+b3000a,2efea307cc740863c355b8ff1cad513cbc5a45c06b2db4edd87564f280d1d8c6,"22 * 10 = 220
+Відповідь: 220",1289,1315,True,False,220,accepted
+b3800e,9eab1d4bbba80990f4b22b91339f8bed09dcb1e5dfe6e6190763c4185a7bd923,"x = 177 - 11  
+x = 166  
+Відповідь: 166",342,374,True,False,166,accepted
+b3ace2,6bb0a3975eef4bf2ad9569bfdade5c86cf773c18235ed8a6d1f25846b42a2f34,"27 * 3 = 81  
+22 * 3 = 66  
+81 + 66 = 147  
+Відповідь: 147",506,552,True,False,147,accepted
+b3cd1e,697b90eca277327cb6a2d85b31403197989cb7bc71e1c5d3b46fa1a102866ae4,"47 × 16 = (50 - 3) × 16 = 800 - 48 = 752  
+Ві",2012,2048,True,True,,token_limit
+b45590,c0cc25d1ac7f3b5050473ff76ecb6b859d4847c0b5d3d8846b7269cd58a92fe5,"750 - 560 = 190.0  
+Відповідь: 190.0",1449,1481,True,False,190,accepted
+b48516,51b8ab07c551198db011a0715a9b91b65c4bf9e5378be248756c0e3f14dbd771,"25 * 60 = 1500  
+Відповідь: 1500",219,247,True,False,1500,accepted
+b4b8eb,bb9ea5de99b04123b8b047b9827eee28121c1d0f2ada46dd571e020f2246ee2e,"150 / 0.4 = 375  
+Відповідь: 375",429,457,True,False,375,accepted
+b4cc7e,0c25bb4c9a0a982d89c8313751d9fa16f6b48571cd8913eb4f7f35ec88fb8ef1,"272 ÷ 8 = 34  
+Відповідь: 34",651,676,True,False,34,accepted
+b5475c,eb97d17e094d5e44d439bc8069fb26adbb71746013dff23f23481ecb64b0c07c,"48 * 1000 = 48000.0  
+Відповідь: 48000.0",1353,1389,True,False,48000,accepted
+b56fb0,a3f8050a154ebe4fa355d4ec6e1635c22845b42b1782614e8651fb987cb077f2,"8 = 2³  
+14 = 2 × 7  
+НСК = 2³ × 7 = 56  
+Відповідь: 56",370,413,True,False,56,accepted
+b60086,3ec44ebe8c07aa8ffaefb32d5c76a4b935ac6779945e02efe87301d01e956b25,"4,5 + 4,7 = 9,2  
+Відповідь: 9,2",443,471,True,False,9.2,accepted
+b640d9,4591b99e714307935d5e50281defc5ab3eb352fbabcfdb63c3df1307b7008fc8,"118 ÷ 11 = 10 з остачею 8  
+Відповідь: 10",345,378,True,False,10,accepted
+b66b0b,42ce514f2326e1fc089a1e296e9673614568c5a60895368907527492a3a87e0b,,0,2048,False,True,,thinking_unclosed
+b6b2da,083241bacde0e8fa575650e3300eb589cee293a4301b9018eec172b1b3859e9c,"25 ÷ 2 = 12 з остачею 1  
+Відповідь: 1/2",417,449,True,False,1/2,accepted
+b6d536,468994b3685cae978bd52c3382e3bbb60b02ee015350f923be8c50ff385247da,"x = 380 + 261  
+x = 641  
+Відповідь: 641",340,373,True,False,641,accepted
+b6fd8e,3ac2eace3e1635901a0b40886d1053c3caab8a7983ef5d3b317f3107dd0745b3,"23,79  
+-11,90  
+------  
+11,89  
+
+Відповідь: 11,89",1811,1848,True,False,11.89,accepted
+b7bcd2,35062d25f9f73f56b8c08e07fa0bfcffc30240e3fb2f60e158ce10e8443c4cef,"8 ÷ 4 = 2  
+72 ÷ 4 = 18  
+2 ÷ 2 = 1  
+18 ÷ 2 = 9  
+Відповідь: 9",386,437,True,False,9,accepted
+b7cf0a,92de03954d0e8888ef9fd82d7e332761b02562fd08aeea875c245632e00405e5,"5670 : 7 = 810  
+Відповідь: 810",567,594,True,False,810,accepted
+b82269,d9c12580ae214ffb4b0477b8b8a965a8037145c2c7dda38b09bca6e61f7a17f1,"298 + 24 = 322  
+322 - 14 = 308  
+Відповідь: 308",371,411,True,False,308,accepted
+b826d6,2f166984458ae089b0fb88ee75c721279744b0dfca3b856a219f4eb5084cdf4b,,0,2048,False,True,,thinking_unclosed
+b87aa0,32a05c343afe0b94aa43b8dbf6096dfca199a8c0c071319f7210b94b32dabd1e,"625 - 195 = 430  
+Відповідь: 430.0",1824,1854,True,False,430,accepted
+b91ddd,175f598424a72f31791b8f8b3325ce773ec37fac30b70271cec7e4163bbb6694,,0,2048,False,True,,thinking_unclosed
+b9394f,b866f3afd1333e1eb8a2a750e60f307856a191f70bf90f4c43003fafc11a1b26,"√400 = 20  
+Відповідь: 20.0",1045,1069,True,False,20,accepted
+b980e2,1a54dea6b8a040c68b2fed1712de4bb5c8091790b69ac87b24f12d259e3b5db5,"8 * 50 = 400  
+9 * 47 = 423  
+400 + 423 = 823  
+Відповідь: 823",411,461,True,False,823,accepted
+b9d5cc,fbe76eb93f8c7848b4f86aa33f2374f27f3ae090e13451a4af47e9c03ac29fd6,"711,8 × 100 = 71180  
+Відповідь: 71180",469,503,True,False,71180,accepted
+ba24f8,ec25c4c35d2a9d2739e38bd3e0c3c95f1f378b20b9ffa634766d2de250f0641e,,0,2048,False,True,,thinking_unclosed
+ba4b07,04f119e8956fbd5b2fe90a8b6357237d3a8d1416b4196ff708634e3913e2302c,"7 * 10 = 70  
+76 - 70 = 6  
+Відповідь: 10",1850,1883,True,False,10,accepted
+ba5c87,7532fe868e58a6f210158dddad1c6a43043af3f84e7ded517c1a06b9042d8408,"4,8 + 2,7 = 7,5  
+Відповідь: 7,5",1327,1355,True,False,7.5,accepted
+babd27,cc70b5bbab628f266bdf5a485c161b97b817acd78330e547a3aaffce32fa2ad5,"3060 / 60 = 51  
+Відповідь: 51",918,944,True,False,51,accepted
+bb811c,15a42464b73870affd5582cffdbbbeb3aba9f1a72cb3ac602de3c5a3a0e7be2e,,0,2048,False,True,,thinking_unclosed
+bbe9ab,229e461e64ac68930fdcff8f1fa74bb5242a32b367fed4372400c4882c6e27f7,"15/45 = (15 ÷ 15)/(45 ÷ 15) = 1/3  
+Відповідь: 1",605,646,True,False,1,accepted
+bbf7d9,7ad982a6de324c2c06157a33f529e30fcee2f45011148c5ab9dbaac971c5ac02,,0,2048,False,True,,thinking_unclosed
+bc2851,3c73b98ebde86b1e5dc0ad8dd99081e5c0dfb4fc14bc164ff9565ddb30a5ef66,"0.4 * x = 186  
+x = 186 / 0.4  
+x = 465  
+
+Відповідь: 465",390,434,True,False,465,accepted
+bcd728,cb6dfd9d809225625e190b73f947156cd4f52ed2ebed0099fbae97a4f3af01a0,,0,2048,False,True,,thinking_unclosed
+bd085c,39bb12f60fd2c115c328cdcd5a6149127bc031f4e08d9b8e98f18a5fcae853a1,,0,2048,False,True,,thinking_unclosed
+bd173f,458fa86c1e91d055cce7986737535f99b4292357bfc8ecaad7e9f8155aeda1cf,"28 : x = 4  
+x = 28 : 4  
+x = 7.0  
+
+Відповідь: 7.0",1372,1410,True,False,7,accepted
+bd37cd,354e6e61c87bc696292ebd7cd84a71b4ab612c5d116b7561fa8eda2547a2868a,"17,54 - 15,8 = 1,74  
+Відповідь: 1.74",376,409,True,False,1.74,accepted
+bd5bfe,e98d7ac4eafe45bf74bdd4d388a855a1c58f32c6b6beb702689331bba6d8fa56,"84 ÷ 12 = 7  
+Відповідь: 7",1120,1143,True,False,7,accepted
+bda3ef,6111b0cc686724e952381fea5f424c161ff2b587be248f10065190a3f2e5343f,"400 * 0.05 = 20.0
+Відповідь: 20.0",1189,1220,True,False,20,accepted
+bdb9b5,af9ca7eb786f60ce09600927133be7a599ea290af2dd0ae9bc7f47c8d1872f85,"25 ÷ 3 = 8 з остачею 1  
+Відповідь: 8",352,381,True,False,8,accepted
+bddc0d,d5fc3e7092823778cbcadedf2e68e69eb4e914e38f62828a98121b86dbec3a1e,,0,2048,False,True,,thinking_unclosed
+bddeab,51bfec390188d2c5dd421088337f614c491bb3c33159e5da191789807af6625e,"22 ÷ 2 = 11  
+Відповідь: 11",355,379,True,False,11,accepted
+be372c,67365e991ae9522954061ac603fd2b4c450836247b4c79e1806db94b4d388b53,,0,2048,False,True,,thinking_unclosed
+be3b49,32285b16f28106cdf7e18cfed32f4abce1566279f2036945f33fa57c0958e562,"42 × 52 = 42 × (50 + 2) = 42 × 50 + 42 × 2 = 2100 + 84 = 2184
+
+Відповідь: 2184",1669,1734,True,False,2184,accepted
+bed23f,2e287c9c16dd1e4dfcf15ef951f8a764e55f08b31418eeff98283e987256b5c1,,0,2048,False,True,,thinking_unclosed
+bf4741,5f2d7334b8f0b91638fd57fab23cd85f4d07b4870ed334c50e2c30ec90df5460,"81 : 63 = 1 (остання 18)  
+63 : 18 = 3 (остання 9)  
+18 : 9 = 2 (остання 0)  
+Відповідь: 9",433,496,True,False,9,accepted
+bf71ca,2670fda543ccce0247b80d87a44e1d2ae2ef04a77597e03c4d614c6432868dfd,"79 ÷ 11 = 7 з остачею 2  
+Відповідь: 7",652,682,True,False,7,accepted
+bfc9de,cb2c9cb64c95e01559725109d98f1c1fc2c6b4bb8489d308fbcf33b7a338ccb6,"13000 / 1000 = 13.0  
+Відповідь: 13.0",971,1004,True,False,13,accepted
+bfd4d9,7c7ec63cde800c8ce4d395fa3e225ec1a69527a7e5e23fc8e200b64d9dd3b906,"36 * 12 = 432  
+Відповідь: 432",393,419,True,False,432,accepted
+c0433c,e64378253a6b5394753db81613e8ce68b3641c06357c2f832790a686053bcaf8,"634 + 279 = 913  
+Відповідь: 913",540,568,True,False,913,accepted
+c05126,bc4d4e2491a055d16bbac0f14947c5aec6ebe52b402e438554ea04068d4f42a6,"558 % 2 = 0  
+692 % 2 = 0  
+136 % 2 = 0  
+283 % 2 = 1  
+957 % 2 = 1  
+555 % 2 = 1  
+394 % 2 = 0  
+564 % 2 = 0  
+
+Відповідь: 5.0",1401,1495,True,False,5,accepted
+c051ac,30287816be16e7f8079690e263f01f6c7dea25b5502bec8b633dc9c1e5659b9d,"660 - 264 = 396  
+Відповідь: 396.0",1881,1911,True,False,396,accepted
+c07991,20259e0622652313d9ec63a673ece18732810f0335b7557db1b895429bee2473,"7,8 + 9,8 = 17,6  
+Відповідь: 17,6",1007,1037,True,False,17.6,accepted
+c0a864,f6b4994bb4df8abb75a96c573f256e774fdf5c6dc87e55fc04142523b95be454,"61,35 × 10 = 613,5  
+Відповідь: 613,5",679,712,True,False,613.5,accepted
+c0a904,73bb626d81fb01105f1b2d6fd65a2d8f0a85578f0871441f13b1a48402d62ff6,,0,2048,False,True,,thinking_unclosed
+c0d7c2,5603a9e460be4356c428ccf2a79908f311f7be746b0a5c5d88a4d495bdefcbab,"2545 : 5 = 509.0  
+Відповідь: 509.0",1854,1885,True,False,509,accepted
+c0e8b5,a6c9e27b06ceccdbd7471912c4fcb06170098a10345469443f61e1881ad57412,"29 ÷ 4 = 7 з остачею 1  
+Відповідь: 1/4",888,919,True,False,1/4,accepted
+c14182,13abaaa665334f213f6451710429c46cad05288d675d67b9b639ca5c8bb683b5,,0,2048,False,True,,thinking_unclosed
+c1453d,ddf23f1878fd04f8484b6aebb833cb6ceb9ae29b019a0e68757f18470ba1ba4f,"90 + 7 × 6 = 90 + 42 = 132  
+Відповідь: 132",308,344,True,False,132,accepted
+c15478,1b0fadf68129bca78deab37c75e1fd0121a57a93b8f22ceaaa79e856afbc784d,"57 : x = 3  
+x = 57 : 3  
+x = 19  
+Відповідь: 19",282,318,True,False,19,accepted
+c1bad5,29258ac130bae02fba3a40eb1fa525b77385831cc1bf9c5ea8f1866c31dc14a8,,0,2048,False,True,,thinking_unclosed
+c1e897,ba4dcfe36f694fac97f64245257be303545aaf75c62034088125795c375ba9a2,"9 т = 9 * 1000 кг = 9000 кг  
+9000 кг + 772 кг = 9772 кг  
+Відповідь: 9772",302,361,True,False,9772,accepted
+c2425f,70295a363871651b432f5c34cf0e52c58d36d00fe07edbd5e80f695130230b96,"25040 : 5 = 5008
+Відповідь: 5008",380,410,True,False,5008,accepted
+c27f36,3fbfe50ee299c2df45e26aa3ce7ad46733d4df33f99831d5a093e66dbeb5a03a,"480 / 60 = 8.0  
+Відповідь: 8.0",1321,1348,True,False,8,accepted
+c2c546,9e432f13d9fa787bda7aad353b9633d133239e6759f01bd7dfea7cc42d1cbfd4,"60 / 4 = 15.0  
+Відповідь: 15.0",1477,1504,True,False,15,accepted
+c302e4,c74fe5776a0fe4cb4afa33a4be16be58bd0e0eec89437ba5620d12e274394413,,0,2048,False,True,,thinking_unclosed
+c30a51,5c02e76e669db649dd83c8edb103e001697c246c05d09e9623018ef150fb2e10,"11 * 24 = 264  
+264 + 2 = 266  
+Відповідь: 266",349,387,True,False,266,accepted
+c351a2,4cfaccdc8efc24cafdd2d7e56fe014f2ebdc1b219c9e479fd472641d5ca4b145,,0,2048,False,True,,thinking_unclosed
+c39805,fb339098a907b977473d8ab6043f3d678222a4ec9471800e5e00374687e4f2d2,"2 * 3 = 6  
+2 * 3 = 6  
+6 + 6 = 12.0  
+Відповідь: 12.0",1275,1317,True,False,12,accepted
+c414a1,dea7685047e3f9313960a8cb6ecde4f8c05004cc23ff1a7fea799d19abcd6a03,"20/80 = (20÷20)/(80÷20) = 1/4  
+Відповідь: 4",430,467,True,False,4,accepted
+c44be8,fe4d0f2ff3a44f67cbee61a975ae0a8d682c46c9d3b97719ac9297665c4c2bd3,"495 ÷ 15 = 33.0  
+Відповідь: 33.0",1185,1215,True,False,33,accepted
+c4568a,c95932529cf048698d89dc41aa56d8d6729aa30e3cd736d6636a72a637296ee8,,0,2048,False,True,,thinking_unclosed
+c45931,a28c67223d98592dece4dfc46a72e43612942d3998339529db573993d8a46ce6,"16299 → 16000  
+Відповідь: 16000",1321,1350,True,False,16000,accepted
+c46435,3a8cc401a0940f6c9e3f788f052cfd63c37935f6f94e3454ff4a408ffcce1c41,"72072 : 8 = 9009  
+Відповідь: 9009",352,382,True,False,9009,accepted
+c494a9,26610f42abb987c747e196b12ff8fabf1a4264f916858af8c4653205ebcda5f9,,0,2048,False,True,,thinking_unclosed
+c4e70d,93b5efba61d434c092793d75703e55c2cb8939c7bf5a8916f1460d0a84c90c59,"472 - 466 = 6
+Відповідь: 6",381,405,True,False,6,accepted
+c507a3,4bab2ddcb7f0ddfb8819cebb9923393c42af3290cfc4276e78d9f11e40f0b314,,0,2048,False,True,,thinking_unclosed
+c550a6,d39e40c0b16b1a7275efead39a204955c57abe8a2c927750f1997e3ca710bc24,"0.2 * x = 19  
+x = 19 / 0.2  
+x = 95  
+
+Відповідь: 95",463,503,True,False,95,accepted
+c5bd74,8bcf1be254a853daafea4bfb09a67fff145bfe9e680f86b8f1180701c5155971,"15408 : 2 = 7704  
+Відповідь: 7704",605,635,True,False,7704,accepted
+c5c85a,369c19ed96b2b741edcc537f72bccfebaacf334b95ed1d555fab7bc3f6f10fa0,"0.4 * x = 148  
+x = 148 / 0.4  
+x = 370  
+
+Відповідь: 370",517,561,True,False,370,accepted
+c61d70,8e81f6403861491e9447435e60a4ff51ec887f492c80beb9b12c313ba46fdd84,"26 / 0.05 = 520  
+Відповідь: 520",506,534,True,False,520,accepted
+c6ae80,90f2457de830beb4208d937c586f7e37caa07415203ac371ca8f31aee10500ff,"96 / 3 = 32
+Відповідь: 32",515,538,True,False,32,accepted
+c6b652,bd6d42be70245d654a0d306e70fd7196c39c4275f59598de6ee3a3ed41cd198b,,0,2048,False,True,,thinking_unclosed
+c6c715,8a7809a4eb5e8681a97efa6009e57ca925e05d46b55651604e6fd95821e11ebb,"42224 : 7 = 6032.0  
+Відповідь: 6032.0",1848,1882,True,False,6032,accepted
+c6cd75,847128db070c84cff9af8d3078b5f3cbfdd272c5a91cbb243c6aa972cb2b7435,"215 + 665 = 880  
+Відповідь: 880",442,470,True,False,880,accepted
+c6cf38,c307d19e323485d4df572707e0c1d96c5f6369b7a7c81f826bf01aec06215eef,,0,2048,False,True,,thinking_unclosed
+c6fa93,8cb4fbf80a00f6aeec252408b6442c9d7edcef92303b93211953fac71047cd92,,0,2048,False,True,,thinking_unclosed
+c73833,db4b78af44a032bb4689e29fbee08393739657d5bcfb70d2f9a182f96b6c7056,,0,2048,False,True,,thinking_unclosed
+c74129,0ca0018a79fc86480154b62d74a881b0f0da38934b1b270fb53e6aae56f36c03,,0,2048,False,True,,thinking_unclosed
+c769ea,0aa793a716c80b718ee10577957fadb71e81853c66f930f0cee327a7cc810616,"170 ÷ 6 = 28 остача 2  
+Відповідь: 28",666,696,True,False,28,accepted
+c81306,b4b45bc48269d66d10c95e8ce41ac88f9cb8505e20c610ed3e6727398dad15e7,"321 - 146 = 175
+Відповідь: 175",1573,1601,True,False,175,accepted
+c849a2,bd9a1cf641ee74364d57ecadf3b77dbc088d87e328913bb68257ef4bbea0da23,"14 * 60 = 840  
+840 + 1 = 841  
+Відповідь: 841",235,273,True,False,841,accepted
+c84c18,5d7fcb2e7478e4f5d9e23ea1c241ba2c30ae02f2ce6150261636b9afc7aaca74,"6,7 + 8,8 = 15,5  
+Відповідь: 15,5",691,721,True,False,15.5,accepted
+c87037,18fcdbaeac1836be2adc6a50ed1d46a3ae31b866a4d7dae14735bc59571e4613,"18 : 9 = 2  
+27 : 9 = 3  
+Відповідь: 3",343,373,True,False,3,accepted
+c8b28d,d750361d2eb7ca6ab7c6a6b9b55ca358e26f75d7af3de14348bd17f8af88e96b,"19² = 361  
+361 + 15 = 376  
+Відповідь: 376",426,462,True,False,376,accepted
+c984e3,b335d3af0b1b22ea6154e78c178baaf84a06451103589914d62097a19593260d,"4056 : 8 = 507  
+Відповідь: 507",599,626,True,False,507,accepted
+c985e1,10c90976ae105a60a7cd0275cd3b6545c8d13e66c40c0d0f38d3bfce98d8a5a2,"x = 8 + 322  
+Відповідь: 330",349,373,True,False,330,accepted
+c9a831,1d7d2e84b5ab0b03339c3980396cb9a3f876a7381ff05d38476f39142e7cbf3f,"396 ÷ 33 = 12.0  
+Відповідь: 12.0",1681,1711,True,False,12,accepted
+c9e396,9b219bc342251cf5f2a2ded249a566df7c867f73facd62df5f1b91790ced36b6,,0,2048,False,True,,thinking_unclosed
+ca482b,eea5fcf0303ce3e67d61ac4f71b49d97950523bdb563cc306ef9a767b4cf7982,"38 × 52 = (38 × 50) + (38 × 2) = 1900 + 76 = 1976  
+Відповідь: 1976",580,635,True,False,1976,accepted
+ca6e3f,62721bb1fe7802eba15eeb1bd852b5487054a902eb9fe7e51183433bc9aa0a3d,"58 - 11 × 5 = 58 - 55 = 3  
+Відповідь: 3",855,888,True,False,3,accepted
+cb48f2,7c9764243471ed68d3fa01c4edfe040b5bd5447b7c92b2eb7b5cfd83bcb53a6f,"6 ÷ 6 = 1  
+54 ÷ 6 = 9  
+Відповідь: 9",305,336,True,False,9,accepted
+cb4a13,bcf99ecb01265c3e6654e2c1f13216d328c61e4402107f857713c30050e2cd61,"162 / 18 = 9  
+Відповідь: 9",397,420,True,False,9,accepted
+cbb079,3abca190c89d1eb24204e5855c582e69e2a04a45899eadecd3367118be55484a,"70 : 42 = 1 (ост. 28)  
+42 : 28 = 1 (ост. 14)  
+28 : 14 = 2 (ост. 0)  
+Відповідь: 14.0",1739,1804,True,False,14,accepted
+cc1ebe,4796e1b7f678f6c5dce7ab6409565ec98c28d02c943d1cade67c692b07c58d94,"98 : 7 = 14  
+Відповідь: 14",398,421,True,False,14,accepted
+cc2374,a849ba37faf010a5742d2df105dbf3e78ca1958dcffe0079297b37c72f0feddc,"44 ÷ 5 = 8 з рештою 4  
+Відповідь: 4/5",537,567,True,False,4/5,accepted
+cc31b4,31d31019c161dacb2eb240e7923118151f6e1edc18159e086835bac695ccab81,,0,2048,False,True,,thinking_unclosed
+cc451c,523a645dcd342ff24670d7f64e8b3d9a1b0b4a155b283dde901a4018c41600d1,"57 - 9 × 6 = 57 - 54 = 3  
+Відповідь: 3",268,300,True,False,3,accepted
+cc5e88,04c1e36f414b47bb5d978ff94006ae61783db460d80272d98aa9b58f12ddcee4,"20 * 20 = 400  
+Відповідь: 400",256,282,True,False,400,accepted
+ccbfd2,6874db61fce75d5883c5697f0c077ad2f22af94f22d7a6bd86d6177cddad50d6,"279 + 424 = 703  
+Відповідь: 703",331,359,True,False,703,accepted
+cd2d13,5c9e51f534806a183652e86f5f83140b730bac723450579b6cc9f1080afcf864,,0,2048,False,True,,thinking_unclosed
+cd7729,23fcf6bce31f84c5715424950098ff9aa66817f8107f54f2860aaf16d59a9025,"x = 234 + 251  
+x = 485  
+Відповідь: 485",264,297,True,False,485,accepted
+cda69a,043ec61452f9a95cfe0d6b1a2bab317f1de9fcdd6d7a92338c92cf966acc7d83,"59000 ÷ 1000 = 59.0  
+Відповідь: 59.0",1803,1837,True,False,59,accepted
+cdb75e,8516c780ca6f03a3b0802c7343b824e94907d84bcf595e699cc7a7f74ebc0a35,,0,2048,False,True,,thinking_unclosed
+cdeaf6,d103eaf4b8d04d765d65519f62d631bda8a8fb3877d860232e213ece77a7cfab,"40 ÷ 20 = 2  
+220 ÷ 20 = 11  
+Відповідь: 2",294,330,True,False,2,accepted
+ce0b85,e979f2b385308357aea4b6eddf9f1c561cd9e4443fdd1425b457e62580204e50,"17 + 18 + 4 = 39  
+39 ÷ 3 = 13.0  
+Відповідь: 13.0",1531,1573,True,False,13,accepted
+ce1fd3,567b2806ded9d70cdd74f34dc6ef7a854aa58ef4afb91c6e162d20be936e51c3,"516 + 348 = 864  
+Відповідь: 864",548,576,True,False,864,accepted
+ce6ec4,2a6e82632f9f8d41c42f9b70db4b726ab22453d0162147b53ce896ffff8def98,"2127 : 3 = 709  
+Відповідь: 709",581,608,True,False,709,accepted
+ce810e,6c893598dc4ae321dfd5193fb3e07effc76ecce299ce02e6a5328761d593ef3e,"468 / 52 = 9  
+Відповідь: 9",625,648,True,False,9,accepted
+ceabf6,5bffd8c327dc8071102dcc6fa39a88a141b64a9fa640a802d4133d5458a631df,"x = 296 + 324  
+x = 620.0  
+Відповідь: 620.0",1892,1929,True,False,620,accepted
+cf02f1,9a894bafdd163e70c99aa51eda2089a3dad1fe5042f0e4bdbb618a5eaf57bee9,"72 / 4 = 18.0  
+Відповідь: 18.0",1294,1321,True,False,18,accepted
+cf176b,cedc8a2d5904654cf77c2817ae4fceab1e97c4ecd8d80a2b93122f99eb21628a,,0,2048,False,True,,thinking_unclosed
+cf5579,d8c5c66d537b1ec4fe9168164e7c59c189d9f96389d5f83fbc231b671cb6103c,,0,2048,False,True,,thinking_unclosed
+cfd8c3,7fc1a7331a4d2bab1725872d65a25d9038e9caa9f2ef89558de56689ed942165,,0,2048,False,True,,thinking_unclosed
+d03ea6,03a9e4c3bd1c95a97bb0d6f9bf74ecaea9522c7b421af073f5d549492c3f9c74,,0,2048,False,True,,thinking_unclosed
+d043a7,c6d2344f0c8bcc41df064782d1863dcfba3ae3fe79089cbaace84c7b0752935a,"725 - 54 = 671  
+Відповідь: 671",363,390,True,False,671,accepted
+d0470f,8a8c33c69d0c748e7cf066bf2014eaeddbd4f3b8e3b68144a91bd93437a75874,"4625 → 5000  
+Відповідь: 5000.0",770,798,True,False,5000,accepted
+d065d4,3f65f21e442dbf83012971ddbb1d8e9ee3e3510c796dfac3d53cfc62ada3c27b,,0,2048,False,True,,thinking_unclosed
+d08597,6276d0b9c67cb9b2a081e90ee3f4bb067c664dcef6ba8a35d2a0c5af27f7e298,,0,2048,False,True,,thinking_unclosed
+d09fe2,839463c87f2224855639705e3446c06c6c9c292a3aa1d05f0887a2e4ae1234b3,,0,2048,False,True,,thinking_unclosed
+d0e304,265cf2e3a2ad9327ccfc43d9f688897863e3d6c8f0c451a37818059d32dddaf2,"25,34 : 1000 = 0.02534  
+Відповідь: 0.02534",861,900,True,False,0.02534,accepted
+d1711c,747d944c08cf837cb7df890264d78550c6be3ebd0d22be8a035737d624f41a26,"706 + 624 = 1330  
+Відповідь: 1330",569,599,True,False,1330,accepted
+d1e290,37b69e11de2918f35d1c7231f449a3fad892f730710bd08f370cb1f621b66318,,0,2048,False,True,,thinking_unclosed
+d1f97a,9da448f62477909f808280a87392051cffa344a41c3b7aca9b98dea1ac270e3d,"298 ÷ 12 = 24 остача 10  
+Відповідь: 10",505,537,True,False,10,accepted
+d22acc,ee659d633fbc4d465a9041d9072afc1839bad5101a7356529ef77cf47042cd2e,,0,2048,False,True,,thinking_unclosed
+d236e7,ae0832e2b2d42e2666893e21b95091e8552d11a191bdfaf151c7abbfdbf4f863,"54 - 6 = 48.0
+Відповідь: 48.0",1283,1310,True,False,48,accepted
+d242a6,145914cbd7ee105ab27660c18eda04e6e1dc740e64b5f2233cb342e60c9c7a52,"63 = 3² × 7  
+54 = 2 × 3³  
+НСК = 2¹ × 3³ × 7¹ = 2 × 27 × 7 = 378  
+Відповідь: 378",422,487,True,False,378,accepted
+d2fa3f,7af92427a352ce34936895182bb09bb9352038e8b26f7a3a37a60bf9f3414683,"10² = 100  
+100 + 14 = 114  
+Відповідь: 114.0",1435,1473,True,False,114,accepted
+d30417,7c4d6dffcccce306c1745f1c5b9872c9ea31d7e998e3aabaaa2c20ba65987636,,0,2048,False,True,,thinking_unclosed
+d324e5,f87f4658a0de071d42e007cca7025f8d28cb543d77503cc0712e7946ed8d8346,"243 → 2+4+3=9  
+513 → 5+1+3=9  
+474 → 4+7+4=15  
+180 → 1+8+0=9  
+216 → 2+1+6=9  
+445 → 4+4+5=13  
+629 → 6+2+9=17  
+158 → 1+5+8=14  
+
+Відповідь: 4",918,1038,True,False,4,accepted
+d37ddd,2063a59c31613320cbd7d964cbfc7aaf32c6c0bfadaf663d7943b7bcd57d3ef4,"9 * 21 = 189  
+189 + 27 = 216  
+Відповідь: 216",390,428,True,False,216,accepted
+d39318,fc3b7c73cff0dd7a191ffc12d20b7ea0d4a1a78d9ffe91a62f5c31f80ebba231,"48,76 : 1000 = 0,04876
+Відповідь: 0,04876",592,631,True,False,0.04876,accepted
+d3d450,4203f6b60f413d5b4ff12bf3cb20c3acd3373e4f84d059c72279c9461adf016e,"9 : 4 = 2 з остачею 1  
+Відповідь: 2",428,455,True,False,2,accepted
+d4536f,3ad361f9d826e816895603952f32067fb028bf3d4e001125691f79b61c6a2d56,"742 % 2 = 0  
+Відповідь: 1",1277,1299,True,False,1,accepted
+d4ace2,15c4c065525a485a6b59cc87a0de1af187beb648c08aa4d987e9fa54ae7dbc46,"84 / 4 = 21.0  
+Відповідь: 21.0",1608,1635,True,False,21,accepted
+d4b25a,ab14701ebda477d4551be5dcf847ef53b7aedb8357fcd4e586c0f46c0a6950ce,"486 % 2 = 0  
+144 % 2 = 0  
+790 % 2 = 0  
+796 % 2 = 0  
+Відповідь: 4",1696,1748,True,False,4,accepted
+d4c09d,07b45b9f8335dbdad55d63124dee0a3599c85cc5d7700e5d061ed7cabdeca80e,,0,2048,False,True,,thinking_unclosed
+d4f398,0a0d5d252d22724b488c889022cb4771ca6c03ca81b613ea61f310c8579d3742,"178 + 293 = 471
+Відповідь: 471",988,1016,True,False,471,accepted
+d53a5e,3f05af6af8c66a8541b6b414f19140f6f22b4c17a03b6c3b448ff6d95dedd725,"96 - 9 × 9 = 96 - 81 = 15  
+Відповідь: 15",241,275,True,False,15,accepted
+d54355,a826790045b5525e5bc530cb5d94e1c2398d4c1162eff1c96d6278cbb005cc94,"39 * 10 = 390.0
+Відповідь: 390.0",1785,1815,True,False,390,accepted
+d54660,52d1d27c2075ef33e5d8ebe54929c8e72ed34ad81787689a3d124b9a035e523e,,0,2048,False,True,,thinking_unclosed
+d563d5,2ba06d7814e669a5537846c9d3c2b5adfa221eee1f72dfc3d95975ddc312e212,"582 - 219 = 363
+Відповідь: 363",1469,1497,True,False,363,accepted
+d60c7b,8321f7ae5c6c61e18961b653aa55c8934b5ba15ea98adea12a6297d766114526,"30,08 × 10 = 300,8  
+Відповідь: 300,8",367,400,True,False,300.8,accepted
+d6ecf6,5c355f78e9c4a288a81140fd45de8cd3e4e3d9797464d915d0dfd1992928d832,"491 × 40 = 19640  
+19640 - 491 = 19149  
+Відповідь: 19149",1079,1128,True,False,19149,accepted
+d73087,dc2846f3e2afd475bce874cff267e21699d9ccf57bd3b390946b4632bcb09995,"26,19 - 18,9 = 7,29  
+Відповідь: 7,29",900,933,True,False,7.29,accepted
+d76bc4,58383a99cebe106bd050260b2d88ac9fb508a190922ac1778aee4498fc025076,"96,51 : 100 = 0,9651  
+Відповідь: 0.9651",336,372,True,False,0.9651,accepted
+d780f5,fc6bd1ee6fa59b98e332e34c7c0a9b3390ba83c041d996a98bde762a231ecfe1,"26,28 - 23,8 = 2,48  
+Відповідь: 2,48",1646,1679,True,False,2.48,accepted
+d78253,07c36e1cf72c8e1665442c66cc17c4720c3a9bae2f5e344df49475913a430934,"2000 / 1000 = 2.0  
+Відповідь: 2.0",1172,1202,True,False,2,accepted
+d7aa22,6f9d83f8c1330a1c3b4876a5512b22ef4ea2c25ecab4e68139a08f68e463dc53,,0,2048,False,True,,thinking_unclosed
+d828f1,2ccfd8613133a607e064f56b4a72ed5b8ddf52147c837974a07be1491b89d719,"9,6 + 9,6 = 19,2  
+Відповідь: 19,2",500,530,True,False,19.2,accepted
+d8ae93,eeeef8c8845a26dfedc4167a08af60df9eab955a757262f154626ce21c7eb08a,"931 - 382 = 549  
+Відповідь: 549",786,814,True,False,549,accepted
+d8b6dd,0d6c8d71d0363d1700c1c47ce3cc60b92ecada8ef5f4320c494ac9a7cef9aa97,"503 - 199 = 304  
+Відповідь: 304.0",507,537,True,False,304,accepted
+d8e93e,7f8a901d16826e150daa37fc1ed9e29dc2f0f02e23cdda04fb7d3aa13474a91b,,0,2048,False,True,,thinking_unclosed
+d8ec58,86e7cc0b22522e386f44fadb3f86e20c11cfa62f59d364c1b1677d00a509c521,"44848 : 8 = 5606
+Відповідь: 5606",1871,1901,True,False,5606,accepted
+d9048f,f5b8fad075caba2427b82283a3e8441af1674987467ec8c7bf8e8f703b1eb6eb,"370, 720, 890  
+Відповідь: 3",695,721,True,False,3,accepted
+d90e01,bb6b8156cd72a6136c3e66d74fca4cdd4a96aa3161ac4ce40e1abc3268af79ab,,0,2048,False,True,,thinking_unclosed
+d9f0d7,ede8a5769d016436ce9d742bedd030464968b7ef3709c74113585ee710a54a4a,"71 - 6 × 5 = 71 - 30 = 41  
+Відповідь: 41",406,440,True,False,41,accepted
+da6178,5d7412f8cc5afb2212158e3d743de6a61fdf46f76ea2111fca29f9738a9ff3f1,,0,2048,False,True,,thinking_unclosed
+da6427,eaaee6f88f5619a5b13159f5ca8b89cc55dd0fd8b648cf7baebbac98cac2f6bc,,0,2048,False,True,,thinking_unclosed
+daaa2c,9d885f2637a6d70e76cee77d3983f96519cd8a5d57e9da299128faf8b902a419,,0,2048,False,True,,thinking_unclosed
+dab838,4042725b617eb255281fbc20187f1d1435e673d4b4602ca0f5bf632a742a3b73,"8 : 4 = 2  
+12 : 4 = 3  
+Відповідь: 3",238,267,True,False,3,accepted
+dad024,c45f9ec5d8bdf1e1d2bb4c08e8743dbabc9394271d95775eb11d36529d8e93c3,"1700 : 100 = 17.0  
+Відповідь: 17.0",1290,1321,True,False,17,accepted
+db0102,af2c45c1171fd001016939f6a8d4925cb8ae83724dbb5115f77987ce550f90c3,,0,2048,False,True,,thinking_unclosed
+db14f9,a1b7441f63d61ababa7122f85e557293a14984bf265bebf668b2dd98f84c40f0,"581 - 293 = 288  
+Відповідь: 288",545,573,True,False,288,accepted
+db327b,4f5cc724e77de2c5b032f8b7ad679cedbe4413ce210e113faa2bb4544f8dca7a,"10 * 10 = 100  
+Відповідь: 100.0",1249,1277,True,False,100,accepted
+db5d9e,e8e16935d5f2dc7424884dfa4baad6e52ff7fa0f5fe1a2285b80f54c436ae110,"18 * 100 + 51 = 1851  
+Відповідь: 1851",319,352,True,False,1851,accepted
+db8286,f8e1ac7ecbd3aa5656d2a82263d29a446c4aec27d75ca5044b465e9e1d193bd6,"2⁴ = 16  
+16 + 5 = 21  
+Відповідь: 21",299,330,True,False,21,accepted
+db9ba0,4fcfad919b4c6bbf5bcc2bfbff8de37291e25046fb204db0e864ea30d95acfd1,"36 : 2 = 18  
+18 : 2 = 9  
+9 : 3 = 3  
+3 : 3 = 1  
+
+96 : 2 = 48  
+48 : 2 = 24  
+24 : 2 = 12  
+12 : 2 = 6  
+6 : 2 = 3  
+3 : 3 = 1  
+
+2² · 3¹ = 4 · 3 = 12  
+Відповідь: 12",762,882,True,False,12,accepted
+dba6f4,fee5c2fb59e71f09abf7f8529540710504afad791bb2e327cbf863e9a3dea60b,,0,2048,False,True,,thinking_unclosed
+dc1ff4,1d59fcebea75f9cb01ef75021e0713ae974f52c2e6940e6caa06a97134acc89e,"24 ÷ 16 = 1 (залишок 8)  
+16 ÷ 8 = 2 (залишок 0)  
+Відповідь: 8",1923,1972,True,False,8,accepted
+dc28ff,45c5132ff483713e6d4073c93d88d07a66438ca06a734fe7e9f3e84b07e4e2ef,"507 + 246 = 753  
+Відповідь: 753",424,452,True,False,753,accepted
+dc2e5a,d4fe0b07da90542cfcb148b81c4107749bba4e47fc3caed2d3856aaca103b029,,0,2048,False,True,,thinking_unclosed
+dc4f32,99fd4d57092bd53432d4adc050e0a4dacbf27724ac3667b0c2e06cca374e08d4,,0,2048,False,True,,thinking_unclosed
+dc6225,375922fd90f904ed12014b5e1960293ebe26c6d650190174e8bd154da831ee4c,"760 - 259 = 501  
+Відповідь: 501",414,442,True,False,501,accepted
+dc6a5a,7e8478caea298df386353880e9ddb7370507822f7846a351ebbda8d535545cbf,"894 - 174 = 720  
+720 - 299 = 421  
+Відповідь: 421",404,446,True,False,421,accepted
+dcb30d,5173770d3bc0b8217db1ee596bbd1e387581322ff2d7dbb24e84d724ba850026,,0,2048,False,True,,thinking_unclosed
+dcb370,3e90f2051af7bb60635482b850aab326d93a2aeca2fed01e9c18dd12bde42911,"x = 535 - 234  
+x = 301  
+Відповідь: 301",228,261,True,False,301,accepted
+dcbddc,d19156eae3bbcf82f0cb6653dabddf50aa8006b7da434e9015033a0de0d02731,"826 - 719 = 107  
+Відповідь: 107",243,271,True,False,107,accepted
+dcbeb4,4dabe809b4ccd8b4a2df99d4635f2e2181f3244647709e8793ecef689c55da6b,,0,2048,False,True,,thinking_unclosed
+dd1706,aa5519ee7921486914c045a859800eb3102f04610231e47610f1521d7d32f69d,,0,2048,False,True,,thinking_unclosed
+dd8c2c,ec85351f2e8aa75a7e71dfc6efdce9a972e8b32c8c3176cf46397b54a063dc7b,"11,39 - 6,3 = 5,09  
+Відповідь: 5,09",685,717,True,False,5.09,accepted
+dd9a0c,30b23d1952a16fd42284f16c7c77648717a5d19fe04e52a6d50a7b41a72abcb1,"54 / 9 = 6.0  
+Відповідь: 6.0",956,981,True,False,6,accepted
+ddb26d,cf1a19809247107de32641f75b30a5a313181b9ee4c152e9e3eb7bd3ef160748,"12 * 19 = 228  
+228 + 14 = 242  
+Відповідь: 242",331,370,True,False,242,accepted
+ddba74,68238096e65b15bd3409505590c918243fe684f4cc8c759ab5853d169ce7ec69,"93 × 16 = 1488  
+Відповідь: 1488",1482,1510,True,False,1488,accepted
+ddd284,737f5781006bd4f06ad414ccc548f5511d31889eb57b2d4df3cd32188acf35a2,,0,2048,False,True,,thinking_unclosed
+dddba4,189e83b3315e4d92a5f81b038257d7223d0cf634d91400ced807075f6228bd70,"2460 : 60 = 41  
+Відповідь: 41",313,339,True,False,41,accepted
+de1164,4c1c7d49abe3265f8375aeb10987fdd22d90965226a7ea9d873d677e5a15083d,"52 + 53 + 64 + 63 = 232  
+232 ÷ 4 = 58.0  
+Відповідь: 58.0",1756,1805,True,False,58,accepted
+de4850,5d5195560b38aa05fbc7ea8c743ff4208f868d93d5328d7ff11e4f34f8e70583,,0,2048,False,True,,thinking_unclosed
+de6cdf,5f8a60895b3e068ac575723cdcb78e1103b452682321b5ba7e1de828043529a2,,0,2048,False,True,,thinking_unclosed
+de8f5d,953453684b88f66fbd2ca2c4fbc0722a22ed2326d64b1a01bb7b4ed764b5ad75,,0,2048,False,True,,thinking_unclosed
+de9330,6e1d8f90114e1adb760694c65084733ee4edff4eb763ccf2fce56da4f3487db5,,0,2048,False,True,,thinking_unclosed
+de9342,a82304899d068ff1afd706e7c348d35bbed873676f0dae73907f9ad9b2dc30ca,"81 = 3^4  
+63 = 3^2 * 7  
+НСК = 3^4 * 7 = 81 * 7 = 567  
+Відповідь: 567",504,561,True,False,567,accepted
+defe52,f55c4b6c3c123e8224c26cc748e120c313161f707bf1ca8986bc2d6937154e86,,0,2048,False,True,,thinking_unclosed
+df1cb9,d9d8c2911b31929a334c78251b5d129b30bc0365fbd78a7bf9c9def0a14dc19c,"68 + 8 × 5 = 68 + 40 = 108  
+Відповідь: 108",592,628,True,False,108,accepted
+df2986,0022f4a40b7d660aa1410c918f697e37b435b44f4501560ebdc74d3e9f40df73,"41 × 34 = 1394  
+Відповідь: 1394.0",1847,1877,True,False,1394,accepted
+df4830,c4df9b86714b4da1f0faaa26e8b18465a0adb2197ceee40945fd31d41262ee42,"80 ÷ 10 = 8.0  
+Відповідь: 8.0",1452,1479,True,False,8,accepted
+df4a5f,1c8138d5306f10eca6e499473838162d16d3aa97a54913791c05a8527f9af460,"144 = 1 * 112 + 32  
+112 = 3 * 32 + 16  
+32 = 2 * 16 + 0  
+Відповідь: 16",1285,1342,True,False,16,accepted
+dfb1dd,2a1209f070580679bf7abd1fb29b78e6c9b6c1eb76922cbe7db44f8610122ad6,,0,2048,False,True,,thinking_unclosed
+dfd956,62a2a1a8df549d3e1c6788ff889a3a20c0d0c61252919390896c908a61d6d1c8,"120 : 12 = 10  
+Відповідь: 10",416,441,True,False,10,accepted
+dfe190,ee12b034f587e97603e2d846eefebe4fa2bbf44d3144750635f506776a9ba4ea,Відповідь: 5,513,525,True,False,5,missing_reasoning
+e03373,780905bb0305bcabd796c21125464dbc2c711eaf979dfeaed9461c9c9b5a9e36,"x = 3 * 12  
+x = 36  
+Відповідь: 36",408,436,True,False,36,accepted
+e03cd0,dcb2231f5f4c96f080f424415ac7159f42300adf2f8aa1f1b538983be97bc83f,"7 * 4 = 28  
+28 + 22 = 50.0  
+Відповідь: 50.0",1663,1700,True,False,50,accepted
+e05008,98ef554c8576fd87f79d9683b96874e9c24fc1eee2b33e052bfaef950302b26e,,0,2048,False,True,,thinking_unclosed
+e0df08,0b1ab19f620b18c188465e29cf15e1bf808cb96ee475605362e575b269f85713,,0,2048,False,True,,thinking_unclosed
+e0ed4a,7f333bbeb5069624b5fb9e7b5ab6f9d7fb1770c82c6208d9710bbde94d26ca51,,0,2048,False,True,,thinking_unclosed
+e19259,5d174554cb8ce49d59db60aedc5c895d7101e69053fd7b42f400a496ba61f3c1,"25 ÷ 3 = 8 з остачею 1  
+Мішане число: 8 1/3  
+Відповідь: 1/3",389,434,True,False,1/3,accepted
+e19bdb,172a5d3d6b36cd7d0730e51db8a295fd9625197e5500bf70d85368bee92ed309,"343 + 106 = 449  
+449 - 210 = 239  
+Відповідь: 239",407,449,True,False,239,accepted
+e1a86f,393e9911ff96a0dd16a8525dfe21efd41d0f5329612189b92a0e5a59b7add093,"678 % 2 = 0  
+234 % 2 = 0  
+508 % 2 = 0  
+Відповідь: 3",1164,1206,True,False,3,accepted
+e29d75,6fc55b9c4686d94c82d12cf720edfbed4402e1fb3648e1d0945e956064dc7288,"9 ÷ 5 = 1 остача 4  
+Відповідь: 1 4/5  
+Дробова частина: 4/5  
+
+Відповідь: 4/5",382,436,True,False,4/5,accepted
+e2ab5e,e3eea6f06871d42d50ac5fdbc6423d1cfeb472ae15b2b272a9409fbe405be7bc,,0,2048,False,True,,thinking_unclosed
+e2f4c4,e14dc9ac51d5f37ae48107646baf1900910853d56381bb6dbbaad92a087d637e,"6⁴ = 1296  
+1296 + 20 = 1316  
+Відповідь: 1316",827,867,True,False,1316,accepted
+e3012e,a0d364f5ad6881eac63ec476b0dec81faf1641a15cf559a756682061d171aab9,,0,2048,False,True,,thinking_unclosed
+e344f1,b0f1974e5006c6ee125a17b1abb5f43acdc46522375000eb7f707e511f1ceaaa,"8,9 + 9,4 = 18,3  
+Відповідь: 18.3",957,987,True,False,18.3,accepted
+e39337,0321e4beda37572288c2755b3580c39f8428e877380c3eab53c946a557c7062c,"√676 = 26  
+Відповідь: 26.0",1575,1599,True,False,26,accepted
+e3b07b,ed728417a6e20ccc98b08d394bba7737dc0947b7ca0a92cb67c531fc4aa8ec19,,0,2048,False,True,,thinking_unclosed
+e3bef5,acfc7d0a8783c851e5e8465bcacc77b75a33464ba5beb5a58e2fa06a0bde5910,"260 * 0.05 = 13.0  
+Відповідь: 13.0",1727,1758,True,False,13,accepted
+e3c056,0a5bd184ea6e5bc2ab1352ae391e5d036e9db32a39ac7db4c42a57c19ba32c66,"21 + 16 + 17 = 54  
+54 / 3 = 18.0  
+Відповідь: 18.0",1931,1973,True,False,18,accepted
+e3ca78,b811227b96b1c8a9d6f4a75fa3fd2c0c7c6573db75916cf6fe0a998bf7281d52,"252 ÷ 36 = 7.0  
+Відповідь: 7.0",1822,1850,True,False,7,accepted
+e3f899,13a1974b88ef31f7bf0c830b579f25714569a848a3d855a9edee7bcd8dd568d4,"989 → 9+8+9=26 → 26 % 3 = 2  
+243 → 2+4+3=9 → 9 % 3 = 0  
+186 → 1+8+6=15 → 15 % 3 = 0  
+114 → 1+1+4=6 → 6 % 3 = 0  
+738 → 7+3+8=18 → 18 % 3 = 0  
+370 → 3+7+0=10 → 10 % 3 = 1  
+439 → 4+3+9=16 → 16 % 3 = 1  
+617 → 6+1+7=14 → 14 % 3 = 2  
+
+Відповідь: 4",847,1047,True,False,4,accepted
+e406b3,8c9242e1b04da0326fbc87dbe88de62d9f842952d37eb034b6405a0e4b15f63c,"224 : 4 = 56.0  
+Відповідь: 56.0",1433,1461,True,False,56,accepted
+e41686,c4b3bba2a5d7b87dd544b342063b9c58d0ceac386f34645cf64d1dec3376ec51,"191 + 269 = 460.0  
+Відповідь: 460.0",1332,1364,True,False,460,accepted
+e498ba,5bdd6e12ca14c0daaf5b720b32728225bcf3d716af08af7ae6bec00117f0525a,"40 + 42 + 38 + 52 = 172  
+172 / 4 = 43.0  
+Відповідь: 43.0",1217,1265,True,False,43,accepted
+e4c4a6,e0e01f8ad4d0d631c4b1715f98a82c02222a49c03a309368396c74a0fa3078d6,"500 : 100 = 5.0  
+Відповідь: 5.0",935,963,True,False,5,accepted
+e4c6c2,10f685eb80429127b18d3e543ab51e51465aa10575e2b30e1e266b071231ef0c,"216 / 9 = 24  
+Відповідь: 24",311,335,True,False,24,accepted
+e4d607,7b5ca58ec49dc9d13af7ac11594fd862a1e15f556b7a212bfe479141abb4e6fd,"26 * 100 = 2600.0  
+Відповідь: 2600.0",1375,1408,True,False,2600,accepted
+e59d75,27fd1d9ffb4bb8f16d1eed95462937fc33c3d2fc136ec9f091e1cdb701f52b1d,"24,39 - 3,6 = 20,79  
+Відповідь: 20,79",1415,1449,True,False,20.79,accepted
+e5c14a,0c848c3c07eae69bee907dfd33c4b82129641557b21e09f92799d1506e17c0bd,,0,2048,False,True,,thinking_unclosed
+e5e4f9,0a031839fb8f63422c59fc7f520090b545be0f4076664f0cf56ab38c457c1e65,"99 / 9 = 11.0  
+Відповідь: 11.0",1153,1180,True,False,11,accepted
+e5e6df,8e4e5def7c4ece29b17b027a921f1104c42e007df29b2ef0435f80ab4a3841c6,"583 - 417 = 166  
+Відповідь: 166",491,519,True,False,166,accepted
+e64389,a3467e84c1cd7383ee5abd3a5d2d91dc29971fe1d9a2569fe59ce5e9a51b9d6f,"40000 / 1000 = 40.0  
+Відповідь: 40.0",1007,1040,True,False,40,accepted
+e66f01,66b1f36ec275f83c7629fefecec1188a6ff0fd3b1698527bafea81fa8b48fda7,"9,11 - 6,3 = 2,81  
+Відповідь: 2,81",1477,1508,True,False,2.81,accepted
+e6b031,414d2527111ba77452211f0d032dfcd572545b608d6389559197a6969e8a4a0d,"19 * 8 = 152.0  
+Відповідь: 152.0",1181,1210,True,False,152,accepted
+e6c62f,6496d6b3012cce0d3cb8638f42d442c1c2bca2b5d6b64d07adad2c4c72997fc6,Відповідь: 16,1169,1182,True,False,16,missing_reasoning
+e6f18d,857fb882b376e7d2206d00a2297a8aa67f7ab717ff02ce08b1e6dd3c70b266cf,"121 ÷ 7 = 17 ост. 2  
+Відповідь: 2",262,290,True,False,2,accepted
+e74c31,a60ab83920f69e58ccc3e2793b5f16783a4feaf1dac6287b737216674078c125,,0,2048,False,True,,thinking_unclosed
+e7a82c,0b617d4dc2a6645af351cab1397b77c07053ea36d2682f2a60727251154e2ed2,"942 - 696 = 246  
+Відповідь: 246",684,712,True,False,246,accepted
+e83811,9452bcae0d4b4febab557bec99ebdabb079f60ec4a11d81c50699e5a0e50324d,"38545 : 5 = 7709  
+Відповідь: 7709",728,758,True,False,7709,accepted
+e89631,07bfc29a0657d20e221e75324793c9fd19bd9162609a27893276b4e1b0fd506b,"18312 : 3 = 6104  
+Відповідь: 6104",681,711,True,False,6104,accepted
+e8f74f,dc341fcff1b810c10422a5ca19ee24ba4409fbafe0a09a879eed117447e7aaef,"400 + 283 = 683  
+683 - 87 = 596  
+Відповідь: 596",830,871,True,False,596,accepted
+e900b4,664f259b1f545d1efae1d5bd481123d57d9605872ae9a75b47918d8df25175dd,,0,2048,False,True,,thinking_unclosed
+e90e9f,eff4d92191455bd31df4a15bf88f34d5f6f729a43a17710ebb9dff8888ad63e1,"x = 11 * 2  
+Відповідь: 22",662,684,True,False,22,accepted
+e913f8,bb3b992e93cc442cf57de6e623cf9e7c0a17d75458e948858dbb5fb350e18ef0,,0,2048,False,True,,thinking_unclosed
+e96fc5,6ae419927b9dbd90a50d656b7956f9d9e3bc42630de2f96269fca9e4f5484ef9,"34 * 2 = 68.0
+Відповідь: 68.0",1924,1951,True,False,68,accepted
+e9af8e,255e0d3e1e6023a955a8a72c6eb1db497e0f8d7e6776e4f08b7812e356c6eb0c,"49 + 57 + 58 + 48 = 212  
+212 / 4 = 53.0  
+Відповідь: 53.0",1194,1242,True,False,53,accepted
+e9e646,7222259a22cf51936498b42ad23dd31cb66457d03f3d266ad0fc03c5139fe1b6,"18,62 - 7,40 = 11,22  
+Відповідь: 11.22",518,553,True,False,11.22,accepted
+ea640b,44520759961240f31e4e572156865169219bee1930117c49641fd4649e5bc80e,"29 + 31 + 35 + 37 = 132  
+132 / 4 = 33.0  
+Відповідь: 33.0",1255,1303,True,False,33,accepted
+ea75e2,fd3f1ea1e5b55f61e28c915440aff9898c2eaa3560dde7817facc8ac3c176dc7,"970 - 896 = 74
+Відповідь: 74",769,795,True,False,74,accepted
+eab297,778dde0c4478190381284fa5425d5b5cfcfe28d07d70dccb9b34331710297ce7,"3,139 : 100 = 0,03139  
+Відповідь: 0,03139",1019,1057,True,False,0.03139,accepted
+eaca91,dbfc46d148cd777cb8931835d65d5e8c291972b2a5e33a9996024765f88c94c5,,0,2048,False,True,,thinking_unclosed
+eae2fb,4dc09f094e017da27b49130a9052faeac5de1c72335ca32cbebc0b7f8aaeb955,"420 : 10 = 42.0  
+Відповідь: 42.0",1908,1937,True,False,42,accepted
+eb0c11,f956716df3a1ce6d128ef165aa67d5dc1b82c63d2f2d0dd64ecb5da9da17bc88,"50 : 40 = 1 (ост. 10)
+40 : 10 = 4 (ост. 0)
+Відповідь: 10",467,511,True,False,10,accepted
+eb0e2e,2be143ad083df3c999ac7dd4ab15955259d88a2cef3938013c5712a998813135,"27 * 2 = 54.0
+Відповідь: 54.0",1520,1547,True,False,54,accepted
+eb661c,2d8c8f42877dd119cf3665afc5f4952cf2e421782dea25f5dc49a6a68f4656a9,,0,2048,False,True,,thinking_unclosed
+eba6b1,3799d49169bbcae72eed964434567118b64115f5aba6b43b48ae506ceda63933,Відповідь: 3/5,474,488,True,False,3/5,missing_reasoning
+ebec98,d664d4f344fd1ab3f60e9362921d75ec2c12a1992001417c30256c89afa60dee,"29 + 23 + 20 = 72  
+72 / 3 = 24.0  
+Відповідь: 24.0",1393,1435,True,False,24,accepted
+ec2cfc,4042211998ac7e773571ab52ab5e5bb7b5404bcf9fb45d4e79e0fbda68c08c2b,,0,2048,False,True,,thinking_unclosed
+ec42c9,e682445f468a700da059b2901047703a70fbb69b25f05c02f721a271dcb4006e,"1216 : 2 = 608  
+Відповідь: 608",1578,1605,True,False,608,accepted
+ecbc05,dafee81fa0fe168e6a035d15a69416e1555272feaa69d88f8d4b5c46c4bc3317,,0,2048,False,True,,thinking_unclosed
+ed2f2e,9e11f3bfdbaf73b7f829b5a6ad2914029dcce776bd79f55c5e0763896b20c3fb,,0,2048,False,True,,thinking_unclosed
+ed5eeb,e9e0772ac89435a1c6caf47e35801e762b3b76d897786639b673883b6c97571a,,0,2048,False,True,,thinking_unclosed
+ed9cfe,cd652cb919c124326982e91e020a69ffa6c6cfd685aabcfcdc0a5dbcb2ed9dd5,"20 + 15 + 19 + 10 = 64  
+64 / 4 = 16.0  
+Відповідь: 16.0",1693,1739,True,False,16,accepted
+ede7bd,3aa278b353c9bf692a6c36b3cb793539d0fbe54ea9a979b568fcb4499741b784,"209 + 177 = 386
+Відповідь: 386",1172,1200,True,False,386,accepted
+ee39f4,f633bce4dd4b06739fd10e3a74e26eedfce8639605b0edb30aaa6141b6295cf4,"x = 404 - 31  
+Відповідь: 373",251,276,True,False,373,accepted
+ee429e,a3f70315534aa451342a1c63d1473c4aea2277d75bcb7a317628aa441fd4ad22,"64 = 2^6  
+72 = 2^3 * 3^2  
+НСК = 2^6 * 3^2 = 64 * 9 = 576  
+Відповідь: 576",497,558,True,False,576,accepted
+ee8b9e,3d33f655104de0083e7f5bd5c054b8d7b910cb90cd6020772724819e2953fd17,"847 - 129 = 718  
+Відповідь: 718",766,794,True,False,718,accepted
+ee9c18,ab84ca026e7efaf5e17908d16f7d23ada7955fe84ca226da229fe244104b72b5,"447,6 : 1000 = 0,4476  
+Відповідь: 0,4476",1643,1680,True,False,0.4476,accepted
+eeb18e,438044f31dde3da9e1914fe940be183e4681583cb52f9a10544d99a73dbb4864,"12 : 8 = 1, ост. 4  
+8 : 4 = 2, ост. 0  
+Відповідь: 4",1650,1689,True,False,4,accepted
+ef463c,9dc8d86576b68be0e1f42fffdf8b5289f49197345d9a07d1ce45a71bca470514,,0,2048,False,True,,thinking_unclosed
+ef675b,113b4dcdc99d64ecbe74eda1023372b7b88a5f6d77b979a47488c7f31af4ce88,"31 / 0.05 = 620  
+Відповідь: 620",323,351,True,False,620,accepted
+ef94c8,394b63e7aae6b5201e990201dcb8af6973601d14aa60b22ff3fa89a664377948,"96 : 4 = 24  
+Відповідь: 24",306,329,True,False,24,accepted
+efbdee,cb3ed441bc67d65dd544494d8423ad7f3e11737e6724b428d39b6740100c9418,,0,2048,False,True,,thinking_unclosed
+efc37d,a6c826e2648f4067b782efc74794a215b8e793c4a61096c6994730e6437846f5,"42 = 2 × 3 × 7  
+56 = 2³ × 7  
+НСД(42, 56) = 2 × 7 = 14  
+Відповідь: 14",451,508,True,False,14,accepted
+eff490,1da1a93799fbff701a0fc06001f0998924d5c8b3f2b2cb9ad5f5d80665f9906f,"19 × 10 + 8 = 198  
+Відповідь: 198",1644,1673,True,False,198,accepted
+f00c9c,6eaf7ae66f2e8849ea76ae2bf9f658f227b65f9ea08f794997404bc88a242bc1,"220 - 21 = 199
+Відповідь: 199.0",1758,1787,True,False,199,accepted
+f05460,9f8cea257674eb0d8b9162a785e24ee0217710f37e3e91e9619f71bbc6b0fc2d,"53 * 1000 = 53000  
+Відповідь: 53000",492,524,True,False,53000,accepted
+f0708b,eb82339c3c016e8b14eb388e3b2af74e13cc4ffd4d85630dbfc3cce88b4574c4,"3628 : 4 = 907.0  
+Відповідь: 907.0",1965,1996,True,False,907,accepted
+f0b5b4,d411fe8f2693090842ea67bd9700319e9532c5674ec7fcef21a3057624a2bb1f,,0,2048,False,True,,thinking_unclosed
+f10b36,0ca95bc4e7fd2462fc893ca4c61c1b03ea727a815aa83b6c1d08883946aa97b5,,0,2048,False,True,,thinking_unclosed
+f10b63,7b844658736742833f2a5610ef072b9c22e80988d731af6d4ef7c7c2dbbe9f02,,0,2048,False,True,,thinking_unclosed
+f1147f,62e928ae2e4bce0930471e3d30f2de247ccb7b34c53655182e689bfaa3c944e4,"4⁵ = 1024  
+1024 + 39 = 1063.0  
+Відповідь: 1063.0",1581,1625,True,False,1063,accepted
+f16e49,bb14d4658266b37932a766a6d891f1b30261038ab3c6b5ff2e9626c8f965989f,"10 × 7 = 70  
+76 - 70 = 6  
+Відповідь: 6.0",1915,1949,True,False,6,accepted
+f1761a,6f23c8bd548785b107789d71e681d720888327c5d3216dd07ead28ffdab71aca,"79 + 229 = 308  
+308 - 112 = 196  
+Відповідь: 196",367,408,True,False,196,accepted
+f1806e,c0f419773f9ed74422200bba0980d5c868b3372aaa747064c77b2af4c9a862ae,"14 * 2 = 28.0
+Відповідь: 28.0",957,984,True,False,28,accepted
+f18832,205f111f5021b170c4081967a76dea0cc03b7e81fac192013e7fa8f6ded558b5,"34 - 4 × 3 = 34 - 12 = 22  
+Відповідь: 22",284,318,True,False,22,accepted
+f1e205,722b53740c4b017d96bd12c2398ca1ffb7b582a9c5f443da0abc99aa04e3d7ca,"136 + 198 = 334  
+Відповідь: 334",854,882,True,False,334,accepted
+f22de0,e2aaa509c7468b90c23ea66037d43b03d6e27ec74281efc660d9d93ee69bf44a,"5400 / 100 = 54  
+Відповідь: 54",283,310,True,False,54,accepted
+f24839,5f1cb9fea6b5b1955b48ce8df0ee2861aaaddd88253a631f8534eef3f3fa2870,"905 % 5 = 0  
+440 % 5 = 0  
+662 % 5 = 2  
+400 % 5 = 0  
+690 % 5 = 0  
+113 % 5 = 3  
+617 % 5 = 2  
+861 % 5 = 1  
+
+Відповідь: 4.0",992,1086,True,False,4,accepted
+f2aa78,3dabedec3e88fbd1b215efbaa3bb7ca7f3f1c0bb78517c476fc0cbdf63d00913,"878,1 : 100 = 8.781
+Відповідь: 8.781",979,1013,True,False,8.781,accepted
+f2bdfe,6a7ce679f7b3c476d01975eed1d4d1b3223a650d4061f58f05a2c6bc3af37e5f,"466,1 : 100 = 4,661  
+Відповідь: 4,661",346,380,True,False,4.661,accepted
+f3017f,b400b71fafaf81a870dc8c0e0040ebf229248c56474211fd51d5d5c8c0274b06,,0,2048,False,True,,thinking_unclosed
+f35031,bfa824c58bba485a29ee4a96878143777070ee5eb4df70a5014d1ebe05dc6d56,,0,2048,False,True,,thinking_unclosed
+f35423,f38f4f1cc47e1c7cbc920e96e0d778ae67afc941f54bbdda205892b823d56de2,,0,2048,False,True,,thinking_unclosed
+f39623,c1320b0004ac61879910a6d08c62e8f8edd862754dd34bd3d7d75982ec9be52c,"38 ÷ 9 = 4 ост. 2  
+Відповідь: 4",1431,1457,True,False,4,accepted
+f3e25f,184c95097f3689511d898469de9e2a33c0ce2ecaf4fa833f25371066cea62a81,"162 = 72 × 2 + 18  
+72 = 18 × 4 + 0  
+Відповідь: 18",1155,1196,True,False,18,accepted
+f45a4d,a24d9a03133f6a89abcafd29ae5aed9facbcc6d42c66821be3e4e0ff3a4bfc6f,"172 ÷ 10 = 17.2  
+Неповна частка: 17  
+Відповідь: 17",426,465,True,False,17,accepted
+f480a9,f32012cb7d07866d17bf9bd2d5eba77ab871c9724d3ab3fdf13b9742127470b1,"397 - 365 = 32  
+Відповідь: 32",249,275,True,False,32,accepted
+f492fa,1c3401d50c81bd5340eb88727d06395453a1e03ebc27bfdb4b037747535c1f68,"20 + 11 + 15 + 14 + 25 = 85  
+85 ÷ 5 = 17.0  
+Відповідь: 17.0",1717,1768,True,False,17,accepted
+f4f031,aec85193854e5ef2356aa3d56d2ae35795f742c35302e824377889d8032b9bed,,0,2048,False,True,,thinking_unclosed
+f51ad8,27ad5238aeba8fbce21330b752ec10c3227d1fc29470fcbd1edbb65d1c249a27,"701 - x = 385  
+x = 701 - 385  
+x = 316  
+
+Відповідь: 316",970,1014,True,False,316,accepted
+f51afd,7d5e09db6f888730578c7319da4e0c47016ef866ac0f317b97607bdee6aacc81,"25,61 - 1,2 = 24,41
+Відповідь: 24,41",1521,1555,True,False,24.41,accepted
+f522c5,29be87ad76871c3ca1e24ca1ab5cddf7807ed2812eff862922baaef5a0553e56,"318 - 194 = 124  
+Відповідь: 124",707,735,True,False,124,accepted
+f551ab,fe8919f9346bd8604c18763548a85ec88354d7affeab2507eeb9507d6eda0e62,"4,8 + 4,7 = 9,5  
+Відповідь: 9.5",772,800,True,False,9.5,accepted
+f55ee0,55f74bb75ee8ed4cf3eb5fd5d6ecae75d8830b900923af774f82dfbe815569b7,"236 × 25 = 5900  
+Відповідь: 5900",1823,1852,True,False,5900,accepted
+f58d7d,c802934b73245dbc5e8f81b6616980b38e8db2451e513421ab1c97114537fd67,"19 * 10 = 190  
+Відповідь: 190",371,397,True,False,190,accepted
+f5bfa9,d618fab1cba8216f01341eb3b5d7ede09fc3b32b1fd590cc042e49e20c8dbee9,"54 ÷ 18 = 3  
+198 ÷ 18 = 11  
+Відповідь: 18.0",1177,1216,True,False,18,accepted
+f5ee8c,2048a6b6146c5add6733075409406fd73acffa9f3aa096032cff7a051e2f4948,"699 + 816 = 1515  
+Відповідь: 1515",223,253,True,False,1515,accepted
+f60423,40f874874dfe62a57baa0e07638d63ee4fbd9fd3be4719674e382e5baaeff00e,"6 = 2 × 3  
+9 = 3 × 3  
+НСК = 2 × 3² = 18  
+Відповідь: 18",1770,1814,True,False,18,accepted
+f60fc4,3e898d0bd9939aee78c89fcad86ab5ad560023376bc4ab37f9f9bae283762692,"x = 298 - 185  
+298 - 185 = 113  
+Відповідь: 113",248,288,True,False,113,accepted
+f62109,5d9dbc565ba24e37931bc10e4631a062d15c542492c82cfb783af4a5baeceac6,"540 → 500  
+Відповідь: 500.0",1663,1688,True,False,500,accepted
+f62402,924638a6db285d62938b2c7437ecaffbd8ff5c1e67f449cb159a70dcfbd90644,"30 * 0.6 = 18.0  
+Відповідь: 18.0",1319,1348,True,False,18,accepted
+f65406,42de4169a15b071ab0106ede21bebbe3af2fddc24c8ff74dd12459c77cc5dbe2,"5,9 + 8,4 = 14,3  
+Відповідь: 14,3",339,369,True,False,14.3,accepted
+f66fc9,74a5ea93d6ef7b0b6787dec65ad04ded7247964dc5df6c7a5246d0c6184d331b,"1,104 × 100 = 110,4  
+Відповідь: 110,4",1893,1927,True,False,110.4,accepted
+f68ddd,7681d8290856a65de3af66e368cdc429d710252a47ee3a050e9651414e1e5634,,0,2048,False,True,,thinking_unclosed
+f69299,6fa069f856bbfa11a36515d0dde9227d93d83e17344f756b7af6a31189c2feec,"16 ÷ 16 = 1  
+176 ÷ 16 = 11  
+Відповідь: 11",345,382,True,False,11,accepted
+f6aa03,25016cc74a1715c123349674eae69f18c2e4349bcfdbc00b7888f356b46766dc,"405 * 0.2 = 81.0  
+Відповідь: 81.0",1869,1899,True,False,81,accepted
+f6d004,d8d189225551efcabe4ef8e1e45af0f6eabd9566b1877906be76f912d1c1cc1c,"x = 23 * 5  
+x = 115  
+Відповідь: 115",264,294,True,False,115,accepted
+f714c4,13095c8c201f2507045f7bf7de4c230595460cdaf65ee41246c7437f7f985a3b,"56 × 86 = (56 × 80) + (56 × 6) = 4480 + 336 = 4816  
+Відповідь: 4816",360,416,True,False,4816,accepted
+f7540c,db68e6f289aa59a9ebd076c64a0964e13ef6720aa429f53ad8e44858e5abbabc,"791 - 66 = 725  
+725 - 258 = 467  
+Відповідь: 467.0",1788,1831,True,False,467,accepted
+f7777e,f0cb496cc3eead2eb4760f6201512e6ad0aba29d67665ce910e217fbecd1fb8d,,0,2048,False,True,,thinking_unclosed
+f79edc,c36e9318f83cdf5e20420f9cc4a3afd847450733f45ada76ff5811c8331562e6,"7,5 + 9,5 = 17,0  
+Відповідь: 17,0",1276,1306,True,False,17,accepted
+f7eb0f,8b1fe5fede1eb2da5e7a3a6ba87085c9e0435d2d0ebbe090a5b10404adc34bfe,"7,27 - 1,1 = 6,17  
+Відповідь: 6,17",1312,1343,True,False,6.17,accepted
+f80274,d27b341b425da717683c142d537dd49baf7a6900c80dfe6940cd31c68c241ecb,,0,2048,False,True,,thinking_unclosed
+f894ef,cae938ba4890d99a5b4ad0fa1ccbca25b15b30efb8497f48a482b3dcc9fad3ad,"103 : 7 = 14 з остачею 5  
+Відповідь: 14",409,440,True,False,14,accepted
+f8ad56,afa005ee311a4fb501c26f96995b5ff8678ae970533c186086107dcf9a6b98f7,"8³ = 512  
+512 - 18 = 494  
+Відповідь: 494",748,783,True,False,494,accepted
+f8e1b2,cc767937cb5bd9cda80b34ff8eb7594f705f921c5f2ae1495074df7829720254,,0,2048,False,True,,thinking_unclosed
+f8e558,e3436f808f72d47b5491b66d5a2d929ddb2dffeccf4e7489f3ddd8beca533624,,0,2048,False,True,,thinking_unclosed
+f99b10,f0ca66e3774b5c93b4f95f6267780f9d6c90810c1f276bb3bea27c3546d49ec2,"240 : 60 = 4.0  
+Відповідь: 4.0",928,955,True,False,4,accepted
+f9b689,2850665ea67917ae33c454b865e80d91d29ab78198cc369d6ac4d236b46f3f8b,,0,2048,False,True,,thinking_unclosed
+f9bef5,08d782c21e63898cf56659c61481958d650fda52ce0794caedb5b6948958843d,"8 * 10 = 80  
+Відповідь: 80",190,213,True,False,80,accepted
+f9c366,2f6fc79661a581e3e4c3a7c98a31f7b0f13e4fdb2c81e57989ddaae6705a6fbb,"21 = 3 × 7  
+18 = 2 × 3²  
+НСК = 2 × 3² × 7 = 2 × 9 × 7 = 18 × 7 = 126  
+Відповідь: 126",597,665,True,False,126,accepted
+fa1e59,ea24972c13358e79eab6d3064e837bb11f09dd80335d477388d5d4f56d0e70f0,,0,2048,False,True,,thinking_unclosed
+fa20e6,17347017cf92c6ce5da6490152cb744660efdf570077a9ea9ef0a836daeb6096,"10 ÷ 10 = 1  
+70 ÷ 10 = 7  
+Відповідь: 7",302,336,True,False,7,accepted
+fa511f,f2646065fc7e291130d8b8ac75e9903a6ea12eccfafbf65acaae475a3c772353,"442 + 131 = 573  
+573 - 527 = 46  
+Відповідь: 46.0",1372,1414,True,False,46,accepted
+fa69ac,0da316f84c1e9a6213494fe293c68e603633eb1bb88e1828b32e929870a02be5,"6 * 10 = 60  
+Відповідь: 60",337,360,True,False,60,accepted
+facaf0,f7d7e69dbcd744a143212c2748d170e92bdc4a5d590675d0b396faae51ffd5ec,"15 * 60 = 900  
+900 + 59 = 959  
+Відповідь: 959",240,279,True,False,959,accepted
+faeb16,4151e053709ce026d6a0e0bedc65f6dc2d1e3d4120fd2340f4d1c1db04fc9eca,"3 × x = 42  
+x = 42 ÷ 3  
+x = 14  
+
+Відповідь: 14",413,450,True,False,14,accepted
+fb59ac,8d8e0a2ac75e72ea422c04bd5d193798fd871c61e86caca17fec05ac79059653,"810 → 8+1+0=9  
+113 → 1+1+3=5  
+678 → 6+7+8=21  
+263 → 2+6+3=11  
+335 → 3+3+5=11  
+866 → 8+6+6=20  
+448 → 4+4+8=16  
+124 → 1+2+4=7  
+
+Відповідь: 1",887,1008,True,False,1,accepted
+fb759e,33404e0332a3d3116ffd80c9ba327e3785124c16a8797ca7fc1a9ddb61061c02,,0,2048,False,True,,thinking_unclosed
+fbcb36,cd749563302a32330ee7137df249f0b66fe2998720211331d4aef7b4160551f0,"108 ÷ 5 = 21 з остачею 3  
+Відповідь: 21",413,445,True,False,21,accepted
+fbf854,b9e99cdc02226a2676c2a87063a6a8ad00fd899c80afda7207db4290e59239c3,,0,2048,False,True,,thinking_unclosed
+fc010c,07926f0a241c39487cb7705076db90f7912ef07f396fa2aa6d1ed7cafbd43b95,"295 * 0.6 = 177.0  
+Відповідь: 177.0",1355,1387,True,False,177,accepted
+fc0669,0420ed37428b8952bb3b1a8eb9c94284e05f46461ee60f97bd1bd388178e9f4c,"x = 82 + 360  
+x = 442  
+Відповідь: 442.0",1668,1702,True,False,442,accepted
+fc6d06,4e76b94abd5764e65f8f00678df76ed6271f8e18f2a1a6414cc011667ff70cd0,"96,32 : 100 = 0.9632  
+Відповідь: 0.9632",942,978,True,False,0.9632,accepted
+fcc1a2,60af31b3836a270baf3cee14b9a3d621ceceac54e0862461a4464ac5f8cdc6cb,,0,2048,False,True,,thinking_unclosed
+fce057,19fff3b9369a5238f68b0dd85950401f705d586f4868a13242226740ea5e2084,,0,2048,False,True,,thinking_unclosed
+fd0e64,d1bd59bb87f2ac415018f49c8d35e44f90f2138c40a3a28a6bd46c52907e6e5b,,0,2048,False,True,,thinking_unclosed
+fd3417,cfc75dded4e94c6f99bd5d3e9d78b3470c9bfaefb0faa6c91587a212a980d7c4,"14 * 1000 = 14000  
+14000 + 441 = 14441  
+Відповідь: 14441",801,851,True,False,14441,accepted
+fd6cb5,5fc17579d89c78a65396742b9bd386855e0d1c9b1742b657b51dc99fa146e21a,"28528 → 28530  
+Відповідь: 28530",762,791,True,False,28530,accepted
+fd884a,503272eb065c83bcc1a4165e7e62ad5e240166caa29356bd1721bbcc16d97cfc,"20 ÷ 4 = 5  
+Відповідь: 5",371,393,True,False,5,accepted
+fdb736,c26779defb3a56e75de822fa17876ac77f6b8448a885f93d2b4bf8d846c64d93,"8 * 10 = 80
+80 + 19 = 99
+Відповідь: 99",280,314,True,False,99,accepted
+fdc799,992a690096a88d9d214655321c16b84e6323da9c65859cda6e2f3bf42ef1550f,"570 * 0.6 = 342.0  
+Відповідь: 342.0",1429,1461,True,False,342,accepted
+fe224c,d3e4ed319735120fbeb966bae1f4e029ec7d19b2653098a8e9be2d805884ae19,"4² = 16  
+16 + 14 = 30  
+Відповідь: 30",437,468,True,False,30,accepted
+fe2426,3f5401f56877a8737fd9dc8f380fc46c304575b2c95e13bc5f99eb0ca20c4d60,"56 * 1000 = 56000.0  
+Відповідь: 56000.0",1515,1551,True,False,56000,accepted
+fe4468,a1bf4a8591eee133f41a117aab7d13c7571767b756b68c1e8791cbc589d267a5,"22 * 6 = 132  
+Відповідь: 132",236,261,True,False,132,accepted
+fe5499,880ee0838980d9328df281bcbe8bd22950e5be660a9dae42a19592a6ba9fd57a,"15 * 60 = 900  
+900 + 21 = 921  
+Відповідь: 921",235,274,True,False,921,accepted
+fe9fac,168e4c9799a1c9800c6409a453990a64a6e10d02cfe1306c15e637ea91cc2217,"x = 105 / 7  
+x = 15  
+Відповідь: 15",496,525,True,False,15,accepted
+fee2e7,82d3501c54ea661654292923aa3c399b5a103ab4d0f277da8c7249c6b98e9dcc,"112 ÷ 4 = 28.0  
+Відповідь: 28.0",1842,1871,True,False,28,accepted
+ff2f7a,20cb288e278a5f9f3c37364e082ec249f6cc97e4c084f17619faa85f1fc77865,"308 - 131 = 177  
+Відповідь: 177",423,451,True,False,177,accepted
+ff4457,a50006721ba8745fa4c8d292318b6219808556e4a6b9a952df97f9605dda30b7,"773 - 205 = 568  
+Відповідь: 568",491,519,True,False,568,accepted
+ff8b2a,2f50c0fa2e3c01f6f4d54b0ade35187dd3a732f23568a3540f0d07dc6c4a3809,"894 + 376 = 1270  
+Відповідь: 1270",269,299,True,False,1270,accepted
+ff8fc2,1506cf5c00b51d6fa070241ae811ddd31b14089718aabf2b07d4577b720aac92,"409 - 25 = 384  
+Відповідь: 384",403,430,True,False,384,accepted
+ffe976,4fe27b68d4c3306046120ec9ccbb8e0b54b63277a874030015be61d5dc418eec,"565 + 628 = 1193  
+Відповідь: 1193",525,555,True,False,1193,accepted

@@ -1,0 +1,869 @@
+id,prompt_sha256,raw_output,generated_tokens,hit_token_limit,calculator_calls,prediction
+ctrl00000,45a5d2915e298e4f78480284d9c8d5f2e08647c0c6915ea809065fb06a839aa0,"Сума: <calc>43 + 57 + 16 + 36</calc><result>152</result>
+Ділимо на кількість чисел (4): <calc>152 : 4</calc><result>38</result>
+Відповідь: 38",55,False,"[{""expression"": ""43 + 57 + 16 + 36"", ""result"": ""152""}, {""expression"": ""152 : 4"", ""result"": ""38""}]",38
+ctrl00001,c40b72568b23c97a6844f3ff1cc743e894231e5eb3e03158220f3f874de633c6,"Сума: <calc>14 + 56 + 11 + 32 + 62</calc><result>175</result>
+Ділимо на кількість чисел (5): <calc>175 : 5</calc><result>35</result>
+Відповідь: 35",59,False,"[{""expression"": ""14 + 56 + 11 + 32 + 62"", ""result"": ""175""}, {""expression"": ""175 : 5"", ""result"": ""35""}]",35
+ctrl00002,198bde996b1bd3f16e034888711fba0593d4207cd302fdccf6b9352ca0faec56,"Сума: <calc>57 + 51 + 33</calc><result>141</result>
+Ділимо на кількість чисел (3): <calc>141 : 3</calc><result>47</result>
+Відповідь: 47",51,False,"[{""expression"": ""57 + 51 + 33"", ""result"": ""141""}, {""expression"": ""141 : 3"", ""result"": ""47""}]",47
+ctrl00003,9ee11ba54ef93e2d1245f8af47572aee406a3aac69af0019ad70b59dc8c41dfb,"Сума: <calc>62 + 47 + 56</calc><result>165</result>
+Ділимо на кількість чисел (3): <calc>165 : 3</calc><result>55</result>
+Відповідь: 55",51,False,"[{""expression"": ""62 + 47 + 56"", ""result"": ""165""}, {""expression"": ""165 : 3"", ""result"": ""55""}]",55
+ctrl00004,d3e75b709532fffcdd17c4a003512a63b3094bf9ab3406f79280857a4f9055c8,"Сума: <calc>57 + 65 + 31</calc><result>153</result>
+Ділимо на кількість чисел (3): <calc>153 : 3</calc><result>51</result>
+Відповідь: 51",51,False,"[{""expression"": ""57 + 65 + 31"", ""result"": ""153""}, {""expression"": ""153 : 3"", ""result"": ""51""}]",51
+ctrl00005,630ff10a4ee6d3f51d8006228c93d0d3a1feb7bf5d2c3e6df2fb2f37fd39b736,"Сума: <calc>55 + 38 + 9 + 50 + 3</calc><result>155</result>
+Ділимо на кількість чисел (5): <calc>155 : 5</calc><result>31</result>
+Відповідь: 31",57,False,"[{""expression"": ""55 + 38 + 9 + 50 + 3"", ""result"": ""155""}, {""expression"": ""155 : 5"", ""result"": ""31""}]",31
+ctrl00006,95ed8bd5895ee510917a6a92e28b4f3aae0752ca4c3e5db25964cfab40a0c06b,"<calc>8 + 65 + 47</calc><result>120</result>
+<calc>120 / 3</calc><result>40</result>
+Відповідь: 40",37,False,"[{""expression"": ""8 + 65 + 47"", ""result"": ""120""}, {""expression"": ""120 / 3"", ""result"": ""40""}]",40
+ctrl00007,676e53d8f954f7e675721a6b1ffb54976d483e6b95a68bfc7bab8d775d9834f2,"Сума: <calc>7 + 64 + 28 + 19 + 32</calc><result>150</result>
+Ділимо на кількість чисел (5): <calc>150 : 5</calc><result>30</result>
+Відповідь: 30",58,False,"[{""expression"": ""7 + 64 + 28 + 19 + 32"", ""result"": ""150""}, {""expression"": ""150 : 5"", ""result"": ""30""}]",30
+ctrl00008,72c280153e97959dd77651804fd780fa5cef9cb2ad2a7d0a9118b09c5b4857db,"Сума: <calc>54 + 64 + 3 + 24 + 60</calc><result>205</result>
+Ділимо на кількість чисел (5): <calc>205 : 5</calc><result>41</result>
+Відповідь: 41",58,False,"[{""expression"": ""54 + 64 + 3 + 24 + 60"", ""result"": ""205""}, {""expression"": ""205 : 5"", ""result"": ""41""}]",41
+ctrl00009,df8024fb93f7f8307a21a8588983c04c5e0ea100224cee387427b182fac3d8ec,"Сума: <calc>28 + 53 + 51</calc><result>132</result>
+Ділимо на кількість чисел (3): <calc>132 : 3</calc><result>44</result>
+Відповідь: 44",51,False,"[{""expression"": ""28 + 53 + 51"", ""result"": ""132""}, {""expression"": ""132 : 3"", ""result"": ""44""}]",44
+ctrl00010,34bc641e77bc56bb33c0cef9ef0c5724ffbea6b4b6db554f597c1d74e553b9e8,"<calc>6,1 + 2,7</calc><result>8.8 = 44/5</result>
+Відповідь: 8.8",24,False,"[{""expression"": ""6,1 + 2,7"", ""result"": ""8.8 = 44/5""}]",8.8
+ctrl00011,a309511a941431bc363d94555ff6bc83d7f587a6f1efb9d7889076b94ab7f436,"<calc>8 + 8.2</calc><result>16.2 = 81/5</result>
+Відповідь: 16.2",23,False,"[{""expression"": ""8 + 8.2"", ""result"": ""16.2 = 81/5""}]",16.2
+ctrl00012,033d9cec5a570474aaa7dbdb0259b5d119b565f182d4862ac01e80a940e8289e,"<calc>1 + 9</calc><result>10</result>
+Відповідь: 10",19,False,"[{""expression"": ""1 + 9"", ""result"": ""10""}]",10
+ctrl00013,6f16bbf82f574b3a0ee0bf1720ec2703af317c1b7a4a3b21c55d2c5d5b50b7cc,"<calc>6,9 + 3,7</calc><result>10.6 = 53/5</result>
+Відповідь: 10.6",25,False,"[{""expression"": ""6,9 + 3,7"", ""result"": ""10.6 = 53/5""}]",10.6
+ctrl00014,0696f741f5f711fc12b8cdd186ff098d623afce349a97e359035a532cfde73e2,"<calc>8,3 + 9,2</calc><result>17.5 = 35/2</result>
+Відповідь: 17.5",25,False,"[{""expression"": ""8,3 + 9,2"", ""result"": ""17.5 = 35/2""}]",17.5
+ctrl00015,dfd093aa75ac10926089907a9b980dc6e39f291376da68e18eb802fa3dfdd5af,"<calc>8,6 + 5,2</calc><result>13.8 = 69/5</result>
+Відповідь: 13.8",25,False,"[{""expression"": ""8,6 + 5,2"", ""result"": ""13.8 = 69/5""}]",13.8
+ctrl00016,5076e2b8a6e71b052f4a304221f15b232fe5b0c8ddd14b9e60c672a55614b598,"<calc>3 + 9.7</calc><result>12.7 = 127/10</result>
+Відповідь: 12.7",23,False,"[{""expression"": ""3 + 9.7"", ""result"": ""12.7 = 127/10""}]",12.7
+ctrl00017,105397eaf326adc61688c5284f6db8b792571f26c8cafc836031e2d945750009,"<calc>8,9 + 5,5</calc><result>14.4 = 72/5</result>
+Відповідь: 14.4",25,False,"[{""expression"": ""8,9 + 5,5"", ""result"": ""14.4 = 72/5""}]",14.4
+ctrl00018,52de61cd250d0fd7cca119d95a8e3f49ce64c431ed617b389e164cbd7c5a924f,"<calc>2,5 + 5,7</calc><result>8.2 = 41/5</result>
+Відповідь: 8.2",24,False,"[{""expression"": ""2,5 + 5,7"", ""result"": ""8.2 = 41/5""}]",8.2
+ctrl00019,ccd63e5baeefd55de22b535991cf6832e9bcce938a61a86ecc36130905b8d673,"<calc>4,5 + 1,6</calc><result>6.1 = 61/10</result>
+Відповідь: 6.1",24,False,"[{""expression"": ""4,5 + 1,6"", ""result"": ""6.1 = 61/10""}]",6.1
+ctrl00020,ada4ec4db28c6fae8dfed870fe7d84dfbeee6e145c0b7104d54c3069618a6355,"Множимо на 1000: кома переноситься на 3 знаки праворуч
+<calc>66,558 × 1000</calc><result>66558</result>
+Відповідь: 66558",54,False,"[{""expression"": ""66,558 × 1000"", ""result"": ""66558""}]",66558
+ctrl00021,53f2b23982d9b00283aa584d4104f281e89281d973a221b5bc8537d388f3f4af,"Множимо на 10: кома переноситься на 1 знак праворуч
+<calc>599,14 × 10</calc><result>5991.4 = 29957/5</result>
+Відповідь: 5991.4",50,False,"[{""expression"": ""599,14 × 10"", ""result"": ""5991.4 = 29957/5""}]",5991.4
+ctrl00022,7614a5710d7d5bcbcbe7ad317d623a742c9e508b80f5fcf8755264158212e7e8,"Ділимо на 100: кома переноситься на 2 знаки ліворуч
+<calc>44,565 : 100</calc><result>0.44565 = 8913/20000</result>
+Відповідь: 0.44565",55,False,"[{""expression"": ""44,565 : 100"", ""result"": ""0.44565 = 8913/20000""}]",0.44565
+ctrl00023,af3ea42469c287de8eeb9195e6ebc80b0bc976dfe865a9388714c6736e8d645d,"Ділимо на 100: кома переноситься на 2 знаки ліворуч
+<calc>4125,6 : 100</calc><result>41.256 = 5157/125</result>
+Відповідь: 41.256",54,False,"[{""expression"": ""4125,6 : 100"", ""result"": ""41.256 = 5157/125""}]",41.256
+ctrl00024,3216687bbabfca4357fff332b5161c02be9f87dc39c04ee2a9cd317a3e97fc03,"Множимо на 10: кома переноситься на 1 знак праворуч
+<calc>6077,9 × 10</calc><result>60779</result>
+Відповідь: 60779",49,False,"[{""expression"": ""6077,9 × 10"", ""result"": ""60779""}]",60779
+ctrl00025,cfc436e1a7751e854004735f0c64e8b3e2d7856673ad96e761ce6e62f90a86e4,"Множимо на 100: кома переноситься на 2 знаки праворуч
+<calc>507,95 × 100</calc><result>50795</result>
+Відповідь: 50795",52,False,"[{""expression"": ""507,95 × 100"", ""result"": ""50795""}]",50795
+ctrl00026,8e34478b183f06da82ca3d7ebd3db63817d21e4599a5cfb17513ea9dcf2c6fa8,"Ділимо на 100: кома переноситься на 2 знаки ліворуч
+<calc>58,039 : 100</calc><result>0.58039 = 58039/100000</result>
+Відповідь: 58039/100000",60,False,"[{""expression"": ""58,039 : 100"", ""result"": ""0.58039 = 58039/100000""}]",58039/100000
+ctrl00027,54f82dbe1715d694d1ff610209c39e03deb0aa787a4bc52c5955fc932e18e2b5,"Ділимо на 100: кома переноситься на 2 знаки ліворуч
+<calc>35,24 : 100</calc><result>0.3524 = 881/2500</result>
+Відповідь: 0.3524",53,False,"[{""expression"": ""35,24 : 100"", ""result"": ""0.3524 = 881/2500""}]",0.3524
+ctrl00028,626009c70c97b6a173bad41745c62113df9d14b6f371f0f652557e9ed34298b2,"Ділимо на 100: кома переноситься на 2 знаки ліворуч
+<calc>8584,8 : 100</calc><result>85.848 = 10731/125</result>
+Відповідь: 85.848",54,False,"[{""expression"": ""8584,8 : 100"", ""result"": ""85.848 = 10731/125""}]",85.848
+ctrl00029,482bbab2c7e1107ae597e01785ae6a215d0123094a8bb60af0900d782b1388eb,"Ділимо на 10: кома переноситься на 1 знак ліворуч
+<calc>634,62 : 10</calc><result>63.462 = 31731/500</result>
+Відповідь: 63.462",51,False,"[{""expression"": ""634,62 : 10"", ""result"": ""63.462 = 31731/500""}]",63.462
+ctrl00030,7612ff6a0be255858787b477f51185417271b7a9fc4e4a9d15689260a1cabce4,"<calc>20,45 - 15,1</calc><result>5.35 = 107/20</result>
+Відповідь: 5.35",28,False,"[{""expression"": ""20,45 - 15,1"", ""result"": ""5.35 = 107/20""}]",5.35
+ctrl00031,6c046ef0dfbed85ac01020bff70be99b669c8acc86289e541631340ba5d24b3a,"<calc>15,57 - 10,7</calc><result>4.87 = 487/100</result>
+Відповідь: 4.87",28,False,"[{""expression"": ""15,57 - 10,7"", ""result"": ""4.87 = 487/100""}]",4.87
+ctrl00032,6b45b78c5ba1ff93f444ace7862c9f56a40f67f503b5fd51a499fb7d0fd57623,"<calc>27,01 - 14,9</calc><result>12.11 = 1211/100</result>
+Відповідь: 12.11",29,False,"[{""expression"": ""27,01 - 14,9"", ""result"": ""12.11 = 1211/100""}]",12.11
+ctrl00033,1c19fb2ee7172a5d345fcf15a0326948d7a197cd8fbc9b88f5a547fc5b6dc2b9,"<calc>24,23 - 13,7</calc><result>10.53 = 1053/100</result>
+Відповідь: 10.53",29,False,"[{""expression"": ""24,23 - 13,7"", ""result"": ""10.53 = 1053/100""}]",10.53
+ctrl00034,45d979d7ccb639cb5e2d9f5ca2edc651b99d8bd676e4aca159cd674eedee145b,"<calc>20,11 - 6,6</calc><result>13.51 = 1351/100</result>
+Відповідь: 13.51",28,False,"[{""expression"": ""20,11 - 6,6"", ""result"": ""13.51 = 1351/100""}]",13.51
+ctrl00035,5017be0538a63e547cab9afe857aabfad30d2e3b2f9f884dd98f88b0dd5eadbf,"<calc>23,48 - 22,5</calc><result>0.98 = 49/50</result>
+Відповідь: 0.98",28,False,"[{""expression"": ""23,48 - 22,5"", ""result"": ""0.98 = 49/50""}]",0.98
+ctrl00036,7baee4937ca1d4caeac4e93918f4dd7ed6a7438c43a505654e45a37382c05984,"<calc>6,62 - 5</calc><result>1.62 = 81/50</result>
+Відповідь: 1.62",24,False,"[{""expression"": ""6,62 - 5"", ""result"": ""1.62 = 81/50""}]",1.62
+ctrl00037,a9d7f1203d184896bc3a69dde25651ed93916a1779b2a26490f84841b325f594,"<calc>25,16 - 9,8</calc><result>15.36 = 384/25</result>
+Відповідь: 15.36",28,False,"[{""expression"": ""25,16 - 9,8"", ""result"": ""15.36 = 384/25""}]",15.36
+ctrl00038,72d90d72a3ca8f5cbeb32822f0a248ba4161ccd192b19fdf595db21ef5bb8260,"<calc>25,87 - 13,4</calc><result>12.47 = 1247/100</result>
+Відповідь: 12.47",29,False,"[{""expression"": ""25,87 - 13,4"", ""result"": ""12.47 = 1247/100""}]",12.47
+ctrl00039,d85d5d4c88105ba0e3e1f92aa2a5e4846c553d2e7bcfe65c1e8fe2f5f5f6bf9e,"<calc>28,19 - 19,1</calc><result>9.09 = 909/100</result>
+Відповідь: 9.09",28,False,"[{""expression"": ""28,19 - 19,1"", ""result"": ""9.09 = 909/100""}]",9.09
+ctrl00040,1056bb6154873979eaef8f3944b01d52a60e351f5ff1a33b596ddd8f994ed7a2,"Невідомий доданок: <calc>818 - 668</calc><result>150</result>
+Перевірка: підставляємо x = 150
+Відповідь: 150",45,False,"[{""expression"": ""818 - 668"", ""result"": ""150""}]",150
+ctrl00041,4faf5b695e3181a230f156b0c2153ef44b2a30921ea9c456ed9797ea2b70c1b7,"Невідомий доданок: <calc>1128 - 477</calc><result>651</result>
+Перевірка: підставляємо x = 651
+Відповідь: 651",46,False,"[{""expression"": ""1128 - 477"", ""result"": ""651""}]",651
+ctrl00042,47cdb37e5384da8c0a25e68ce5cd4cc466f508f0e46830ba06fa0b429495cfd7,"Невідоме зменшуване: <calc>500 + 450</calc><result>950</result>
+Перевірка: підставляємо x = 950
+Відповідь: 950",46,False,"[{""expression"": ""500 + 450"", ""result"": ""950""}]",950
+ctrl00043,dc4b429bc2d241730d9603223e189645cc96f237fed544d4e67cc31e6ec9c001,"Невідомий доданок: <calc>558 - 175</calc><result>383</result>
+Перевірка: підставляємо x = 383
+Відповідь: 383",45,False,"[{""expression"": ""558 - 175"", ""result"": ""383""}]",383
+ctrl00044,b329d1193c59235ffef6dece3ddd67d170d90dc1186a3024166141e58ed748b3,"Невідоме зменшуване: <calc>328 + 114</calc><result>442</result>
+Перевірка: підставляємо x = 442
+Відповідь: 442",46,False,"[{""expression"": ""328 + 114"", ""result"": ""442""}]",442
+ctrl00045,2540ddcb31c7e2f9b17a70f73a6cd5f8feaa3718f4f0ef90b0807fce35d2871f,"Невідоме зменшуване: <calc>380 + 93</calc><result>473</result>
+Перевірка: підставляємо x = 473
+Відповідь: 473",45,False,"[{""expression"": ""380 + 93"", ""result"": ""473""}]",473
+ctrl00046,411e4cfe47e57d4a604519122404c37589a6be2ef46565f4e9bf3b1dafafe178,"Невідоме зменшуване: <calc>593 + 436</calc><result>1029</result>
+Перевірка: підставляємо x = 1029
+Відповідь: 1029",48,False,"[{""expression"": ""593 + 436"", ""result"": ""1029""}]",1029
+ctrl00047,6fe05bfbf4158c756a0b976b95ff1b2f1d84be8e449027060c6e18cd0ad1f8e3,"Невідоме зменшуване: <calc>358 + 45</calc><result>403</result>
+Перевірка: підставляємо x = 403
+Відповідь: 403",45,False,"[{""expression"": ""358 + 45"", ""result"": ""403""}]",403
+ctrl00048,f2dd67d616431dae208e0a6432b990123e8fabc0825ee6f9a7ac44f326d06da4,"Невідомий доданок: <calc>455 - 365</calc><result>90</result>
+Перевірка: підставляємо x = 90
+Відповідь: 90",43,False,"[{""expression"": ""455 - 365"", ""result"": ""90""}]",90
+ctrl00049,f1d39ad8007841fe035680207b16248144d405625261e4ac8474bc8969810648,"Невідоме зменшуване: <calc>527 + 298</calc><result>825</result>
+Перевірка: підставляємо x = 825
+Відповідь: 825",46,False,"[{""expression"": ""527 + 298"", ""result"": ""825""}]",825
+ctrl00050,331c49f045abf526dee31eb31856ef1dabfd4934702e9ca86381b58a7a5fe37e,"Невідомий множник: <calc>50 : 2</calc><result>25</result>
+Відповідь: 25",27,False,"[{""expression"": ""50 : 2"", ""result"": ""25""}]",25
+ctrl00051,028427d344caa6832782a8a7d138b83226075d8dc796443d2aecf5965552df7b,"Невідомий дільник: <calc>42 : 7</calc><result>6</result>
+Відповідь: 6",27,False,"[{""expression"": ""42 : 7"", ""result"": ""6""}]",6
+ctrl00052,5d54d97c846ab54a43b0bfbf248ca00cacc33586c783c9612eee900207b3d325,"Невідомий множник: <calc>112 : 16</calc><result>7</result>
+Відповідь: 7",28,False,"[{""expression"": ""112 : 16"", ""result"": ""7""}]",7
+ctrl00053,6a8d921408361107e500c89d05517c1a6409ff068f1e33e6f399d51559f7c47d,"Невідоме ділене: <calc>88 · 10</calc><result>880</result>
+Відповідь: 880",30,False,"[{""expression"": ""88 · 10"", ""result"": ""880""}]",880
+ctrl00054,81382ab5f0c5e4c9d5144959888a29aee8ccc75ecaf4ef6445b2151124ea8868,"Невідомий множник: <calc>2068 : 22</calc><result>94</result>
+Відповідь: 94",30,False,"[{""expression"": ""2068 : 22"", ""result"": ""94""}]",94
+ctrl00055,9c71883ebaf6f763f73739abce65577707daa6dd0ed31b97ee3080d4eaaa8596,"Невідомий дільник: <calc>80 : 40</calc><result>2</result>
+Відповідь: 2",28,False,"[{""expression"": ""80 : 40"", ""result"": ""2""}]",2
+ctrl00056,1fd92a3d5bff46a13500a0ccd1118f05de02e44cb019a59aa1dbfa4293197247,"Невідомий множник: <calc>2450 : 25</calc><result>98</result>
+Відповідь: 98",30,False,"[{""expression"": ""2450 : 25"", ""result"": ""98""}]",98
+ctrl00057,60b9b7b51413b1270040d95a2773652139326634ed68aa82b6e9ed30411d7c07,"Невідомий множник: <calc>920 : 10</calc><result>92</result>
+Відповідь: 92",29,False,"[{""expression"": ""920 : 10"", ""result"": ""92""}]",92
+ctrl00058,86805ce66443f9254bccb5c67160658108395872adfe0c3504c9a0252172815d,"Невідомий множник: <calc>427 : 7</calc><result>61</result>
+Відповідь: 61",28,False,"[{""expression"": ""427 : 7"", ""result"": ""61""}]",61
+ctrl00059,921940a20808db375aab508925a475363fdef266158cdfcea78d6ccd51b537b1,"Невідомий множник: <calc>384 : 6</calc><result>64</result>
+Відповідь: 64",28,False,"[{""expression"": ""384 : 6"", ""result"": ""64""}]",64
+ctrl00060,53f2e587742c1b4c4aaf8a271553542a324c90e53da82d3a389deeb33859d51e,"Ділимо чисельник на знаменник: 72 : 11 = 6 (остача 6)
+Остача: <calc>72 - 6 · 11</calc><result>6</result>
+Мішане число: 6 6/11
+Відповідь: 6",70,False,"[{""expression"": ""72 - 6 · 11"", ""result"": ""6""}]",6
+ctrl00061,9bef9ce2cd6b726cc10d978e5b5e544eef6fa97f987c995861d472422ac8c43f,"Ділимо чисельник на знаменник: 26 : 11 = 2 (остача 4)
+Остача: <calc>26 - 2 · 11</calc><result>4</result>
+Мішане число: 2 4/11
+Відповідь: 4/11",73,False,"[{""expression"": ""26 - 2 · 11"", ""result"": ""4""}]",4/11
+ctrl00062,6968c3379ff5ab72b40236783128d87340f1be49923d5ea7752a75f9d31b1e50,"Ділимо чисельник на знаменник: 42 : 10 = 4 (остача 2)
+Остача: <calc>42 - 4 · 10</calc><result>2</result>
+Мішане число: 4 2/10
+Відповідь: 1/5",72,False,"[{""expression"": ""42 - 4 · 10"", ""result"": ""2""}]",1/5
+ctrl00063,50824e0203fbfd3db14396411b8dcc338a8bc7a0cce53c6a0e49732743d4745c,"Ділимо чисельник на знаменник: 16 : 7 = 2 (остача 2)
+Остача: <calc>16 - 2 · 7</calc><result>2</result>
+Мішане число: 2 2/7
+Відповідь: 2/7",69,False,"[{""expression"": ""16 - 2 · 7"", ""result"": ""2""}]",2/7
+ctrl00064,c962712fe12b296d5ebddbfde81553f279c936857195a10fefffe544f85c51f4,"Ділимо чисельник на знаменник: 69 : 4 = 17 (остача 1)
+Остача: <calc>69 - 17 · 4</calc><result>1</result>
+Мішане число: 17 1/4
+Відповідь: 1/4",72,False,"[{""expression"": ""69 - 17 · 4"", ""result"": ""1""}]",1/4
+ctrl00065,3f783ee2cec33d07ca42091cba7284411d34ac64f896bb36f12bd3d639460803,"Ділимо чисельник на знаменник: 114 : 4 = 28 (остача 2)
+Остача: <calc>114 - 28 · 4</calc><result>2</result>
+Мішане число: 28 2/4
+Відповідь: 28",73,False,"[{""expression"": ""114 - 28 · 4"", ""result"": ""2""}]",28
+ctrl00066,9367589b48e6d3d242eea8d69788dc031f3ec51587fbfa5b49d5440a75cb949a,"Ділимо чисельник на знаменник: 15 : 6 = 2 (остача 3)
+Остача: <calc>15 - 2 · 6</calc><result>3</result>
+Мішане число: 2 3/6
+Відповідь: 1/2",69,False,"[{""expression"": ""15 - 2 · 6"", ""result"": ""3""}]",1/2
+ctrl00067,f586176a7b43e149dc1a42a5792af60eb8ec7563a280d2f4ca77cf188ad667b0,"Ділимо чисельник на знаменник: 99 : 7 = 14 (остача 1)
+Остача: <calc>99 - 14 · 7</calc><result>1</result>
+Мішане число: 14 1/7
+Відповідь: 14",71,False,"[{""expression"": ""99 - 14 · 7"", ""result"": ""1""}]",14
+ctrl00068,cdaecbb563778a90b0c2b2bca259005561cc9e5a36858645a9c4e4cc52ee57a3,"Ділимо чисельник на знаменник: 93 : 5 = 18 (остача 3)
+Остача: <calc>93 - 18 · 5</calc><result>3</result>
+Мішане число: 18 3/5
+Відповідь: 3/5",72,False,"[{""expression"": ""93 - 18 · 5"", ""result"": ""3""}]",3/5
+ctrl00069,8b66f62611dda21b0f621433a04c066f42e6335b06ec263129e164a3096793af,"Ділимо чисельник на знаменник: 62 : 7 = 8 (остача 6)
+Остача: <calc>62 - 8 · 7</calc><result>6</result>
+Мішане число: 8 6/7
+Відповідь: 8",67,False,"[{""expression"": ""62 - 8 · 7"", ""result"": ""6""}]",8
+ctrl00070,aef9682606c74ac3c1a705c6e898daf9b5ac062b313665ae088deaa5ef4b64e9,"НСД: <calc>gcd(60, 70)</calc><result>10</result>
+Чисельник: <calc>60 : 10</calc><result>6</result>
+Знаменник: <calc>70 : 10</calc><result>7</result>
+60/70 = 6/7
+Відповідь: 7",71,False,"[{""expression"": ""gcd(60, 70)"", ""result"": ""10""}, {""expression"": ""60 : 10"", ""result"": ""6""}, {""expression"": ""70 : 10"", ""result"": ""7""}]",7
+ctrl00071,541e6d82d566f178f5522a394c2bc37d220a9ef63c7b3f9f44dbf77dd5ddfe5a,"НСД: <calc>gcd(117, 126)</calc><result>9</result>
+Відповідь: 9",28,False,"[{""expression"": ""gcd(117, 126)"", ""result"": ""9""}]",9
+ctrl00072,a9337215cde49fead64fe9fad1560dd850a65af405686882d72599ba157caeee,"НСД: <calc>gcd(6, 38)</calc><result>2</result>
+Чисельник: <calc>6 : 2</calc><result>3</result>
+Знаменник: <calc>38 : 2</calc><result>19</result>
+6/38 = 3/19
+Відповідь: 19",68,False,"[{""expression"": ""gcd(6, 38)"", ""result"": ""2""}, {""expression"": ""6 : 2"", ""result"": ""3""}, {""expression"": ""38 : 2"", ""result"": ""19""}]",19
+ctrl00073,490d0b9e4352ae0d28ca5e67c6cb1c4d456810f720179e379e1b4ae42cc4e24e,"НСД: <calc>gcd(90, 130)</calc><result>10</result>
+Чисельник: <calc>90 : 10</calc><result>9</result>
+Знаменник: <calc>130 : 10</calc><result>13</result>
+90/130 = 9/13
+Відповідь: 9",75,False,"[{""expression"": ""gcd(90, 130)"", ""result"": ""10""}, {""expression"": ""90 : 10"", ""result"": ""9""}, {""expression"": ""130 : 10"", ""result"": ""13""}]",9
+ctrl00074,76a0fe4fc31f284ea1002a82e4ec76ef173aec38010856388fa1387ca10c1945,"<calc>60 ÷ 10</calc><result>6</result>
+<calc>110 ÷ 10</calc><result>11</result>
+Відповідь: 6",34,False,"[{""expression"": ""60 ÷ 10"", ""result"": ""6""}, {""expression"": ""110 ÷ 10"", ""result"": ""11""}]",6
+ctrl00075,0fe63988171117bbce5598fbfd22213567bd9818d48a1eb7257a9ae4e49101e9,"НСД: <calc>gcd(16, 28)</calc><result>4</result>
+Відповідь: 4",26,False,"[{""expression"": ""gcd(16, 28)"", ""result"": ""4""}]",4
+ctrl00076,d28094fccc48ee26c4bba2d3b97e7d76d62348f22e8ec00c7b44855b65cf4597,"НСД: <calc>gcd(30, 100)</calc><result>10</result>
+Відповідь: 10",28,False,"[{""expression"": ""gcd(30, 100)"", ""result"": ""10""}]",10
+ctrl00077,4d7e0cc86b30b69eb1506cc66d6c6cae8dbcbcf9736b0ccd31a4d7c20be1c667,"НСД: <calc>gcd(36, 42)</calc><result>6</result>
+Чисельник: <calc>36 : 6</calc><result>6</result>
+Знаменник: <calc>42 : 6</calc><result>7</result>
+36/42 = 6/7
+Відповідь: 6",69,False,"[{""expression"": ""gcd(36, 42)"", ""result"": ""6""}, {""expression"": ""36 : 6"", ""result"": ""6""}, {""expression"": ""42 : 6"", ""result"": ""7""}]",6
+ctrl00078,603f047fac99c8f69bfb24c95bbdb5ed149081efd6e55866ffb05b3f9988a733,"НСД: <calc>gcd(88, 96)</calc><result>8</result>
+Чисельник: <calc>88 : 8</calc><result>11</result>
+Знаменник: <calc>96 : 8</calc><result>12</result>
+88/96 = 11/12
+Відповідь: 12",72,False,"[{""expression"": ""gcd(88, 96)"", ""result"": ""8""}, {""expression"": ""88 : 8"", ""result"": ""11""}, {""expression"": ""96 : 8"", ""result"": ""12""}]",12
+ctrl00079,5e90a9b9199b5171097c92d3da2ffd2b32fb21ca8174b87a93fc97fdb4c59f92,"НСД: <calc>gcd(91, 130)</calc><result>13</result>
+Чисельник: <calc>91 : 13</calc><result>7</result>
+Знаменник: <calc>130 : 13</calc><result>10</result>
+91/130 = 7/10
+Відповідь: 7",75,False,"[{""expression"": ""gcd(91, 130)"", ""result"": ""13""}, {""expression"": ""91 : 13"", ""result"": ""7""}, {""expression"": ""130 : 13"", ""result"": ""10""}]",7
+ctrl00080,5c4448bbce2d36b2b6d643ecf09565e53a8ae189c381485f144241cb3745d408,"Сторона — число, яке при множенні на себе дає площу: <calc>sqrt(36)</calc><result>6</result>
+Перевірка: <calc>6 · 6</calc><result>36</result>
+Відповідь: 6",50,False,"[{""expression"": ""sqrt(36)"", ""result"": ""6""}, {""expression"": ""6 · 6"", ""result"": ""36""}]",6
+ctrl00081,9f4440e819c143e0e3f710594f287614812b7750c1f93e9682c3f22e31e26a89,"Сторона — число, яке при множенні на себе дає площу: <calc>sqrt(576)</calc><result>24</result>
+Перевірка: <calc>24 · 24</calc><result>576</result>
+Відповідь: 24",54,False,"[{""expression"": ""sqrt(576)"", ""result"": ""24""}, {""expression"": ""24 · 24"", ""result"": ""576""}]",24
+ctrl00082,dc33951ea3ffb4d6fe55337237e0f873db1e04743b9f8aef93efe5769def656d,"Сторона — число, яке при множенні на себе дає площу: <calc>sqrt(225)</calc><result>15</result>
+Перевірка: <calc>15 · 15</calc><result>225</result>
+Відповідь: 15",54,False,"[{""expression"": ""sqrt(225)"", ""result"": ""15""}, {""expression"": ""15 · 15"", ""result"": ""225""}]",15
+ctrl00083,273cac999ddda7c9873bc1d4187acc698d03a3f43a0cfb104f7aca94d2aa28a6,"Сторона — число, яке при множенні на себе дає площу: <calc>sqrt(9)</calc><result>3</result>
+Перевірка: <calc>3 · 3</calc><result>9</result>
+Відповідь: 3",49,False,"[{""expression"": ""sqrt(9)"", ""result"": ""3""}, {""expression"": ""3 · 3"", ""result"": ""9""}]",3
+ctrl00084,781eff1eaad049b1fc1e12ec8c8b31e5ccae62c3f8a504c073b4225c79045939,"Сторона — число, яке при множенні на себе дає площу: <calc>sqrt(121)</calc><result>11</result>
+Перевірка: <calc>11 · 11</calc><result>121</result>
+Відповідь: 11",54,False,"[{""expression"": ""sqrt(121)"", ""result"": ""11""}, {""expression"": ""11 · 11"", ""result"": ""121""}]",11
+ctrl00085,cc92fc8b874fbb0d2a0f8314066151c65ee9254aca28fc56c9d0a1ae39da78b0,"Сторона — число, яке при множенні на себе дає площу: <calc>sqrt(25)</calc><result>5</result>
+Перевірка: <calc>5 · 5</calc><result>25</result>
+Відповідь: 5",50,False,"[{""expression"": ""sqrt(25)"", ""result"": ""5""}, {""expression"": ""5 · 5"", ""result"": ""25""}]",5
+ctrl00086,c6bc627b634de4c4528993247e5231e4dc531eb03536e404cc1ee6da1bff4bc2,"Сторона — число, яке при множенні на себе дає площу: <calc>sqrt(529)</calc><result>23</result>
+Перевірка: <calc>23 · 23</calc><result>529</result>
+Відповідь: 23",54,False,"[{""expression"": ""sqrt(529)"", ""result"": ""23""}, {""expression"": ""23 · 23"", ""result"": ""529""}]",23
+ctrl00087,c6cb6ecb114ea1e559b0a9ec7c001968cebcff5db32531e22f650ec8f22bea57,"Сторона — число, яке при множенні на себе дає площу: <calc>sqrt(900)</calc><result>30</result>
+Перевірка: <calc>30 · 30</calc><result>900</result>
+Відповідь: 30",54,False,"[{""expression"": ""sqrt(900)"", ""result"": ""30""}, {""expression"": ""30 · 30"", ""result"": ""900""}]",30
+ctrl00088,480fbc9b3f50ba2d3021be90bb062da12a07da7eddc8c34e640a63950f58349c,"Сторона — число, яке при множенні на себе дає площу: <calc>sqrt(529)</calc><result>23</result>
+Перевірка: <calc>23 · 23</calc><result>529</result>
+Відповідь: 23",54,False,"[{""expression"": ""sqrt(529)"", ""result"": ""23""}, {""expression"": ""23 · 23"", ""result"": ""529""}]",23
+ctrl00089,c0d0e5a3dd110dc6f5b9d30007f95932d73c02a9cf1abe2f071aca3b6d45fad3,"Сторона — число, яке при множенні на себе дає площу: <calc>sqrt(16)</calc><result>4</result>
+Перевірка: <calc>4 · 4</calc><result>16</result>
+Відповідь: 4",50,False,"[{""expression"": ""sqrt(16)"", ""result"": ""4""}, {""expression"": ""4 · 4"", ""result"": ""16""}]",4
+ctrl00090,dec71be5fd5c8c6e758e3005f6d609b4dfc36cc44930a4599624e30397531953,"У квадрата 4 рівні сторони: <calc>76 : 4</calc><result>19</result>
+Відповідь: 19",30,False,"[{""expression"": ""76 : 4"", ""result"": ""19""}]",19
+ctrl00091,668da97c74f643b51016308f7c1e2c2521e0f6ccb04a48ca1e6562e994eb5076,"У квадрата 4 рівні сторони: <calc>80 : 4</calc><result>20</result>
+Відповідь: 20",30,False,"[{""expression"": ""80 : 4"", ""result"": ""20""}]",20
+ctrl00092,02147678b8a6c55d773fc98358408d63f1bf79619069c2d8c650e8c71c82d9ef,"У квадрата 4 рівні сторони: <calc>116 : 4</calc><result>29</result>
+Відповідь: 29",31,False,"[{""expression"": ""116 : 4"", ""result"": ""29""}]",29
+ctrl00093,7d75f42072154301a998002d472bdb2df1adcf13c575c89199f3d6516de1a8f3,"У квадрата 4 рівні сторони: <calc>280 : 4</calc><result>70</result>
+Відповідь: 70",31,False,"[{""expression"": ""280 : 4"", ""result"": ""70""}]",70
+ctrl00094,bd425edc245c09aba2175768a9b3be41a7e338e54a9752feb4cbfdfceeded943,"У квадрата 4 рівні сторони: <calc>128 : 4</calc><result>32</result>
+Відповідь: 32",31,False,"[{""expression"": ""128 : 4"", ""result"": ""32""}]",32
+ctrl00095,a1743794621e9d187d49b1778205385ff84ebc41d97be2dac00c3a175b13a375,"У квадрата 4 рівні сторони: <calc>92 : 4</calc><result>23</result>
+Відповідь: 23",30,False,"[{""expression"": ""92 : 4"", ""result"": ""23""}]",23
+ctrl00096,77b1616dee6b97190eb1c506b20f1b39816896b85b3d99c369e242d5060b0e2b,"У квадрата 4 рівні сторони: <calc>248 : 4</calc><result>62</result>
+Відповідь: 62",31,False,"[{""expression"": ""248 : 4"", ""result"": ""62""}]",62
+ctrl00097,5f20ac7dc52d8ecee868dcf795321d85ab0c919d3aa76776e81c22a9b08d3e02,"У квадрата 4 рівні сторони: <calc>60 : 4</calc><result>15</result>
+Відповідь: 15",30,False,"[{""expression"": ""60 : 4"", ""result"": ""15""}]",15
+ctrl00098,42e70a041ff76da61862a6c189d367ff1f922b1583d3a71f53bc6e9099882f21,"У квадрата 4 рівні сторони: <calc>28 : 4</calc><result>7</result>
+Відповідь: 7",29,False,"[{""expression"": ""28 : 4"", ""result"": ""7""}]",7
+ctrl00099,73e3cfeab62cf4683dfca4513ed0ce2555772abdeb6a05d7543a4fea97b64038,"У квадрата 4 рівні сторони: <calc>52 : 4</calc><result>13</result>
+Відповідь: 13",30,False,"[{""expression"": ""52 : 4"", ""result"": ""13""}]",13
+ctrl00100,4c8b69f5f55ccc5f05fa01e9f925e37199111a1a61791a21ff1cf87766222e8b,"Об'єм = довжина · ширина · висота: <calc>4 · 10 · 4</calc><result>160</result>
+Відповідь: 160",36,False,"[{""expression"": ""4 · 10 · 4"", ""result"": ""160""}]",160
+ctrl00101,8fc931c4043b970e4af0d48d9af5ae8e771af2ad439e9f99a52bb25fff6d1f4d,"Висота = обʼєм : площа основи: <calc>110 : 10</calc><result>11</result>
+Відповідь: 11",34,False,"[{""expression"": ""110 : 10"", ""result"": ""11""}]",11
+ctrl00102,6f1d77a6457dcd4b655dea9c61fc08c481fa8952dc30f7c1d9c24ae9fb669954,"Об'єм = довжина · ширина · висота: <calc>6 · 11 · 3</calc><result>198</result>
+Відповідь: 198",36,False,"[{""expression"": ""6 · 11 · 3"", ""result"": ""198""}]",198
+ctrl00103,0a3a5c24acad03f64dc0bfaa2e592b372c9c83f4354aa32a4fd9db76bdce6b00,"Об'єм = довжина · ширина · висота: <calc>4 · 12 · 2</calc><result>96</result>
+Відповідь: 96",35,False,"[{""expression"": ""4 · 12 · 2"", ""result"": ""96""}]",96
+ctrl00104,636c7c8d4ea8b35782311c9d8d26b2459f89e57c248ccadee159e5eb420f3587,"Об'єм = довжина · ширина · висота: <calc>8 · 10 · 9</calc><result>720</result>
+Відповідь: 720",36,False,"[{""expression"": ""8 · 10 · 9"", ""result"": ""720""}]",720
+ctrl00105,586590cd18fab914e8ea4a3445e96fe6c46df042ee9542a4639821f79c63af91,"Об'єм = довжина · ширина · висота: <calc>12 · 6 · 2</calc><result>144</result>
+Відповідь: 144",36,False,"[{""expression"": ""12 · 6 · 2"", ""result"": ""144""}]",144
+ctrl00106,8468e826418ede58539cdb21739dbb1042e68f09b65df34a4583a0d009efa086,"Висота = обʼєм : площа основи: <calc>324 : 108</calc><result>3</result>
+Відповідь: 3",34,False,"[{""expression"": ""324 : 108"", ""result"": ""3""}]",3
+ctrl00107,d05edc0cf48fa94be874f9db5c1a820f3ba161d59939fbb65aa0cdfd30862008,"Висота = обʼєм : площа основи: <calc>40 : 5</calc><result>8</result>
+Відповідь: 8",31,False,"[{""expression"": ""40 : 5"", ""result"": ""8""}]",8
+ctrl00108,5e804b49d7c2fb681fc276e157d91c832924eca4777c1eb4af94b01efc7e62fe,"Висота = обʼєм : площа основи: <calc>420 : 105</calc><result>4</result>
+Відповідь: 4",34,False,"[{""expression"": ""420 : 105"", ""result"": ""4""}]",4
+ctrl00109,1cd6af8eabd32e74242ba576d6c4c8d2afa6a98f4bda96653d0197107cfec635,"Висота = обʼєм : площа основи: <calc>88 : 8</calc><result>11</result>
+Відповідь: 11",32,False,"[{""expression"": ""88 : 8"", ""result"": ""11""}]",11
+ctrl00110,e408e6eca7958a81f34266b22fcda7cdf9a694ed818c73e4c908cd579209d7e6,"Час = шлях : швидкість: <calc>8244 : 458</calc><result>18</result>
+Відповідь: 18",33,False,"[{""expression"": ""8244 : 458"", ""result"": ""18""}]",18
+ctrl00111,59d884424b47af29a1eb3e1d76eb085df5ce87b1f910c7e0b81361b2b83515df,"Швидкість = шлях : час: <calc>602 : 14</calc><result>43</result>
+Відповідь: 43",31,False,"[{""expression"": ""602 : 14"", ""result"": ""43""}]",43
+ctrl00112,8a02d5c8109f366ee29500db9fd6870de69c7004c9cf4f04aac1878c8b5152a9,"Швидкість = шлях : час: <calc>697 : 17</calc><result>41</result>
+Відповідь: 41",31,False,"[{""expression"": ""697 : 17"", ""result"": ""41""}]",41
+ctrl00113,0c974c6c4a3186cea0c596192850a82b0619616a574685bf9ae5ec6b33d357bf,"Швидкість зближення: <calc>41 + 48</calc><result>89</result>
+Відстань: <calc>89 · 10</calc><result>890</result>
+Відповідь: 890",46,False,"[{""expression"": ""41 + 48"", ""result"": ""89""}, {""expression"": ""89 · 10"", ""result"": ""890""}]",890
+ctrl00114,7debf980ec868f04163de0f1cfdbffef658750c267517ed36a5a43bed593fba1,"Час = шлях : швидкість: <calc>350 : 70</calc><result>5</result>
+Відповідь: 5",30,False,"[{""expression"": ""350 : 70"", ""result"": ""5""}]",5
+ctrl00115,4704be2dafa498c95024efa081630440ed1b4fbff34c0265aa7e708ed61d9f4c,"<calc>392 ÷ 14</calc><result>28</result>
+Відповідь: 28",22,False,"[{""expression"": ""392 ÷ 14"", ""result"": ""28""}]",28
+ctrl00116,491584080ee5e993039ba6f8ee04da4217394f789f9c69a2946a6862788dcc30,"Шлях = швидкість · час: <calc>52 · 8</calc><result>416</result>
+Відповідь: 416",29,False,"[{""expression"": ""52 · 8"", ""result"": ""416""}]",416
+ctrl00117,e7ac0ee3de275948c8a233880dd6051c0618db8b37c77377325fb89f6ec05e0c,"<calc>73 * 10</calc><result>730</result>
+Відповідь: 730",22,False,"[{""expression"": ""73 * 10"", ""result"": ""730""}]",730
+ctrl00118,6c2b32a67e763ba7c4f201f478a81744105faa9c014ce0daa208984cd3d91e27,"<calc>75 * 5</calc><result>375</result>
+Відповідь: 375",21,False,"[{""expression"": ""75 * 5"", ""result"": ""375""}]",375
+ctrl00119,e6a60d51f0ed073430821064f0ed5500e1740776ebf3b4d1aa005cbbdada74ef,"<calc>700 / 50</calc><result>14</result>
+Відповідь: 14",22,False,"[{""expression"": ""700 / 50"", ""result"": ""14""}]",14
+ctrl00120,05c678aed474314f1085f3ac6a3a659617eeab91a8ffe2146167917b75d4267f,"<calc>398 + 161</calc><result>559</result>
+Відповідь: 559",24,False,"[{""expression"": ""398 + 161"", ""result"": ""559""}]",559
+ctrl00121,d8ce41274df2d03dc1220762c82262f95fb4c39d8293b1fcafd45802a79f9769,"<calc>186 + 665</calc><result>851</result>
+Відповідь: 851",24,False,"[{""expression"": ""186 + 665"", ""result"": ""851""}]",851
+ctrl00122,0eee5a0a75eb8e3ded3d98984d1ccca779b5fc48329b0a75a7a9f2f0732473f8,"<calc>233 + 296</calc><result>529</result>
+Відповідь: 529",24,False,"[{""expression"": ""233 + 296"", ""result"": ""529""}]",529
+ctrl00123,4e6663d0e5aa67d42f874ea4f1194e0a59e12a4fea892c37b32af5db9e81542f,"<calc>879 + 252</calc><result>1131</result>
+Відповідь: 1131",25,False,"[{""expression"": ""879 + 252"", ""result"": ""1131""}]",1131
+ctrl00124,876d5e81e1d0e51832be76cb0e483cea8952c2931f60a95907069cca17787f04,"<calc>433 + 665</calc><result>1098</result>
+Відповідь: 1098",25,False,"[{""expression"": ""433 + 665"", ""result"": ""1098""}]",1098
+ctrl00125,f5dafb25c66121f54bd03f998eb26d2146a07914569f85a344baa79a1c2054cd,"<calc>474 + 516</calc><result>990</result>
+Відповідь: 990",24,False,"[{""expression"": ""474 + 516"", ""result"": ""990""}]",990
+ctrl00126,30ad45bfa3c3308460fbc4f1c8ed76f9d90b7ba08bd61a7da7f94d8e6825d3c5,"<calc>455 + 418</calc><result>873</result>
+Відповідь: 873",24,False,"[{""expression"": ""455 + 418"", ""result"": ""873""}]",873
+ctrl00127,3edbafe5bb551fde072c4a3944e917e7b43b1fafc39969ca00b62ea7368a9d87,"<calc>838 + 457</calc><result>1295</result>
+Відповідь: 1295",25,False,"[{""expression"": ""838 + 457"", ""result"": ""1295""}]",1295
+ctrl00128,b20369f7055fc742d8f14c7ceb249bc1beb7e286562a5be0f1b1cca85ebde0af,"<calc>166 + 471</calc><result>637</result>
+Відповідь: 637",24,False,"[{""expression"": ""166 + 471"", ""result"": ""637""}]",637
+ctrl00129,66250e5c1267fe0ba53d93b3f757cbf63266056794a410be981348b1c31f8a08,"<calc>692 + 858</calc><result>1550</result>
+Відповідь: 1550",25,False,"[{""expression"": ""692 + 858"", ""result"": ""1550""}]",1550
+ctrl00130,0b012d811f96a70177d6144e670f0c1d3ba6572ea033d6768654073cdabb34d6,"<calc>11263 : 7</calc><result>1609</result>
+Перевірка: <calc>1609 · 7</calc><result>11263</result>
+Відповідь: 1609",43,False,"[{""expression"": ""11263 : 7"", ""result"": ""1609""}, {""expression"": ""1609 · 7"", ""result"": ""11263""}]",1609
+ctrl00131,882c59a14b3aa3e7428fc6bcc40584a145f3d72d6e234026bbeb524348a584f9,"<calc>44118 : 9</calc><result>4902</result>
+Перевірка: <calc>4902 · 9</calc><result>44118</result>
+Відповідь: 4902",43,False,"[{""expression"": ""44118 : 9"", ""result"": ""4902""}, {""expression"": ""4902 · 9"", ""result"": ""44118""}]",4902
+ctrl00132,eabd35bb4e2e30c07f5dfb4db6b87920e80d3b311e81d9ac54de0c7905f5e94a,"<calc>9044 : 4</calc><result>2261</result>
+Перевірка: <calc>2261 · 4</calc><result>9044</result>
+Відповідь: 2261",42,False,"[{""expression"": ""9044 : 4"", ""result"": ""2261""}, {""expression"": ""2261 · 4"", ""result"": ""9044""}]",2261
+ctrl00133,85361805dcd8af06edfc15262c2c191b1217f0d3b041614a2066da59ed6b80fa,"<calc>2188 : 4</calc><result>547</result>
+Перевірка: <calc>547 · 4</calc><result>2188</result>
+Відповідь: 547",40,False,"[{""expression"": ""2188 : 4"", ""result"": ""547""}, {""expression"": ""547 · 4"", ""result"": ""2188""}]",547
+ctrl00134,8e15106733146e97dac3380e055150bca2161d3d2451ac2de8fda54a04536c67,"<calc>49539 : 7</calc><result>7077</result>
+Перевірка: <calc>7077 · 7</calc><result>49539</result>
+Відповідь: 7077",43,False,"[{""expression"": ""49539 : 7"", ""result"": ""7077""}, {""expression"": ""7077 · 7"", ""result"": ""49539""}]",7077
+ctrl00135,2110c5d6eea1d287457566cd8f21cbcf7413266f3f2c8186d5098d045490cc5b,"<calc>3228 : 6</calc><result>538</result>
+Перевірка: <calc>538 · 6</calc><result>3228</result>
+Відповідь: 538",40,False,"[{""expression"": ""3228 : 6"", ""result"": ""538""}, {""expression"": ""538 · 6"", ""result"": ""3228""}]",538
+ctrl00136,f6b9b85f3ed0893036569d40da8edf5c9fbf1f890cc25418c7a289d2694f2e03,"<calc>418 : 2</calc><result>209</result>
+Відповідь: 209",22,False,"[{""expression"": ""418 : 2"", ""result"": ""209""}]",209
+ctrl00137,b5eaf2bed4088a020699a72113385548182452f9492dde134ee536d8297f04ad,"<calc>263935 : 5</calc><result>52787</result>
+Перевірка: <calc>52787 · 5</calc><result>263935</result>
+Відповідь: 52787",46,False,"[{""expression"": ""263935 : 5"", ""result"": ""52787""}, {""expression"": ""52787 · 5"", ""result"": ""263935""}]",52787
+ctrl00138,9bd83ff8b79229188e89976747d6849fcc9b1e3442e06124b4a1eb39d89c2d60,"<calc>14544 : 2</calc><result>7272</result>
+Перевірка: <calc>7272 · 2</calc><result>14544</result>
+Відповідь: 7272",43,False,"[{""expression"": ""14544 : 2"", ""result"": ""7272""}, {""expression"": ""7272 · 2"", ""result"": ""14544""}]",7272
+ctrl00139,48cd42268680e02c30a13f60c2823a15330d31d45caa7985ab8c44230073bbb4,"<calc>23155 : 5</calc><result>4631</result>
+Перевірка: <calc>4631 · 5</calc><result>23155</result>
+Відповідь: 4631",43,False,"[{""expression"": ""23155 : 5"", ""result"": ""4631""}, {""expression"": ""4631 · 5"", ""result"": ""23155""}]",4631
+ctrl00140,78db8b803f8392d9ce7c1c473b25298e2a376dfb75739d186ec9329387bd5d0e,"89 - 8 * 11 = <calc>89 - 88</calc><result>1</result>
+Відповідь: 1",30,False,"[{""expression"": ""89 - 88"", ""result"": ""1""}]",1
+ctrl00141,407de91ac6d682c3af2eeff58facc7be38ab0fa9a58ad7db07784a2bb9e3d886,"194 ÷ 9 = 21 ост. 5
+Відповідь: 5",22,False,[],5
+ctrl00142,6ee98af04ba4a7f9d85d42cc059b16bf312dfac85ede49e65e2ff6c5f31c68d5,"<calc>194 ÷ 8</calc><result>24.25 = 97/4</result>
+Відповідь: 24",21,False,"[{""expression"": ""194 ÷ 8"", ""result"": ""24.25 = 97/4""}]",24
+ctrl00143,197d6455f8ecbedf62db810dd07070e2a7bc6c7c806bf78f3b617c3fea760e2b,"<calc>163 ÷ 10</calc><result>16.3 = 163/10</result>
+Відповідь: 3",21,False,"[{""expression"": ""163 ÷ 10"", ""result"": ""16.3 = 163/10""}]",3
+ctrl00144,ae52f2fa9f4e657b6c78f35642c23a5adb10591bdded09127f53893065ef6a97,"296 ÷ 5 = 59 остача 1
+Відповідь: 1",22,False,[],1
+ctrl00145,63f069adcf15c1d75c4ef1e1ce6b3fa397ae2b9306edaafcbe382aec8ef50dd6,"234 ÷ 4 = 58 (остача 2), бо: <calc>58 · 4 + 2</calc><result>234</result>
+Остача: <calc>234 - 58 · 4</calc><result>2</result>
+Відповідь: 58",63,False,"[{""expression"": ""58 · 4 + 2"", ""result"": ""234""}, {""expression"": ""234 - 58 · 4"", ""result"": ""2""}]",58
+ctrl00146,aede74cec3c4ce2efaa7926cc7b8db7a488862136d9e0c3ce3e0a447ccc5ed06,"<calc>12 × 6</calc><result>72</result>
+<calc>81 - 72</calc><result>9</result>
+Відповідь: 6",32,False,"[{""expression"": ""12 × 6"", ""result"": ""72""}, {""expression"": ""81 - 72"", ""result"": ""9""}]",6
+ctrl00147,3809ca5e3141e789e2f08f611d3764b61326fb8294964ff260f4f0021bc01ccc,"295 : 10 = 29 (остача 5), бо: <calc>29 · 10 + 5</calc><result>295</result>
+Остача: <calc>295 - 29 · 10</calc><result>5</result>
+Відповідь: 5",65,False,"[{""expression"": ""29 · 10 + 5"", ""result"": ""295""}, {""expression"": ""295 - 29 · 10"", ""result"": ""5""}]",5
+ctrl00148,e6fc4fc31f9a62ba100c79975eb93ffb733c9fc6e44d3b392ce802b11ecee3f7,"<calc>100 ÷ 6</calc><result>50/3</result>
+Відповідь: 50/3",23,False,"[{""expression"": ""100 ÷ 6"", ""result"": ""50/3""}]",50/3
+ctrl00149,e25f2e08e201dd2963964a0332f5cf42b005fb53445eb360cef18011657ab05f,"46 : 10 = 4 (остача 6), бо: <calc>4 · 10 + 6</calc><result>46</result>
+Остача: <calc>46 - 4 · 10</calc><result>6</result>
+Відповідь: 6",60,False,"[{""expression"": ""4 · 10 + 6"", ""result"": ""46""}, {""expression"": ""46 - 4 · 10"", ""result"": ""6""}]",6
+ctrl00150,0bd27d56b8382691db0cc87e113e181b8aeda168a4505fab458af9bae4be8ac2,"720: остання цифра 0, ділиться на 2
+994: остання цифра 4, ділиться на 2
+369: остання цифра 9, не ділиться на 2
+566: остання цифра 6, ділиться на 2
+881: остання цифра 1, не ділиться на 2
+243: остання цифра 3, не ділиться на 2
+955: остання цифра 5, не ділиться на 2
+475: остання цифра 5, не ділиться на 2
+Діляться: 720, 994, 566
+Кількість: <calc>(720 % 2 == 0) + (994 % 2 == 0) + (566 % 2 == 0)</calc><result>3</result>
+Відповідь: 3",211,False,"[{""expression"": ""(720 % 2 == 0) + (994 % 2 == 0) + (566 % 2 == 0)"", ""result"": ""3""}]",3
+ctrl00151,a3896e6fd1b8a220c8f6ac9e4e9ef8956888ef1e63c0f1e2c05e747b6c24f8c1,"553: остання цифра 3, не ділиться на 10
+712: остання цифра 2, ділиться на 10
+390: остання цифра 0, ділиться на 10
+518: остання цифра 8, не ділиться на 10
+983: остання цифра 3, не ділиться на 10
+890: остання цифра 0, ділиться на 10
+665: остання цифра 5, не ділиться на 10
+435: остання цифра 5, не ділиться на 10
+Діляться: 712, 390, 890
+Кількість: <calc>(553 % 10 == 0) + (712 % 10 == 0) + (390 % 10 == 0) + (518 % 10 == 0) + (983 % 10 == 0) + (890 % 10 == 0) + (665 % 10 == 0) + (435 % 10 == 0)</calc><result>2</result>
+Відповідь: 2",287,False,"[{""expression"": ""(553 % 10 == 0) + (712 % 10 == 0) + (390 % 10 == 0) + (518 % 10 == 0) + (983 % 10 == 0) + (890 % 10 == 0) + (665 % 10 == 0) + (435 % 10 == 0)"", ""result"": ""2""}]",2
+ctrl00152,4394774bb06edc683b74efc5c0525513392770559b013b02ea0f55171435c6a3,"651: сума цифр 12, ділиться на 3
+617: сума цифр 14, не ділиться на 3
+999: сума цифр 27, ділиться на 3
+385: сума цифр 16, не ділиться на 3
+641: сума цифр 11, не ділиться на 3
+359: сума цифр 17, не ділиться на 3
+547: сума цифр 16, не ділиться на 3
+227: сума цифр 11, не ділиться на 3
+Діляться: 651, 999
+Кількість: <calc>(651 % 3 == 0) + (999 % 3 == 0)</calc><result>2</result>
+Відповідь: 2",203,False,"[{""expression"": ""(651 % 3 == 0) + (999 % 3 == 0)"", ""result"": ""2""}]",2
+ctrl00153,01aab50d4b109255c470b7cb74a089aab5ce268e46ec03c25beb884e74d8b07e,"826: остання цифра 6, ділиться на 2
+505: остання цифра 5, не ділиться на 2
+187: остання цифра 7, не ділиться на 2
+769: остання цифра 9, не ділиться на 2
+261: остання цифра 1, не ділиться на 2
+673: остання цифра 3, не ділиться на 2
+923: остання цифра 3, не ділиться на 2
+149: остання цифра 9, не ділиться на 2
+Діляться: 826
+Кількість: <calc>(826 % 2 == 0) + (505 % 2 == 0) + (187 % 2 == 0) + (769 % 2 == 0) + (261 % 2 == 0) + (673 % 2 == 0) + (923 % 2 == 0) + (149 % 2 == 0)</calc><result>1</result>
+Відповідь: 1",263,False,"[{""expression"": ""(826 % 2 == 0) + (505 % 2 == 0) + (187 % 2 == 0) + (769 % 2 == 0) + (261 % 2 == 0) + (673 % 2 == 0) + (923 % 2 == 0) + (149 % 2 == 0)"", ""result"": ""1""}]",1
+ctrl00154,b24f9d45cd8cb645db0f8740262d43d0e5e5fe7420d72ecc7efe2594e417cf58,"576: сума цифр 18, ділиться на 9
+890: сума цифр 17, не ділиться на 9
+915: сума цифр 15, не ділиться на 9
+795: сума цифр 21, не ділиться на 9
+494: сума цифр 17, не ділиться на 9
+396: сума цифр 18, ділиться на 9
+818: сума цифр 17, не ділиться на 9
+230: сума цифр 5, не ділиться на 9
+Діляться: 576, 396
+Кількість: <calc>(576 % 9 == 0) + (396 % 9 == 0)</calc><result>2</result>
+Відповідь: 2",202,False,"[{""expression"": ""(576 % 9 == 0) + (396 % 9 == 0)"", ""result"": ""2""}]",2
+ctrl00155,dbff6916230a135a9829f8d21f63234141fad003621021f713a76e75d0641ff2,"693: остання цифра 3, не ділиться на 5
+365: остання цифра 5, ділиться на 5
+292: остання цифра 2, не ділиться на 5
+901: остання цифра 1, не ділиться на 5
+252: остання цифра 2, не ділиться на 5
+716: остання цифра 6, не ділиться на 5
+298: остання цифра 8, не ділиться на 5
+388: остання цифра 8, не ділиться на 5
+Діляться: 365
+Кількість: <calc>(693 % 5 == 0) + (365 % 5 == 0) + (292 % 5 == 0) + (901 % 5 == 0) + (252 % 5 == 0) + (716 % 5 == 0) + (298 % 5 == 0) + (388 % 5 == 0)</calc><result>1</result>
+Відповідь: 1",263,False,"[{""expression"": ""(693 % 5 == 0) + (365 % 5 == 0) + (292 % 5 == 0) + (901 % 5 == 0) + (252 % 5 == 0) + (716 % 5 == 0) + (298 % 5 == 0) + (388 % 5 == 0)"", ""result"": ""1""}]",1
+ctrl00156,436b015fb430ec199ac445aa170b80c0cd21ea29d0b47f92138d2ed9f9a4beae,"996: сума цифр 24, ділиться на 3
+503: сума цифр 8, не ділиться на 3
+322: сума цифр 7, не ділиться на 3
+308: сума цифр 11, не ділиться на 3
+746: сума цифр 17, не ділиться на 3
+495: сума цифр 18, ділиться на 3
+271: сума цифр 10, не ділиться на 3
+907: сума цифр 16, не ділиться на 3
+Діляться: 996, 495
+Кількість: <calc>(996 % 3 == 0) + (495 % 3 == 0)</calc><result>2</result>
+Відповідь: 2",201,False,"[{""expression"": ""(996 % 3 == 0) + (495 % 3 == 0)"", ""result"": ""2""}]",2
+ctrl00157,f33bcf0a21b87f30a471fbd5baa639abca5026a9fa834bb562e7d1a8e920832b,"374: остання цифра 4, не ділиться на 5
+178: остання цифра 8, не ділиться на 5
+213: остання цифра 3, не ділиться на 5
+198: остання цифра 8, не ділиться на 5
+424: остання цифра 4, не ділиться на 5
+909: остання цифра 9, не ділиться на 5
+985: остання цифра 5, ділиться на 5
+345: остання цифра 5, ділиться на 5
+Діляться: 985, 345
+Кількість: <calc>(374 % 5 == 0) + (178 % 5 == 0) + (213 % 5 == 0) + (198 % 5 == 0) + (424 % 5 == 0) + (909 % 5 == 0) + (985 % 5 == 0) + (345 % 5 == 0)</calc><result>2</result>
+Відповідь: 2",267,False,"[{""expression"": ""(374 % 5 == 0) + (178 % 5 == 0) + (213 % 5 == 0) + (198 % 5 == 0) + (424 % 5 == 0) + (909 % 5 == 0) + (985 % 5 == 0) + (345 % 5 == 0)"", ""result"": ""2""}]",2
+ctrl00158,ea696a83f44d23641057f7a069d9196630a5c41a7a047e9b41a5e6913b2fb201,"556: сума цифр 16, не ділиться на 3
+241: сума цифр 7, не ділиться на 3
+213: сума цифр 6, ділиться на 3
+717: сума цифр 15, ділиться на 3
+506: сума цифр 11, не ділиться на 3
+862: сума цифр 16, не ділиться на 3
+451: сума цифр 10, не ділиться на 3
+935: сума цифр 17, не ділиться на 3
+Діляться: 213, 717
+Кількість: <calc>(556 % 3 == 0) + (241 % 3 == 0) + (213 % 3 == 0) + (717 % 3 == 0) + (506 % 3 == 0) + (862 % 3 == 0) + (451 % 3 == 0) + (935 % 3 == 0)</calc><result>2</result>
+Відповідь: 2",273,False,"[{""expression"": ""(556 % 3 == 0) + (241 % 3 == 0) + (213 % 3 == 0) + (717 % 3 == 0) + (506 % 3 == 0) + (862 % 3 == 0) + (451 % 3 == 0) + (935 % 3 == 0)"", ""result"": ""2""}]",2
+ctrl00159,0a1ebf80c98efac44001faa8a313add970afef8c8d9fc6a3d172341f042027a3,"253: остання цифра 3, не ділиться на 2
+740: остання цифра 0, ділиться на 2
+398: остання цифра 8, ділиться на 2
+974: остання цифра 4, ділиться на 2
+419: остання цифра 9, не ділиться на 2
+845: остання цифра 5, не ділиться на 2
+624: остання цифра 4, ділиться на 2
+897: остання цифра 7, не ділиться на 2
+Діляться: 740, 398, 974, 624
+Кількість: <calc>(253 % 2 == 0) + (740 % 2 == 0) + (398 % 2 == 0) + (974 % 2 == 0) + (419 % 2 == 0) + (845 % 2 == 0) + (624 % 2 == 0) + (897 % 2 == 0)</calc><result>4</result>
+Відповідь: 4",275,False,"[{""expression"": ""(253 % 2 == 0) + (740 % 2 == 0) + (398 % 2 == 0) + (974 % 2 == 0) + (419 % 2 == 0) + (845 % 2 == 0) + (624 % 2 == 0) + (897 % 2 == 0)"", ""result"": ""4""}]",4
+ctrl00160,d7999bbfbef000506b0de58d597929ebbf19b8bf3972daa595ce766c9c6e82a8,"19 = 19
+95 = 5 · 19
+НСД — добуток спільних множників: <calc>gcd(19, 95)</calc><result>19</result>
+Відповідь: 19",54,False,"[{""expression"": ""gcd(19, 95)"", ""result"": ""19""}]",19
+ctrl00161,383506aa72adc0138116787bb8821a19f630ec10ad8ff8903895ea7201b9931a,"60 = 2 · 2 · 3 · 5
+20 = 2 · 2 · 5
+НСД — добуток спільних множників: <calc>gcd(60, 20)</calc><result>20</result>
+Відповідь: 20",64,False,"[{""expression"": ""gcd(60, 20)"", ""result"": ""20""}]",20
+ctrl00162,7d44b0c82a05ec4d28100807d75b825c124b6b903b463b82f6e3598d7102b504,"78 = 2 · 3 · 13
+104 = 2 · 2 · 2 · 13
+НСД — добуток спільних множників: <calc>gcd(78, 104)</calc><result>26</result>
+Відповідь: 26",68,False,"[{""expression"": ""gcd(78, 104)"", ""result"": ""26""}]",26
+ctrl00163,029f07a232bf2e32cf521442edc8bb91d609df77a7fc37cf6049de9383b417e9,"22 = 2 · 11
+77 = 7 · 11
+НСД — добуток спільних множників: <calc>gcd(22, 77)</calc><result>11</result>
+Відповідь: 11",57,False,"[{""expression"": ""gcd(22, 77)"", ""result"": ""11""}]",11
+ctrl00164,97fce3fd3e6991eee820225613970e3e1697edec71b53d0ca06c8a5e74c5e371,"40 = 2 · 2 · 2 · 5
+180 = 2 · 2 · 3 · 3 · 5
+НСД — добуток спільних множників: <calc>gcd(40, 180)</calc><result>20</result>
+Відповідь: 20",72,False,"[{""expression"": ""gcd(40, 180)"", ""result"": ""20""}]",20
+ctrl00165,6bcabe19e74ad121e751a19f7e2dd73f88b75b290306857886736a1a77405a65,"40 = 2 · 2 · 2 · 5
+25 = 5 · 5
+НСД — добуток спільних множників: <calc>gcd(40, 25)</calc><result>5</result>
+Відповідь: 5",60,False,"[{""expression"": ""gcd(40, 25)"", ""result"": ""5""}]",5
+ctrl00166,7f499b03180e7f06be4846ef81430472ec8b566b22c01c380993a93494ae967f,"52 = 2 · 2 · 13
+13 = 13
+НСД — добуток спільних множників: <calc>gcd(52, 13)</calc><result>13</result>
+Відповідь: 13",57,False,"[{""expression"": ""gcd(52, 13)"", ""result"": ""13""}]",13
+ctrl00167,946654bb3e308ef07f453fb0d6026b140877f1d70fbf1516797ff0b45bd71ec6,"125 = 5 · 5 · 5
+175 = 5 · 5 · 7
+НСД — добуток спільних множників: <calc>gcd(125, 175)</calc><result>25</result>
+Відповідь: 25",65,False,"[{""expression"": ""gcd(125, 175)"", ""result"": ""25""}]",25
+ctrl00168,53c71e9fc929416bce66ce5f55a0a534fd7773b0123b3c4e332889a81e0de732,"143 = 11 · 13
+91 = 7 · 13
+НСД — добуток спільних множників: <calc>gcd(143, 91)</calc><result>13</result>
+Відповідь: 13",60,False,"[{""expression"": ""gcd(143, 91)"", ""result"": ""13""}]",13
+ctrl00169,ad141643f1569b675bd84355a3e675f7dc46eab3f9feb6a5141e2b46eff55b3b,"70 = 2 · 5 · 7
+120 = 2 · 2 · 2 · 3 · 5
+НСД — добуток спільних множників: <calc>gcd(70, 120)</calc><result>10</result>
+Відповідь: 10",69,False,"[{""expression"": ""gcd(70, 120)"", ""result"": ""10""}]",10
+ctrl00170,4fe1805d4eaa05cb7cd8021762d259f02d67af7bab8ffa5a10174fb65545882c,"44 = 2 · 2 · 11
+36 = 2 · 2 · 3 · 3
+НСК — добуток множників більшого розкладу і відсутніх у ньому: <calc>lcm(44, 36)</calc><result>396</result>
+Відповідь: 396",75,False,"[{""expression"": ""lcm(44, 36)"", ""result"": ""396""}]",396
+ctrl00171,41d9e087746d9b2331611fac5b7e51e08ce6a28a9745a572e30d877cea12e77d,"9 = 3 · 3
+60 = 2 · 2 · 3 · 5
+НСК — добуток множників більшого розкладу і відсутніх у ньому: <calc>lcm(9, 60)</calc><result>180</result>
+Відповідь: 180",69,False,"[{""expression"": ""lcm(9, 60)"", ""result"": ""180""}]",180
+ctrl00172,fab561b091d51c00dfb1e5fb258688832ba8eb64ecade205d3f6be839a6e0748,"80 = 2 · 2 · 2 · 2 · 5
+64 = 2 · 2 · 2 · 2 · 2 · 2
+НСК — добуток множників більшого розкладу і відсутніх у ньому: <calc>lcm(80, 64)</calc><result>320</result>
+Відповідь: 320",86,False,"[{""expression"": ""lcm(80, 64)"", ""result"": ""320""}]",320
+ctrl00173,dbc6f4f0779851142ee290c362ff023b8c54056adce93ee83e43861a011c7d3f,"10 = 2 · 5
+60 = 2 · 2 · 3 · 5
+НСК — добуток множників більшого розкладу і відсутніх у ньому: <calc>lcm(10, 60)</calc><result>60</result>
+Відповідь: 60",70,False,"[{""expression"": ""lcm(10, 60)"", ""result"": ""60""}]",60
+ctrl00174,26a0149901df39f77eb6a3335f07b7b7a15e8ee1a687e31c3885dd0d49e3be1c,"38 = 2 · 19
+57 = 3 · 19
+НСК — добуток множників більшого розкладу і відсутніх у ньому: <calc>lcm(38, 57)</calc><result>114</result>
+Відповідь: 114",67,False,"[{""expression"": ""lcm(38, 57)"", ""result"": ""114""}]",114
+ctrl00175,7b3fe1edbb199dd68bc54b18c1676c534142a7295f0fc3fac3f727792cd5fd32,"58 = 2 · 29
+29 = 29
+НСК — добуток множників більшого розкладу і відсутніх у ньому: <calc>lcm(58, 29)</calc><result>58</result>
+Відповідь: 58",63,False,"[{""expression"": ""lcm(58, 29)"", ""result"": ""58""}]",58
+ctrl00176,9b9a0a624f182738fa337411ad2ae2c49c013fabb6ca340e1005ab9ffa7e0288,"60 = 2 · 2 · 3 · 5
+36 = 2 · 2 · 3 · 3
+НСК — добуток множників більшого розкладу і відсутніх у ньому: <calc>lcm(60, 36)</calc><result>180</result>
+Відповідь: 180",77,False,"[{""expression"": ""lcm(60, 36)"", ""result"": ""180""}]",180
+ctrl00177,fa69d5ac59fb33e2e42c011be93bdae12e716d0ce726048540b1f3735c812083,"16 = 2⁴  
+80 = 2⁴ × 5  
+НСК = 2⁴ × 5 = 16 × 5 = 80
+Відповідь: 80",48,False,[],80
+ctrl00178,abd0f0c59f47776afee1d10314860d1fc1c23f2e517aedc9307d5126ba94d773,"32 = 2 · 2 · 2 · 2 · 2
+60 = 2 · 2 · 3 · 5
+НСК — добуток множників більшого розкладу і відсутніх у ньому: <calc>lcm(32, 60)</calc><result>480</result>
+Відповідь: 480",80,False,"[{""expression"": ""lcm(32, 60)"", ""result"": ""480""}]",480
+ctrl00179,6a4bc6d9471025743806d13538ef4e81865eac0ff09ed147e1671b6b97f93f2c,"39 = 3 · 13
+18 = 2 · 3 · 3
+НСК — добуток множників більшого розкладу і відсутніх у ньому: <calc>lcm(39, 18)</calc><result>234</result>
+Відповідь: 234",69,False,"[{""expression"": ""lcm(39, 18)"", ""result"": ""234""}]",234
+ctrl00180,4c98380bd289648879f970afff2e3e377316edd764e3f066ecc9842a9186d55a,"<calc>151 × 20</calc><result>3020</result>
+<calc>151 × 2</calc><result>302</result>
+<calc>3020 + 302</calc><result>3322</result>
+Отже: <calc>151 × 22</calc><result>3322</result>
+Відповідь: 3322",70,False,"[{""expression"": ""151 × 20"", ""result"": ""3020""}, {""expression"": ""151 × 2"", ""result"": ""302""}, {""expression"": ""3020 + 302"", ""result"": ""3322""}, {""expression"": ""151 × 22"", ""result"": ""3322""}]",3322
+ctrl00181,653473c6756ac89fe45fe236df1f72ee04f174c4023aa10f592c82f64dc971b8,"<calc>423 × 6</calc><result>2538</result>
+<calc>423 × 40</calc><result>16920</result>
+<calc>2538 + 16920</calc><result>19458</result>
+Отже: <calc>423 × 46</calc><result>19458</result>
+Відповідь: 19458",73,False,"[{""expression"": ""423 × 6"", ""result"": ""2538""}, {""expression"": ""423 × 40"", ""result"": ""16920""}, {""expression"": ""2538 + 16920"", ""result"": ""19458""}, {""expression"": ""423 × 46"", ""result"": ""19458""}]",19458
+ctrl00182,1ea638bc6bb0b9e02c4e91bbb45d733c21cc5a4c3f8619f0608c70f7c90ee00e,"<calc>472 × 8</calc><result>3776</result>
+<calc>472 × 50</calc><result>23600</result>
+<calc>3776 + 23600</calc><result>27376</result>
+Отже: <calc>472 × 58</calc><result>27376</result>
+Відповідь: 27376",73,False,"[{""expression"": ""472 × 8"", ""result"": ""3776""}, {""expression"": ""472 × 50"", ""result"": ""23600""}, {""expression"": ""3776 + 23600"", ""result"": ""27376""}, {""expression"": ""472 × 58"", ""result"": ""27376""}]",27376
+ctrl00183,1d193726854674a9826b300528436ce4451959dc50d8f3a38172ade665001916,"<calc>266 × 92</calc><result>24472</result>
+Відповідь: 24472",25,False,"[{""expression"": ""266 × 92"", ""result"": ""24472""}]",24472
+ctrl00184,914298665973112a681ea71cbff147dee6e6d11a9b299477a1c34c330462b742,"<calc>255 × 16</calc><result>4080</result>
+Відповідь: 4080",24,False,"[{""expression"": ""255 × 16"", ""result"": ""4080""}]",4080
+ctrl00185,e56d6fb243c363d3a763e729d63bc8cdc0f61927cc394f1fc4a7a36edbadf40e,"<calc>458 × 70</calc><result>32060</result>
+<calc>458 × 7</calc><result>3206</result>
+<calc>32060 + 3206</calc><result>35266</result>
+Отже: <calc>458 × 77</calc><result>35266</result>
+Відповідь: 35266",73,False,"[{""expression"": ""458 × 70"", ""result"": ""32060""}, {""expression"": ""458 × 7"", ""result"": ""3206""}, {""expression"": ""32060 + 3206"", ""result"": ""35266""}, {""expression"": ""458 × 77"", ""result"": ""35266""}]",35266
+ctrl00186,98f6e0e5b65b55a4b0f0bd51fed5efaa3f98b05a9d90ebeec23f2326c4c8d860,"<calc>316 × 90</calc><result>28440</result>
+Відповідь: 28440",25,False,"[{""expression"": ""316 × 90"", ""result"": ""28440""}]",28440
+ctrl00187,15cdd4bea25ab4b350a375c9e3c1b24e26d8c1b8f814fa8bf96ec74d27fbc849,"<calc>406 × 9</calc><result>3654</result>
+<calc>406 × 70</calc><result>28420</result>
+<calc>3654 + 28420</calc><result>32074</result>
+Відповідь: 32074",56,False,"[{""expression"": ""406 × 9"", ""result"": ""3654""}, {""expression"": ""406 × 70"", ""result"": ""28420""}, {""expression"": ""3654 + 28420"", ""result"": ""32074""}]",32074
+ctrl00188,6f55b9e3f52d5443f7a2890fb2c4d4d401dea07d50d8daacc7ec6cec540c465f,"<calc>63 × 8</calc><result>504</result>
+<calc>63 × 70</calc><result>4410</result>
+<calc>504 + 4410</calc><result>4914</result>
+Отже: <calc>63 × 78</calc><result>4914</result>
+Відповідь: 4914",67,False,"[{""expression"": ""63 × 8"", ""result"": ""504""}, {""expression"": ""63 × 70"", ""result"": ""4410""}, {""expression"": ""504 + 4410"", ""result"": ""4914""}, {""expression"": ""63 × 78"", ""result"": ""4914""}]",4914
+ctrl00189,3aa1cb6b646e1f75410bdee24d85d9a29fc5913fc9bac8eb8f1f764a4041be11,"<calc>222 × 1</calc><result>222</result>
+<calc>222 × 40</calc><result>8880</result>
+<calc>222 + 8880</calc><result>9102</result>
+Отже: <calc>222 × 41</calc><result>9102</result>
+Відповідь: 9102",70,False,"[{""expression"": ""222 × 1"", ""result"": ""222""}, {""expression"": ""222 × 40"", ""result"": ""8880""}, {""expression"": ""222 + 8880"", ""result"": ""9102""}, {""expression"": ""222 × 41"", ""result"": ""9102""}]",9102
+ctrl00190,72d29028d44da5d5d12cb064f3bc992f440e6f3827cad97f4570d1c34fca6833,"Спочатку множення: <calc>15 × 9</calc><result>135</result>
+Потім: <calc>173 - 135</calc><result>38</result>
+Відповідь: 38",43,False,"[{""expression"": ""15 × 9"", ""result"": ""135""}, {""expression"": ""173 - 135"", ""result"": ""38""}]",38
+ctrl00191,85c61cd93e581bcbf4f9f8b628aff9f675da5530d899d9dbe32f0cb53eed3395,"Спочатку множення: <calc>9 × 4</calc><result>36</result>
+Потім: <calc>114 - 36</calc><result>78</result>
+Відповідь: 78",41,False,"[{""expression"": ""9 × 4"", ""result"": ""36""}, {""expression"": ""114 - 36"", ""result"": ""78""}]",78
+ctrl00192,a3badc968b7a17fe35b6a75ac25898318e7959deef962b86f6508a0459884beb,"Спочатку множення: <calc>16 × 4</calc><result>64</result>
+Потім: <calc>144 + 64</calc><result>208</result>
+Відповідь: 208",43,False,"[{""expression"": ""16 × 4"", ""result"": ""64""}, {""expression"": ""144 + 64"", ""result"": ""208""}]",208
+ctrl00193,d68bc7f47a4cc387b2e58d958615658b2b78ac87d60eabe763e93078fc5e7804,"Спочатку множення: <calc>5 × 3</calc><result>15</result>
+Потім: <calc>96 + 15</calc><result>111</result>
+Відповідь: 111",41,False,"[{""expression"": ""5 × 3"", ""result"": ""15""}, {""expression"": ""96 + 15"", ""result"": ""111""}]",111
+ctrl00194,0d81bb6c1c7ac937982180a1525c270a410d2c6b58bb5cc416725eaee45404fa,"Спочатку множення: <calc>9 × 8</calc><result>72</result>
+Потім: <calc>162 - 72</calc><result>90</result>
+Відповідь: 90",41,False,"[{""expression"": ""9 × 8"", ""result"": ""72""}, {""expression"": ""162 - 72"", ""result"": ""90""}]",90
+ctrl00195,ced2e4dcded8d51897d2ae5a7f7195666eb3227df739c0b47b0c4a00fab5e36c,"Спочатку множення: <calc>7 × 7</calc><result>49</result>
+Потім: <calc>131 + 49</calc><result>180</result>
+Відповідь: 180",42,False,"[{""expression"": ""7 × 7"", ""result"": ""49""}, {""expression"": ""131 + 49"", ""result"": ""180""}]",180
+ctrl00196,75def96f9642cc96b3f251a10b4ff17ae837df3d0adc4e7d7a9dd60f9ecdf243,"Спочатку множення: <calc>15 × 9</calc><result>135</result>
+Потім: <calc>127 + 135</calc><result>262</result>
+Відповідь: 262",44,False,"[{""expression"": ""15 × 9"", ""result"": ""135""}, {""expression"": ""127 + 135"", ""result"": ""262""}]",262
+ctrl00197,731e947f8f32ea81fffc160fd2b2838edfa50d3c91addda1d2a9394094ddc94d,"Спочатку множення: <calc>19 × 9</calc><result>171</result>
+Потім: <calc>130 + 171</calc><result>301</result>
+Відповідь: 301",44,False,"[{""expression"": ""19 × 9"", ""result"": ""171""}, {""expression"": ""130 + 171"", ""result"": ""301""}]",301
+ctrl00198,2691222a8bf6d3ee6e36e9b571a6ab73df0a8abf90528d0837a4cfe362c40f64,"Спочатку множення: <calc>7 × 4</calc><result>28</result>
+Потім: <calc>107 - 28</calc><result>79</result>
+Відповідь: 79",41,False,"[{""expression"": ""7 × 4"", ""result"": ""28""}, {""expression"": ""107 - 28"", ""result"": ""79""}]",79
+ctrl00199,1c566732df809001e027d2c13be7cd063c3d0482b0371c0be3dbd359b1f860d3,"Спочатку множення: <calc>6 × 9</calc><result>54</result>
+Потім: <calc>129 + 54</calc><result>183</result>
+Відповідь: 183",42,False,"[{""expression"": ""6 × 9"", ""result"": ""54""}, {""expression"": ""129 + 54"", ""result"": ""183""}]",183
+ctrl00200,00a1f4ea398daf51e82aa780aa51a08d5f85422aa99455bb2b2e89605e4e8043,"<calc>8**2</calc><result>64</result>
+<calc>64 + 6</calc><result>70</result>
+Відповідь: 70",30,False,"[{""expression"": ""8**2"", ""result"": ""64""}, {""expression"": ""64 + 6"", ""result"": ""70""}]",70
+ctrl00201,290422ff7d39d3a48c8894232a4c29d908bdc35d69b5d881d9ee2d8525c7fb76,"<calc>13**2</calc><result>169</result>
+<calc>169 + 7</calc><result>176</result>
+Відповідь: 176",33,False,"[{""expression"": ""13**2"", ""result"": ""169""}, {""expression"": ""169 + 7"", ""result"": ""176""}]",176
+ctrl00202,5603473bb7e19b9848329b76ec836fdca0fa0910d0d5887fa33e51a6b23b5bb4,"<calc>2**3</calc><result>8</result>
+<calc>8 + 14</calc><result>22</result>
+Відповідь: 22",30,False,"[{""expression"": ""2**3"", ""result"": ""8""}, {""expression"": ""8 + 14"", ""result"": ""22""}]",22
+ctrl00203,19bd5b4f2e03cb3e8335cd5af11afea08f50e513795cc0cca1e3c13a81e50216,"<calc>2**2</calc><result>4</result>
+<calc>4 + 38</calc><result>42</result>
+Відповідь: 42",30,False,"[{""expression"": ""2**2"", ""result"": ""4""}, {""expression"": ""4 + 38"", ""result"": ""42""}]",42
+ctrl00204,ebd3b9f3e373d6ea4082f2a6e02b341bf7e33e7d60d3df9992da0ba9f4f32dca,"<calc>4**4</calc><result>256</result>
+<calc>256 + 3</calc><result>259</result>
+Відповідь: 259",32,False,"[{""expression"": ""4**4"", ""result"": ""256""}, {""expression"": ""256 + 3"", ""result"": ""259""}]",259
+ctrl00205,f7cfaa46102bc023ed79a3ab190f34ae501d88c0424f7948c8faa7cfadc8164f,"<calc>2**5</calc><result>32</result>
+<calc>32 + 24</calc><result>56</result>
+Відповідь: 56",31,False,"[{""expression"": ""2**5"", ""result"": ""32""}, {""expression"": ""32 + 24"", ""result"": ""56""}]",56
+ctrl00206,1b5b6c6b114c54b2c2d95ad0d5723a816b8c8905c4c1b07c96a213c0ec1f78e2,"<calc>6**4</calc><result>1296</result>
+<calc>1296 + 35</calc><result>1331</result>
+Відповідь: 1331",35,False,"[{""expression"": ""6**4"", ""result"": ""1296""}, {""expression"": ""1296 + 35"", ""result"": ""1331""}]",1331
+ctrl00207,9e7001828327363832e0e381ab7a0c69f79b7f3491d750fee8c23bd3c09c6df7,"<calc>16**2</calc><result>256</result>
+<calc>256 + 17</calc><result>273</result>
+Відповідь: 273",34,False,"[{""expression"": ""16**2"", ""result"": ""256""}, {""expression"": ""256 + 17"", ""result"": ""273""}]",273
+ctrl00208,06a9dff7ad78d1a4d9ee4200a0dab5108dce4cbd143944307f99ca6a06e9a74a,"<calc>5**2</calc><result>25</result>
+<calc>25 + 18</calc><result>43</result>
+Відповідь: 43",31,False,"[{""expression"": ""5**2"", ""result"": ""25""}, {""expression"": ""25 + 18"", ""result"": ""43""}]",43
+ctrl00209,2fe2df01ab56a92bdcc9591b5724c0def1ef676bfce5f24343bf1a18088a10b4,"<calc>17**2</calc><result>289</result>
+<calc>289 + 26</calc><result>315</result>
+Відповідь: 315",34,False,"[{""expression"": ""17**2"", ""result"": ""289""}, {""expression"": ""289 + 26"", ""result"": ""315""}]",315
+ctrl00210,1bd4428975c3e5ab6f9b4f701fc703d3df5b95c758f8afa591b879eaa7f47b31,"2267 → 2000
+Відповідь: 2000",21,False,[],2000
+ctrl00211,30cc642ac6689dce4a1cfa3f3bb1064d0e45de3074769c510eb96aa101233494,"740 → 700
+Відповідь: 700",18,False,[],700
+ctrl00212,a13316f4609b915d7931811e45eabe0aa7cf381c5f1b14540cf3011be92a83cd,"Цифра праворуч від розряду сотень: 7, це 5 або більше, тому округлюємо вгору
+Відповідь: 2100",39,False,[],2100
+ctrl00213,e7f49bb9917ee75a2633af9617c12913c90f1fa0b506e14713c7ad147a0519cc,"Цифра праворуч від розряду сотень: 7, це 5 або більше, тому округлюємо вгору
+Відповідь: 9300",39,False,[],9300
+ctrl00214,6811814e33fdc14acb2c391ad74c53260c4e08650e704d8c42eca75f4d9d42ec,"Цифра праворуч від розряду десятків: 3, це менше за 5, тому округлюємо вниз
+Відповідь: 70530",40,False,[],70530
+ctrl00215,3fc85b0355051fe006ccb4069489f05d7183181679b7fb5663f9e5f6716f2c79,"44888 → 44890
+Відповідь: 44890",24,False,[],44890
+ctrl00216,944533e7bec51c4f3571376f2f8b16d67916f8090e80ca63babe0519d4987ec1,"Цифра праворуч від розряду сотень: 6, це 5 або більше, тому округлюємо вгору
+Відповідь: 2300",39,False,[],2300
+ctrl00217,4aa7e0f411a750bc0a663f62fd2c8bf204532fa06ab6b74f2953454b099f6662,"Цифра праворуч від розряду десятків: 7, це 5 або більше, тому округлюємо вгору
+Відповідь: 7370",40,False,[],7370
+ctrl00218,0f9af5cd7718c9f9ffa582e9a823bbbe730f0900b82b1ef5dc95bf318902b680,"Цифра праворуч від розряду сотень: 2, це менше за 5, тому округлюємо вниз
+Відповідь: 677200",40,False,[],677200
+ctrl00219,6d071a90fc96bd8137d1c9976d458f1d74a96800a3ca132e339834b075f3e511,"Цифра праворуч від розряду сотень: 4, це менше за 5, тому округлюємо вниз
+Відповідь: 40100",39,False,[],40100
+ctrl00220,ae6bd5d3ec296bcbf8a71c695cab122beca20f10e7455dddcc6e2449764d4cf1,"<calc>808 - 414</calc><result>394</result>
+Відповідь: 394",24,False,"[{""expression"": ""808 - 414"", ""result"": ""394""}]",394
+ctrl00221,96d181ea22c08f1a5ff13e5f2f94860a806638b1e317748e31587d6ac2a5f08e,"<calc>308 - 119</calc><result>189</result>
+Відповідь: 189",24,False,"[{""expression"": ""308 - 119"", ""result"": ""189""}]",189
+ctrl00222,80a8392d046cb05023fdac3c6475c8d22ff193d4df9ae7b570293297e16a21a6,"<calc>349 - 137</calc><result>212</result>
+Відповідь: 212",24,False,"[{""expression"": ""349 - 137"", ""result"": ""212""}]",212
+ctrl00223,b4bc92d6eb46153cef729e4807782d35a2c09485fecf337f87bf4d53bdd7de7b,"<calc>538 - 193</calc><result>345</result>
+Відповідь: 345",24,False,"[{""expression"": ""538 - 193"", ""result"": ""345""}]",345
+ctrl00224,c47b365b2563312fd8ea381b54a5bb554faa3bdd07dc11a2a718236f5caa8b00,"<calc>879 - 772</calc><result>107</result>
+Відповідь: 107",24,False,"[{""expression"": ""879 - 772"", ""result"": ""107""}]",107
+ctrl00225,633fac490090a03114067ce599d6706abb356521d277e22d32310a18a5d6a625,"<calc>349 - 200</calc><result>149</result>
+Відповідь: 149",24,False,"[{""expression"": ""349 - 200"", ""result"": ""149""}]",149
+ctrl00226,34228694c10565c11c86b1d99c938ec7b9588719e0814e1599efb45536cfaf25,"<calc>587 - 257</calc><result>330</result>
+Відповідь: 330",24,False,"[{""expression"": ""587 - 257"", ""result"": ""330""}]",330
+ctrl00227,a4e7f5ea401fa1cb37aea4722a730283e2ad7cf02ea7d641551c6bda5b4cad90,"<calc>978 - 917</calc><result>61</result>
+Відповідь: 61",23,False,"[{""expression"": ""978 - 917"", ""result"": ""61""}]",61
+ctrl00228,776325bb49fa3eef611015f1bea52678f1c3d979ec67c21ac6591349fb161bef,"<calc>820 - 775</calc><result>45</result>
+Відповідь: 45",23,False,"[{""expression"": ""820 - 775"", ""result"": ""45""}]",45
+ctrl00229,5ac82e092a616fe78b5882192188cf50791b9a4d8ba31eb3b0639162b8e6d478,"<calc>782 - 380</calc><result>402</result>
+Відповідь: 402",24,False,"[{""expression"": ""782 - 380"", ""result"": ""402""}]",402
+ctrl00230,3c6e21bc3ff2bdc2d5d677dacdade77d056671d7c6009d12bad7d3d592b21b27,"<calc>440 * 0.05</calc><result>22</result>
+Відповідь: 22",24,False,"[{""expression"": ""440 * 0.05"", ""result"": ""22""}]",22
+ctrl00231,a52ab21ad43837ed1d29f27d6547a1858936a4ff842f0ddbfd986ec6e6f4b6d5,"<calc>680 · 10 : 100</calc><result>68</result>
+Відповідь: 68",27,False,"[{""expression"": ""680 · 10 : 100"", ""result"": ""68""}]",68
+ctrl00232,9a4d3febe32c47f1158d72990143e3c898708432561e9f69e5b1dbbf1ab90590,"<calc>660 · 25 : 100</calc><result>165</result>
+Відповідь: 165",28,False,"[{""expression"": ""660 · 25 : 100"", ""result"": ""165""}]",165
+ctrl00233,55dca9d6c58083ae11550938b039aec65c250c4dee121f2e22f818f0874841b2,"<calc>165 · 60 : 100</calc><result>99</result>
+Відповідь: 99",27,False,"[{""expression"": ""165 · 60 : 100"", ""result"": ""99""}]",99
+ctrl00234,6af3da49ac055b3d7357846f484379cbc970fd5d7a903761a44c052af1d9aaa7,"<calc>465 · 0.6</calc><result>279</result>
+Відповідь: 279",24,False,"[{""expression"": ""465 · 0.6"", ""result"": ""279""}]",279
+ctrl00235,5f721e1d000a232700ef0d637f098361733014dc8a1a3393a0ece5d6ec341fc2,"<calc>68 · 0.25</calc><result>17</result>
+Відповідь: 17",23,False,"[{""expression"": ""68 · 0.25"", ""result"": ""17""}]",17
+ctrl00236,6496e01e3addb92edc1179eda11448e2d3e2c21dfedf4a62163258d04eac2369,"<calc>105 · 0.6</calc><result>63</result>
+Відповідь: 63",23,False,"[{""expression"": ""105 · 0.6"", ""result"": ""63""}]",63
+ctrl00237,bea59a3b7804e8fdbc7d94e45bce6ad8607f62b0e78c6ee6dd3329b24e988a16,"<calc>33 : 10 · 100</calc><result>330</result>
+Відповідь: 330",27,False,"[{""expression"": ""33 : 10 · 100"", ""result"": ""330""}]",330
+ctrl00238,3f2afc8a02434e16091aaed316e05491f898237111a25e63c1a866862801fe12,"<calc>575 * 0.2</calc><result>115</result>
+Відповідь: 115",24,False,"[{""expression"": ""575 * 0.2"", ""result"": ""115""}]",115
+ctrl00239,3a3acc7a1e09dd5659463f5279f0e48f0fa497f843b51ad9cbb4dd664655a36f,"<calc>584 * 0.75</calc><result>438</result>
+Відповідь: 438",25,False,"[{""expression"": ""584 * 0.75"", ""result"": ""438""}]",438
+ctrl00240,b6defa62533b4ead4c1b91e5767d4527ce056da859b7109c608ee29ae8b4927d,"1 м = 1000 мм
+<calc>3 · 1000 + 987</calc><result>3987</result>
+Відповідь: 3987",39,False,"[{""expression"": ""3 · 1000 + 987"", ""result"": ""3987""}]",3987
+ctrl00241,17f477527c33229893122c31c4e7233360a40652e33a8376c3ea4a82d079280f,"<calc>41000 / 1000</calc><result>41</result>
+Відповідь: 41",26,False,"[{""expression"": ""41000 / 1000"", ""result"": ""41""}]",41
+ctrl00242,067cfc581dca58242fa6eba0674496bf8246e3377aadf178368a83b241764839,"1 дм = 100 мм, тому множимо
+<calc>13 · 100</calc><result>1300</result>
+Відповідь: 1300",39,False,"[{""expression"": ""13 · 100"", ""result"": ""1300""}]",1300
+ctrl00243,42ae49c13ab747d0764a6a375bbac01f1093c4f28b41ce923df5f9c27f1dfdcc,"19 км = 19 * 1000 м = 19000 м  
+19000 м + 620 м = 19620 м
+Відповідь: 19620",56,False,[],19620
+ctrl00244,31fb20193b4a0dfd665deedc65bf7fefa4f3e7c494cec7c2059fba276aaa6219,"1 м = 100 см
+<calc>14 · 100 + 55</calc><result>1455</result>
+Відповідь: 1455",37,False,"[{""expression"": ""14 · 100 + 55"", ""result"": ""1455""}]",1455
+ctrl00245,10f8173b9ff60513b5df7e01b21003f543212ffad190b69daf24cf98b27159db,"1 дм = 100 мм, тому множимо
+<calc>8 · 100</calc><result>800</result>
+Відповідь: 800",37,False,"[{""expression"": ""8 · 100"", ""result"": ""800""}]",800
+ctrl00246,63d1d8b79584794e18e580f1f961cb6cabe8f831c01018faddc06c2d65961a29,"1 км = 1000 м
+<calc>45 · 1000 + 48</calc><result>45048</result>
+Відповідь: 45048",40,False,"[{""expression"": ""45 · 1000 + 48"", ""result"": ""45048""}]",45048
+ctrl00247,6fa576986da28f85d61c3f3be48f738921139ff4d2e27801855104fa2e328887,"<calc>3100 : 100</calc><result>31</result>
+Відповідь: 31",24,False,"[{""expression"": ""3100 : 100"", ""result"": ""31""}]",31
+ctrl00248,e83250d2c0fa4775830ca291379ea5703aa77ac023dfb6b1099f54a006d0b1b2,"1 см = 10 мм, тому множимо
+<calc>44 · 10</calc><result>440</result>
+Відповідь: 440",35,False,"[{""expression"": ""44 · 10"", ""result"": ""440""}]",440
+ctrl00249,d0b9452447029345e30d73f4d972dedcc268e80c141cfffa3a52b2c88c9dbe81,"<calc>500 : 10</calc><result>50</result>
+Відповідь: 50",22,False,"[{""expression"": ""500 : 10"", ""result"": ""50""}]",50
+ctrl00250,5bf80331cf99f35a66a124e9510ef06575f0ad45158767c334051d82cd297297,"<calc>5 * 1000</calc><result>5000</result>
+Відповідь: 5000",24,False,"[{""expression"": ""5 * 1000"", ""result"": ""5000""}]",5000
+ctrl00251,c6b89616485e005bdacc95d2102ad5753db585759428a2e809c5fc141498ab75,"1 т = 1000 кг
+<calc>26 · 1000 + 136</calc><result>26136</result>
+Відповідь: 26136",41,False,"[{""expression"": ""26 · 1000 + 136"", ""result"": ""26136""}]",26136
+ctrl00252,1afc6653e3ecaa74e1ca9bd860190e830c10dc1b0d56a44dd70c02824107e357,"1 ц = 100 кг
+<calc>25 · 100 + 28</calc><result>2528</result>
+Відповідь: 2528",37,False,"[{""expression"": ""25 · 100 + 28"", ""result"": ""2528""}]",2528
+ctrl00253,0ff9dfdc5dc9e7c725993bab22e284d855f10e01196e8cf0b89192c5de5e7839,"<calc>48 * 100</calc><result>4800</result>
+Відповідь: 4800",24,False,"[{""expression"": ""48 * 100"", ""result"": ""4800""}]",4800
+ctrl00254,e05c53215090098b050e525492c5f1b1ef70c102ce08e49ac9a0ef00f9ddcbe6,"<calc>9000 : 1000</calc><result>9</result>
+Відповідь: 9",24,False,"[{""expression"": ""9000 : 1000"", ""result"": ""9""}]",9
+ctrl00255,d2acec37c17f0b5472386cb50eec7c009a6670eaa36956831fb429f1ab7c9897,"<calc>1700 / 100</calc><result>17</result>
+Відповідь: 17",24,False,"[{""expression"": ""1700 / 100"", ""result"": ""17""}]",17
+ctrl00256,91791f759ba41a482cc50816e9e63a50c261fba0fa3da86be97453ad31d71919,"<calc>10000 : 1000</calc><result>10</result>
+Відповідь: 10",26,False,"[{""expression"": ""10000 : 1000"", ""result"": ""10""}]",10
+ctrl00257,861bcadec507b6fab4b89ad37de239f02ef46348dc2fba4223c41d7e01756026,"<calc>31000 / 1000</calc><result>31</result>
+Відповідь: 31",26,False,"[{""expression"": ""31000 / 1000"", ""result"": ""31""}]",31
+ctrl00258,fe32621d076eb50f40182e4a36407f94c6da00384f313dae6571bbe473f2cde9,"<calc>27 * 10</calc><result>270</result>
+Відповідь: 270",22,False,"[{""expression"": ""27 * 10"", ""result"": ""270""}]",270
+ctrl00259,956d288fd7a0bc632544cd002657f5fa7695b4ebcb9be19938c404f0b46cf916,"<calc>57000 / 1000</calc><result>57</result>
+Відповідь: 57",26,False,"[{""expression"": ""57000 / 1000"", ""result"": ""57""}]",57
+ctrl00260,1e102e0577cd7f4198583869f10ff8751941bb948d2b0b645ef3b667dab3d60a,"1 год = 60 хв
+<calc>53 · 60 + 3</calc><result>3183</result>
+Відповідь: 3183",35,False,"[{""expression"": ""53 · 60 + 3"", ""result"": ""3183""}]",3183
+ctrl00261,171e791a58cfd80dee8ba2a336de2dca02e0b6bf2169f469b9bf5e5ab6ec9442,"<calc>2580 / 60</calc><result>43</result>
+Відповідь: 43",23,False,"[{""expression"": ""2580 / 60"", ""result"": ""43""}]",43
+ctrl00262,6a70f053dfe618c1947e3f371db1f0b41a3ff9eb318e632b81d2707d7f300f0d,"1 год = 60 хв
+<calc>45 · 60 + 5</calc><result>2705</result>
+Відповідь: 2705",35,False,"[{""expression"": ""45 · 60 + 5"", ""result"": ""2705""}]",2705
+ctrl00263,7b97420a510f3e86a3d7bcd4bd7db20febe948e56cc9fe0fa0a511fd8502470f,"<calc>9 * 60</calc><result>540</result>
+Відповідь: 540",21,False,"[{""expression"": ""9 * 60"", ""result"": ""540""}]",540
+ctrl00264,13bbbc2c19c871580282371dd36432db04dc6c9840c4e0be6cb78f6d87fc19ca,"12 * 60 = <calc>600</calc><result>600</result>  
+<calc>600 + 53</calc><result>653</result>
+Відповідь: 653",41,False,"[{""expression"": ""600"", ""result"": ""600""}, {""expression"": ""600 + 53"", ""result"": ""653""}]",653
+ctrl00265,7eae2e15957fb6faa3ef2c1991ace312923732bd0a60bf8113a363a7c56b3648,"<calc>47 · 60</calc><result>2820</result>
+Відповідь: 2820",23,False,"[{""expression"": ""47 · 60"", ""result"": ""2820""}]",2820
+ctrl00266,7e3758dabdf36330215942ca227b302a137267727065fa8c0a925a9cae4d2a39,"1 год = 60 хв
+<calc>23 · 60 + 14</calc><result>1394</result>
+Відповідь: 1394",36,False,"[{""expression"": ""23 · 60 + 14"", ""result"": ""1394""}]",1394
+ctrl00267,fa37408110c6e3fa24f83be75131de3d3da34e8f2fd12ef068962de1b9c49cef,"1 год = 60 хв
+<calc>54 · 60 + 5</calc><result>3245</result>
+Відповідь: 3245",35,False,"[{""expression"": ""54 · 60 + 5"", ""result"": ""3245""}]",3245
+ctrl00268,3cc40eb742a1797f4fecfc5754c0d7c1207983d379756009a123de02c92e8bb4,"<calc>5 * 60</calc><result>300</result>
+Відповідь: 300",21,False,"[{""expression"": ""5 * 60"", ""result"": ""300""}]",300
+ctrl00269,1d0312848579aa8067a5cab973d8ebce745bbb57386fe84f2666bded0a8151fa,"1 хв = 60 с
+<calc>43 · 60 + 27</calc><result>2607</result>
+Відповідь: 2607",36,False,"[{""expression"": ""43 · 60 + 27"", ""result"": ""2607""}]",2607
+ctrl00270,14b0ed03881127ec2c73748a659aa516fd769c096e4a3291c37d32eff1abaeb3,"<calc>292 - 89</calc><result>203</result>
+Відповідь: 203",23,False,"[{""expression"": ""292 - 89"", ""result"": ""203""}]",203
+ctrl00271,1017db8398e0a5249d6c840ab487ee536baab9a57bfbe1bafae39b330d40348d,"<calc>40 · 4</calc><result>160</result>
+Відповідь: 160",21,False,"[{""expression"": ""40 · 4"", ""result"": ""160""}]",160
+ctrl00272,61927f58287db6de0865776594cd36291c35e03c0230d14508e184c77447808b,"<calc>56 · 8</calc><result>448</result>
+Відповідь: 448",21,False,"[{""expression"": ""56 · 8"", ""result"": ""448""}]",448
+ctrl00273,1f8836c0f8a6cbac9f1eac98c9f1969ec877623fe0a0b72f373a27e9931c73e8,"<calc>38 · 9</calc><result>342</result>
+Відповідь: 342",21,False,"[{""expression"": ""38 · 9"", ""result"": ""342""}]",342
+ctrl00274,93544a3df9dae4aed4b716c7c5ebce108fdc4e0ba87449cc3a9da4ed696bce5c,"<calc>69 ÷ 3</calc><result>23</result>
+Відповідь: 23",20,False,"[{""expression"": ""69 ÷ 3"", ""result"": ""23""}]",23
+ctrl00275,23dbba2e927352222b1b0119a9fcaebc008ddbd2913a980cf8bd1ee4daaa7f07,"<calc>456 - 47</calc><result>409</result>
+Відповідь: 409",23,False,"[{""expression"": ""456 - 47"", ""result"": ""409""}]",409
+ctrl00276,b5538f7edf048b1b507d819da5f9feeb3b9d0fc19993b16d64862be97e7cbc22,"<calc>720 : 18</calc><result>40</result>
+Відповідь: 40",22,False,"[{""expression"": ""720 : 18"", ""result"": ""40""}]",40
+ctrl00277,bb73de13fb8747c4de3d2652908b554d23b5b5efa1714e072cc466db4de44869,"<calc>123 - 69</calc><result>54</result>
+Відповідь: 54",22,False,"[{""expression"": ""123 - 69"", ""result"": ""54""}]",54
+ctrl00278,dd1c548c376d1f1d1c7bfbc2573f82f6faa751ec5af387793532fa91a20d58ce,"<calc>316 - 202</calc><result>114</result>
+Відповідь: 114",24,False,"[{""expression"": ""316 - 202"", ""result"": ""114""}]",114
+ctrl00279,7769a6882c1755bb748340a61b538c42d271d2b4ba69a7b9bc46e137d9fe5344,"<calc>200 : 8</calc><result>25</result>
+Відповідь: 25",21,False,"[{""expression"": ""200 : 8"", ""result"": ""25""}]",25
+ctrl00280,94cc83239a3949c5d493db5f8f423ff4d886453262b1dea3c3b549a9172e65b4,"<calc>244 + 146</calc><result>390</result>
+<calc>390 - 118</calc><result>272</result>
+Відповідь: 272",39,False,"[{""expression"": ""244 + 146"", ""result"": ""390""}, {""expression"": ""390 - 118"", ""result"": ""272""}]",272
+ctrl00281,b409c6f34f2c7ef6b3f36a9693f0bee9859f915f0c9d642d9bc233bd2ab76d01,"<calc>44 + 56</calc><result>100</result>
+<calc>100 : 10</calc><result>10</result>
+Відповідь: 10",35,False,"[{""expression"": ""44 + 56"", ""result"": ""100""}, {""expression"": ""100 : 10"", ""result"": ""10""}]",10
+ctrl00282,0ce37b5433b911bd6760c60d5b0488aa1a9c606147320b29f12ade1ab85ff1fa,"<calc>10 · 23</calc><result>230</result>
+<calc>230 + 26</calc><result>256</result>
+Відповідь: 256",36,False,"[{""expression"": ""10 · 23"", ""result"": ""230""}, {""expression"": ""230 + 26"", ""result"": ""256""}]",256
+ctrl00283,9dd4313e31099818f211a8796451cc0e3819f94477fb0806d5b2762cd57d2521,"<calc>287 + 177</calc><result>464</result>
+<calc>464 - 252</calc><result>212</result>
+Відповідь: 212",39,False,"[{""expression"": ""287 + 177"", ""result"": ""464""}, {""expression"": ""464 - 252"", ""result"": ""212""}]",212
+ctrl00284,6fe2dd8d476ec9746cc089e81a48ab471d31ac9568dd3cee41fb1fa7b1958fc9,"<calc>689 - 186</calc><result>503</result>
+<calc>503 - 204</calc><result>299</result>
+Відповідь: 299",39,False,"[{""expression"": ""689 - 186"", ""result"": ""503""}, {""expression"": ""503 - 204"", ""result"": ""299""}]",299
+ctrl00285,31a2ca0bd836d57febdf175aebb50791ecb8fbfe3d4d64757979c7e71d5fe54a,"<calc>3 · 36</calc><result>108</result>
+<calc>108 + 20</calc><result>128</result>
+Відповідь: 128",35,False,"[{""expression"": ""3 · 36"", ""result"": ""108""}, {""expression"": ""108 + 20"", ""result"": ""128""}]",128
+ctrl00286,f42b120e52f60c68fb94e72b5826b68d0159793786407553ba4ca65dd8eee66b,"<calc>8 · 31</calc><result>248</result>
+<calc>248 + 42</calc><result>290</result>
+Відповідь: 290",35,False,"[{""expression"": ""8 · 31"", ""result"": ""248""}, {""expression"": ""248 + 42"", ""result"": ""290""}]",290
+ctrl00287,b84ee4532bbf829cce314dc71531cf2bd41e4d8a972478b6a21bbd8074a4062e,"<calc>596 - 178</calc><result>418</result>
+<calc>418 - 89</calc><result>329</result>
+Відповідь: 329",38,False,"[{""expression"": ""596 - 178"", ""result"": ""418""}, {""expression"": ""418 - 89"", ""result"": ""329""}]",329
+ctrl00288,28f2ba9d5bdec2db3e7e4d3e188920dce490de3358126833b5d9d6b66adeb370,"<calc>6 · 27</calc><result>162</result>
+<calc>162 + 25</calc><result>187</result>
+Відповідь: 187",35,False,"[{""expression"": ""6 · 27"", ""result"": ""162""}, {""expression"": ""162 + 25"", ""result"": ""187""}]",187
+ctrl00289,f1252410ced9bdadc7b1924c169ef4a09b3324ae58e6b90d3a8246c0208877a1,"<calc>450 + 106</calc><result>556</result>
+<calc>556 - 57</calc><result>499</result>
+Відповідь: 499",38,False,"[{""expression"": ""450 + 106"", ""result"": ""556""}, {""expression"": ""556 - 57"", ""result"": ""499""}]",499

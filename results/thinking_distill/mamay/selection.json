@@ -1,0 +1,10 @@
+{
+  "chosen_epoch": 5,
+  "n": 306,
+  "correct": 288,
+  "invalid": 0,
+  "accuracy": 0.9411764705882353,
+  "macro_skill_accuracy": 0.9480146290491119,
+  "coverage": 1.0,
+  "selection": "highest validation accuracy; earliest tie"
+}

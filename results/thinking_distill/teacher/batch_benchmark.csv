@@ -1,0 +1,7 @@
+batch,kv_gib,free_gib,fits,tokens_per_s,selected,prompt_tokens_sample
+4,1.43,6.93,True,38.9,False,205
+8,2.87,6.93,True,110.4,False,205
+12,4.3,6.93,True,163.3,False,205
+16,5.74,6.93,True,213.6,True,205
+24,8.6,6.93,False,,False,205
+32,11.47,6.93,False,,False,205

@@ -1,0 +1,39 @@
+{
+  "version": "08-local-v1",
+  "teacher": "Qwen/Qwen3-4B-Thinking-2507",
+  "teacher_revision": "768f209d9ea81521153ed38c47d515654e938aea",
+  "student_revisions": {
+    "gemma": "093f9f388b31de276ce2de164bdc2081324b9767",
+    "mamay": "d412311be458242624cf1206c0679fa2fd0defdb"
+  },
+  "settings": {
+    "epochs": 5,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "lr": 0.0001,
+    "batch": 1,
+    "accumulation": 16,
+    "max_length": 768,
+    "warmup_ratio": 0.05
+  },
+  "teacher_max_new": 2048,
+  "retry_max_new": 4096,
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20
+  },
+  "student_max_new": 512,
+  "split_sha256": {
+    "train.csv": "ce89e5cb626605e3596a0d65be01725f9f40524f562306a4284b1e9381332313",
+    "validation.csv": "6e0122d549ffad29a44e70de4d942581c914c2c795db253f17eaa93fc48eb604",
+    "validation_answers.csv": "4e1bc4db0f1458c20db7e1e1a03cc50656d5675f0ca48f721e1d276269b260b3"
+  },
+  "teacher_prompt": "Розв’яжи задачу українською мовою. Напиши короткі, послідовні математичні обчислення, без зайвих пояснень. Останній рядок: Відповідь: <число>. Десятковий дріб із крапкою, звичайний дріб нескоротний, без одиниць вимірювання.\n\nЗадача: {statement}",
+  "retry_prompt": "Перевір обчислення уважно. Наведи стислий розв’язок та обов’язково заверши рядком Відповідь: <число>, у потрібному числовому форматі.\n\nЗадача: {statement}",
+  "batch_policy": "largest batch whose full-length KV cache fits; retry batch scaled by max_new; halve on OOM",
+  "student_batch": 16,
+  "student_eval": "one base load per model, epoch adapters swapped",
+  "student_inference_dtype": "float32 (original 04)"
+}

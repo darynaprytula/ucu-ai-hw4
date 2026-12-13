@@ -1,0 +1,34 @@
+{
+  "start_adapter": "thinking_distill/gemma/adapter",
+  "examples_per_block": {
+    "replay": 1200,
+    "synthetic": 2400,
+    "error": 1200,
+    "tool": 1200
+  },
+  "per_epoch": 6000,
+  "curriculum": [
+    {
+      "replay": 0.5,
+      "synthetic": 0.3,
+      "error": 0.1,
+      "tool": 0.1
+    },
+    {
+      "replay": 0.35,
+      "synthetic": 0.25,
+      "error": 0.2,
+      "tool": 0.2
+    }
+  ],
+  "lr": 5e-05,
+  "warmup_ratio": 0.05,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "examples_per_step": 16,
+  "diagnostic_per_skill": 20,
+  "control_per_skill": 10,
+  "seed": 42,
+  "eval_batch": 16,
+  "max_new": 512
+}

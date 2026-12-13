@@ -1,0 +1,885 @@
+id,prompt_sha256,raw_output,generated_tokens,hit_token_limit,seconds_per_row,first_status,first_prediction,first_error,expression,answer_format,retry_output,retry_status,retry_prediction,retry_error,retry_tokens,source,prediction
+010e7b,885608ffe1030bd4573c502b76f916e49414d24a351ee9fd563cad1c87fa39ee,"Вираз: a = 93  
+b = 279  
+b / a  
+Формат: decimal",28,False,1.0923776249983348,ok,3,,"a = 93
+b = 279
+b / a",decimal,,,,,0,calculator,3
+015045,c3c9c5605b56dbf862fb04cd0d2e54cfdcc92b3a55b2d898da69649875fa2372,"Вираз: 8.3 + 2.8  
+Формат: decimal",19,False,1.0923776249983348,ok,11.1,,8.3 + 2.8,decimal,,,,,0,calculator,11.1
+02d631,f3e0e393bc21d6ea8ed2617d548a359ed982a1bb808c4d5bb1641e7ae201aabb,"Вираз: 10 * 60  
+Формат: integer",17,False,1.0923776249983348,ok,600,,10 * 60,integer,,,,,0,calculator,600
+02ebb8,69eb9797446e6c38a28e47541fc91b755a77fc3d6cfa689d3e02ce44e9daafb5,"Вираз: 19 * 99  
+Формат: integer",17,False,1.0923776249983348,ok,1881,,19 * 99,integer,,,,,0,calculator,1881
+02f0ee,c8aad2eea861addc1d8f79070abb0c962f851085ce425d03a69558d4d2b3d9a4,"Вираз: 806 + 827  
+Формат: integer",19,False,0.8266164750020835,ok,1633,,806 + 827,integer,,,,,0,calculator,1633
+039e25,4c51c194cbae5ca4efe03e091d20e771be806808370bc9105369bf99f0872116,"Вираз: 9.6 + 9.5  
+Формат: decimal",19,False,0.8266164750020835,ok,19.1,,9.6 + 9.5,decimal,,,,,0,calculator,19.1
+0412b9,d334c567790c660e903c80c4fcd7b90eeec593b3fe91657bb1a39974e0b1de1c,"Вираз: linear(5, -20, 0)
+Формат: integer",20,False,0.8266164750020835,ok,4,,"linear(5, -20, 0)",integer,,,,,0,calculator,4
+043f9f,7ee6328bfa8508e46c5f7e07a01542e173fc12b849bde9c2eab315dd8b989c6f,"Вираз: 93 * 56  
+Формат: integer",17,False,0.8266164750020835,ok,5208,,93 * 56,integer,,,,,0,calculator,5208
+0452cb,61095e1604a80470b4bcda68439f4e6a0e908a885faa80d4b4cacf2985be41ac,"Вираз: (12 * 100 + 34)
+Формат: integer
+
+Вираз: (12 * 100 + 34)
+Формат: integer",44,False,1.3175915249958052,ok,1234,,(12 * 100 + 34),integer,,,,,0,calculator,1234
+05458f,1c48605be33c7315e9135b9e780f64acfa63b265ff047bd8a33739bc1aa7bfc1,"Вираз: gcd(30, 54)  
+Формат: integer",19,False,1.3175915249958052,ok,6,,"gcd(30, 54)",integer,,,,,0,calculator,6
+06f304,3535919a0ea69b2e652e94a8cf47bf411b8916e983561d4d485fae8d83ba87c4,"Вираз: mean(24, 27, 26, 35)  
+Формат: decimal",27,False,1.3175915249958052,ok,28,,"mean(24, 27, 26, 35)",decimal,,,,,0,calculator,28
+080448,bac86839009adfba1fb698d103d861fb03dc743cf044c40ed7e9cfb3f48cb7da,"Вираз: h = 210 / 35  
+Формат: integer",20,False,1.3175915249958052,ok,6,,h = 210 / 35,integer,,,,,0,calculator,6
+0a1dc8,003aa8f5bf4e8b64772a6e3afb96427ab0ffcc5797dcf345f0fde0626523c30b,"Вираз: x = 386 + 335  
+Формат: integer",21,False,0.8474794499998097,ok,721,,x = 386 + 335,integer,,,,,0,calculator,721
+0b8366,1f481cc539a121dfece4a203efb28219760b18fa2a95c99a2bc7afff107c6eed,"Вираз: Fraction(1, 1000)
+Формат: fraction",19,False,0.8474794499998097,ok,1/1000,,"Fraction(1, 1000)",fraction,,,,,0,calculator,1/1000
+0dbb88,caf2278b6f67cf7cd7267eca98526c9a2e5d5c06bab4996d4fc1e24fc17c8705,"Вираз: 12.53 - 7.7  
+Формат: decimal",21,False,0.8474794499998097,ok,4.83,,12.53 - 7.7,decimal,,,,,0,calculator,4.83
+0eabf9,1759c2c57f39916c9902521d6c157109da46e8c26b92716b4b27253ae3da3946,"Вираз: 304 - 207  
+Формат: integer",19,False,0.8474794499998097,ok,97,,304 - 207,integer,,,,,0,calculator,97
+0ec0e2,a0da1b42a7b0c8d50a2a5aaf599c9ed9ade045140b527ade461ca02610db6e7e,"Вираз: 641 - 638  
+Формат: integer",19,False,0.8112893500001519,ok,3,,641 - 638,integer,,,,,0,calculator,3
+10481d,6e35717cfe1aaee6216619746e172e19bedabde6ac5c867d824dbb361ea23790,"Вираз: 25527 / 3  
+Формат: integer",19,False,0.8112893500001519,ok,8509,,25527 / 3,integer,,,,,0,calculator,8509
+11cb4e,dfe15835bb3f6618c170922774c276aba1e4d182bfa7839375aa1fc7abf2f43a,"Вираз: 9.8 + 6.5  
+Формат: decimal",19,False,0.8112893500001519,ok,16.3,,9.8 + 6.5,decimal,,,,,0,calculator,16.3
+1206be,7c219772395127eb80e0b71447eeb1386a07b75624af7053a05c9fe2e20d2e5a,"Вираз: 138 / 10  
+Формат: decimal",18,False,0.8112893500001519,ok,13.8,,138 / 10,decimal,,,,,0,calculator,13.8
+1447cc,e9063f42a3fadc04a9580a27632efea5e090c0526460d91f85438981a0252940,"Вираз: linear(1, 76, 369)  
+Формат: integer",23,False,1.6143730749972747,ok,293,,"linear(1, 76, 369)",integer,,,,,0,calculator,293
+146b10,8fa57719136efaffdcd48a2003448458ddc727c6f5290b673383d39a1c8c2fa8,"Вираз: gcd(12, 42)
+Формат: integer
+
+Вираз: a = 12 // gcd(12, 42)
+b = 42 // gcd(12, 42)
+b
+Формат: integer",60,False,1.6143730749972747,ok,7,,"a = 12 // gcd(12, 42)
+b = 42 // gcd(12, 42)
+b",integer,,,,,0,calculator,7
+158a59,284ac5a9a37378b9ef4af954c70e517930598d978a31ad5c5bbb35518527af30,"Вираз:  
+a = 12 * 4  
+b = a + 20  
+b  
+
+Формат: integer",32,False,1.6143730749972747,ok,68,,"a = 12 * 4
+b = a + 20
+b",integer,,,,,0,calculator,68
+160098,3e2e678785a80761b353ad914d5eeaebf5494e0bd342a679b2aa7c1e85872f07,"Вираз: 170 * 0.4  
+Формат: decimal",19,False,1.6143730749972747,ok,68,,170 * 0.4,decimal,,,,,0,calculator,68
+16a3d8,0b6949910a42f09f33fb549a49b2668d699d93bc5004f4825714e333b5f502a3,"Вираз: a = 104 / 2  
+Формат: decimal",19,False,2.3772346249970724,ok,52,,a = 104 / 2,decimal,,,,,0,calculator,52
+1878c0,80bf9d1ae20ef3e174b13fc5835d0870a507f0f902b2de583933af6f4d815b98,"Вираз: 61 + 11 * 7  
+Формат: integer  
+
+Пояснення:  
+1. Спочатку виконуємо множення: 11 × 7 = 77.  
+2. Додаємо 61 до отриманого результату: 61 + 77 = 138.  
+
+Вираз: 61 + 11 * 7  
+Формат: integer",99,False,2.3772346249970724,ok,138,,61 + 11 * 7,integer,,,,,0,calculator,138
+193a1d,b4569f5d4b9e299c73452926e59989b9fc212136847834b771014347b6350612,"Вираз: gcd(18, 27)  
+Формат: integer",19,False,2.3772346249970724,ok,9,,"gcd(18, 27)",integer,,,,,0,calculator,9
+19ba38,88a0938fc50c33450f2df535c8a18c5c3cdacaa41710d6b4c07f4a443ad68cb3,"Вираз: mean(25, 29, 18)  
+Формат: decimal",23,False,2.3772346249970724,ok,24,,"mean(25, 29, 18)",decimal,,,,,0,calculator,24
+19cada,2989e20ebf61f27fff43e543f9c1d66fdb49144059c087f260824c29e5c2e9ba,"Вираз: 88 * 72  
+Формат: integer",17,False,2.3711803250043886,ok,6336,,88 * 72,integer,,,,,0,calculator,6336
+1a6688,a9e54ecbb5a5bcb203180bbfe7d93e7f66a6e678a866e013d42032166bf34c23,"Вираз: lcm(40, 32)  
+Формат: integer",19,False,2.3711803250043886,ok,160,,"lcm(40, 32)",integer,,,,,0,calculator,160
+1b37ca,0f67caaf00ba403fd4e0f4261cfa0acb0c346c5110760c125b8fd828a6074225,"Вираз: 850 - 244  
+Формат: integer",19,False,2.3711803250043886,ok,606,,850 - 244,integer,,,,,0,calculator,606
+1b3aaf,40230eadf390dd5e3dfc368ee60a28407a4c080636d2906211fdd9db93a75337,"Вираз: 49 + 14 * 5  
+Формат: integer  
+
+Пояснення:  
+1. Спочатку виконуємо множення: 14 × 5 = 70.  
+2. Додаємо 49 до отриманого результату: 49 + 70 = 119.  
+
+Вираз: 49 + 14 * 5  
+Формат: integer",99,False,2.3711803250043886,ok,119,,49 + 14 * 5,integer,,,,,0,calculator,119
+1bd785,62c94be3f5b43cd748325f889872d01aa5ca66da2c626e8ab1fdc0b63dd3d195,"Вираз:  
+a = 5 * 22  
+b = a - 22  
+b  
+
+Формат: integer",32,False,1.2596753999969224,ok,88,,"a = 5 * 22
+b = a - 22
+b",integer,,,,,0,calculator,88
+1c3e16,aab33964113a4880518101f147ca825d7e538caf794bb6d9505ea975584921e1,"Вираз: gcd(48, 112)  
+Формат: integer",20,False,1.2596753999969224,ok,16,,"gcd(48, 112)",integer,,,,,0,calculator,16
+1cf65d,94d49980580d315f82b79ae043e139e8945a39de1a663c33e16693a3f0aa85c4,"Вираз: a = 36 // 5  
+Формат: integer",18,False,1.2596753999969224,ok,7,,a = 36 // 5,integer,,,,,0,calculator,7
+1d244a,fff4a9815dd1654d496a0bdd93c453b4ca18bff8c2631b9b5ee2281ce685a68a,"Вираз:  
+a = 625  
+b = a - 89  
+c = b - 209  
+c  
+
+Формат: integer",40,False,1.2596753999969224,ok,327,,"a = 625
+b = a - 89
+c = b - 209
+c",integer,,,,,0,calculator,327
+1d88e6,e2abf53e972615ccffbbb8abbf9f1169e02eb10d82cf65342edea2816a7ea618,"Вираз: a = 114 // 8  
+Формат: integer",19,False,0.8478937749969191,ok,14,,a = 114 // 8,integer,,,,,0,calculator,14
+1e64d8,96d174da3df309d412c1636a737f4d8e60116e184dcb3728e6d9cca032fffb41,"Вираз: 4 * 10 + 4  
+Формат: integer",19,False,0.8478937749969191,ok,44,,4 * 10 + 4,integer,,,,,0,calculator,44
+1eef61,de7852e17ebc08aaae0bc06b7df73d96a7b0894c687bf0d46456a2b58351abe8,"Вираз: 110 - 18 * 3  
+Формат: integer",21,False,0.8478937749969191,ok,56,,110 - 18 * 3,integer,,,,,0,calculator,56
+1f3c42,5608ddd1039f2ebce820e5fa70a559713b8cf6e93dd11f8c37b939a21d6ced4c,"Вираз: 139 + 524  
+Формат: integer",19,False,0.8478937749969191,ok,663,,139 + 524,integer,,,,,0,calculator,663
+202cb1,a65be3aaa2f74f83ad5b84f1d1fecb2da2db4ffde03e4677a9bc1e348e4f144e,"Вираз: 75 * 23  
+Формат: integer",17,False,0.8877827750038705,ok,1725,,75 * 23,integer,,,,,0,calculator,1725
+208e7c,365d06239fcfe3407a43946409719c8b0736e6a3622719682f5d6490875b7f02,"Вираз: a = 98 // 5  
+Формат: integer",18,False,0.8877827750038705,ok,19,,a = 98 // 5,integer,,,,,0,calculator,19
+212751,6923274ee3c9276a0f539f13ff6bfc3f11c5173fd1d3e289c4b5c2b632a1a837,"Вираз: linear(9, 0, 207)  
+Формат: integer",22,False,0.8877827750038705,ok,23,,"linear(9, 0, 207)",integer,,,,,0,calculator,23
+236204,26b6070fb77442accf05a751e1809100c32023808fd3b34efe816ed20aba0296,"Вираз: 12 * 2 * 4  
+Формат: integer",19,False,0.8877827750038705,ok,96,,12 * 2 * 4,integer,,,,,0,calculator,96
+24921c,4935bf27348ebd097ee49427ac26b5e20d570f57610da17a870383de04eb7c97,"Вираз: gcd(4, 16)
+Формат: integer
+
+Вираз: a = 4 // gcd(4, 16)
+b = 16 // gcd(4, 16)
+b
+Формат: integer",56,False,1.536375900002895,ok,4,,"a = 4 // gcd(4, 16)
+b = 16 // gcd(4, 16)
+b",integer,,,,,0,calculator,4
+2650b3,b3339f198fb2c65d0cb3267f2e1a4486fe6fc9849e61490ae5ca0a464b6b1c6b,"Вираз: 2**3 + 3  
+Формат: integer",17,False,1.536375900002895,ok,11,,2**3 + 3,integer,,,,,0,calculator,11
+273210,5bda1506f6d6c87d1853d80991ed7496017fbded8d6e87274e66431838bd1ad4,"Вираз: 11.23 - 6.4  
+Формат: decimal",21,False,1.536375900002895,ok,4.83,,11.23 - 6.4,decimal,,,,,0,calculator,4.83
+283a75,6f9272451a51a95c0a007a29881adae140544b2251dacde31a145e445497bc24,"Вираз: a = 124 / 4  
+Формат: integer",19,False,1.536375900002895,ok,31,,a = 124 / 4,integer,,,,,0,calculator,31
+28c333,8f71ce318949afbfb8ff34d4d8df87a8684c0190ec21eb015b3fe8df132735aa,"Вираз: 4**4 - 15  
+Формат: integer",18,False,1.00152802500088,ok,241,,4**4 - 15,integer,,,,,0,calculator,241
+2c19d5,87c02e5e35f91b88123f9dd46046b5f66b80c5bf53de1a2a3b4159c71d0a76b7,"Вираз: 2 * 10
+Формат: integer",15,False,1.00152802500088,ok,20,,2 * 10,integer,,,,,0,calculator,20
+2c718e,c2db86ce05feefe10b1369b1cb63cb7da4bc040f042fe224c099f805a6ed6710,"Вираз: h = 280 / 70  
+Формат: integer",20,False,1.00152802500088,ok,4,,h = 280 / 70,integer,,,,,0,calculator,4
+2dd9de,66abb4315cdc86d16fd741879ede2e7eced6841354de212e52554e2043039f5a,"Вираз: a = 4  
+b = a ** 3  
+b  
+Формат: integer",25,False,1.00152802500088,ok,64,,"a = 4
+b = a ** 3
+b",integer,,,,,0,calculator,64
+2dfcde,99f939743dc1f0d66595d80a97e93110b77b4abe50be50cc1a50f841429a6ad2,"Вираз: a = 346 // 12  
+Формат: integer",20,False,0.9058013500034576,ok,28,,a = 346 // 12,integer,,,,,0,calculator,28
+2edc49,6b2b455f6e8b959db23ed2b5d28c66f1bc370b642dc4c6cecc7a41360b609129,"Вираз: 3.5 + 1.9  
+Формат: decimal",19,False,0.9058013500034576,ok,5.4,,3.5 + 1.9,decimal,,,,,0,calculator,5.4
+2f4d87,096dc1464162e2b4a33a6c6d53ee5a50ee859b1d4a3da476275797a9f24feabe,"Вираз: a = 41 * 11  
+Формат: integer",19,False,0.9058013500034576,ok,451,,a = 41 * 11,integer,,,,,0,calculator,451
+2f8e45,104eb565f6511da8db18f1c8f7752fe80eb9e19927adaa409c7984c6d7dc5e64,"Вираз: linear(12, 0, 324)  
+Формат: integer",23,False,0.9058013500034576,ok,27,,"linear(12, 0, 324)",integer,,,,,0,calculator,27
+2f9e09,c5978ee4226a52603da0f9a7d93938cf068a5bb2e3e0d94bb075212131ba5790,"Вираз: 7.5 + 8.6  
+Формат: decimal",19,False,0.9499353499995777,ok,16.1,,7.5 + 8.6,decimal,,,,,0,calculator,16.1
+2fec42,593478eae6bc7fa6c09f06026b2c3eed04a4728eb56a66023e7d09cfd0a90634,"Вираз: 943 - 258  
+Формат: integer",19,False,0.9499353499995777,ok,685,,943 - 258,integer,,,,,0,calculator,685
+30092c,2c2141bf673b0a2473bc66ce677ab1a8e316900a0eaff0f4e09987d1efd9ae95,"Вираз: round_school(744 * 0.75, 0)
+Формат: decimal",26,False,0.9499353499995777,ok,558,,"round_school(744 * 0.75, 0)",decimal,,,,,0,calculator,558
+301d28,bdceee4cca0dc100ef21ef6f862c4fa49ec082dbb46e82cd2f7278cc927371b4,"Вираз: sqrt(529)  
+Формат: integer",16,False,0.9499353499995777,ok,23,,sqrt(529),integer,,,,,0,calculator,23
+306daf,050b5fad0d707c4a753c6e7859a651e4cf831ce81966faadaa4b0d810edd6786,"Вираз: (148 / 20) * 100  
+Формат: integer",24,False,0.9234047999998438,ok,740,,(148 / 20) * 100,integer,,,,,0,calculator,740
+30e614,72b74af2fc97d9544acbec3ba42d4e1dcd368847248c1fd69220ad57532ad5ba,"Вираз: h = 640 / 80  
+Формат: integer",20,False,0.9234047999998438,ok,8,,h = 640 / 80,integer,,,,,0,calculator,8
+31cd1f,9362a6550852987a63aadd47bb7cf7ff273a9df138e35314fe653d1db4672914,"Вираз: linear(1, 79, 148)  
+Формат: integer",23,False,0.9234047999998438,ok,69,,"linear(1, 79, 148)",integer,,,,,0,calculator,69
+320be3,17c49729ac16623fc38684d4af70dbdd11692b24ab88c26a5c63ce7c70943f58,"Вираз: 2.8 + 9.3  
+Формат: decimal",19,False,0.9234047999998438,ok,12.1,,2.8 + 9.3,decimal,,,,,0,calculator,12.1
+32ec90,d126eccf09f0460aea4dffdb54fde3e7300f9326c1bcf96c9ebc57b7bbd4c138,"Вираз: linear(1, 128, 162)  
+Формат: integer",24,False,0.9593515500018839,ok,34,,"linear(1, 128, 162)",integer,,,,,0,calculator,34
+330d80,f8b6bcc8d7e5c61e059ae490cc513990eb10e6dcb00eb7272182aa7b9b8d1661,"Вираз: linear(11, 88, 0)
+Формат: integer",21,False,0.9593515500018839,ok,-8,,"linear(11, 88, 0)",integer,,,,,0,calculator,-8
+338cf0,03d6081e57bd10e8c877f125279a83ccbb6f4c3a356480dc39f9b8e231885890,"Вираз: (4 * 7) + 8  
+Формат: integer",19,False,0.9593515500018839,ok,36,,(4 * 7) + 8,integer,,,,,0,calculator,36
+35c49c,ce3ace3e1fa74157508795b8465d03fdc3afbe1d03142f7d06f748548c9d4d33,"Вираз: 25 * 10
+Формат: integer",16,False,0.9593515500018839,ok,250,,25 * 10,integer,,,,,0,calculator,250
+3630bd,cb711f489d33c8770360c8e10ea374221e9843650ed593906a70a1f2dcc0f880,"Вираз: a = 81 // 8  
+Формат: integer",18,False,0.8663674749986967,ok,10,,a = 81 // 8,integer,,,,,0,calculator,10
+375235,52f0d3d0c837598f24cfc86c1cfe9bf5f45def65d1cb1d5c065a912781536201,"Вираз: a = 3 * 7  
+Формат: integer",17,False,0.8663674749986967,ok,21,,a = 3 * 7,integer,,,,,0,calculator,21
+395869,ed1d39fda85ec9a2aca64c05f4a2ca04d69f3b5e1e586570657793adda33196e,"Вираз: 10 * 8 * 6  
+Формат: integer",19,False,0.8663674749986967,ok,480,,10 * 8 * 6,integer,,,,,0,calculator,480
+3982db,2a9d158b82f6b2f870507ca56cf83db7d294a8d639ea240b31382c41adeb3e8f,"Вираз: 11.36 - 9.2  
+Формат: decimal",21,False,0.8663674749986967,ok,2.16,,11.36 - 9.2,decimal,,,,,0,calculator,2.16
+3a4a7d,801d4aef8048d94d4d44c88f3ecab77247c9ac92629b8e8fb596223d7048af4f,"Вираз: (17 * 60) + 37  
+Формат: integer",22,False,1.0651766000009957,ok,1057,,(17 * 60) + 37,integer,,,,,0,calculator,1057
+3c981c,faaaf377161f7faa0f4335c2f36ac32c2ae698fbb46ee6e8338cae2f2c9fba68,"Вираз: gcd(80, 112)  
+Формат: integer",20,False,1.0651766000009957,ok,16,,"gcd(80, 112)",integer,,,,,0,calculator,16
+3f592f,53539fdf3b24a6564979971772a495fc8b39594dd2da6fd1bf9a26bbbe750da4,"Вираз: round_school(192 * 0.75, 0)
+Формат: decimal",26,False,1.0651766000009957,ok,144,,"round_school(192 * 0.75, 0)",decimal,,,,,0,calculator,144
+40b217,8dafc39a1625520f77dd88269ae1f512016ad0ddf45a294a800cf6201d0d91d9,"Вираз: mean(20, 23, 16, 17, 29)  
+Формат: decimal",31,False,1.0651766000009957,ok,21,,"mean(20, 23, 16, 17, 29)",decimal,,,,,0,calculator,21
+426438,d2c872e820fcca44632abbc1aa1a8b35f56921c80ad1e443490474250f6df309,"Вираз: a = 121 // 9  
+Формат: integer",19,False,1.2648736749979435,ok,13,,a = 121 // 9,integer,,,,,0,calculator,13
+44c5dd,9af62472821b89d4e85235ebef1511bc6da0ad7aa4b314fd2ef14f44c9583bf3,"Вираз: 72 - 8 * 5  
+Формат: integer",19,False,1.2648736749979435,ok,32,,72 - 8 * 5,integer,,,,,0,calculator,32
+452383,a83692ddd6c5b0279b1e306a7035e98be328ca39e0cf28062dc72a9bf5dcdec8,"Вираз:  
+a = 563  
+b = a - 273  
+c = b - 223  
+c  
+
+Формат: integer",41,False,1.2648736749979435,ok,67,,"a = 563
+b = a - 273
+c = b - 223
+c",integer,,,,,0,calculator,67
+458a92,b0bebc361a307d971feae376d3985f986c6171242de1b18df61fff67ec6613bf,"Вираз: (11 * 60) + 8  
+Формат: integer",21,False,1.2648736749979435,ok,668,,(11 * 60) + 8,integer,,,,,0,calculator,668
+45e8f7,7d2366a2ecc18ff9c86ce633d8846e0563f28876540748388a1ffdb3f328781a,"Вираз: 17.12 - 1.4  
+Формат: decimal",21,False,1.3225301250058692,ok,15.72,,17.12 - 1.4,decimal,,,,,0,calculator,15.72
+46af8c,417a44182d822859f357e48ed70e276f9e708dce3901cd4ae3db6a8ce4c2fff5,"Вираз: round_school(22435, -2)  
+Формат: integer",23,False,1.3225301250058692,ok,22400,,"round_school(22435, -2)",integer,,,,,0,calculator,22400
+47694d,a8210286744969d99369921dc1fb20f54c58ca619fb8687a14f7e76352376510,"Вираз: round_school(988.3 * 1000, 0)  
+Формат: decimal",29,False,1.3225301250058692,ok,988300,,"round_school(988.3 * 1000, 0)",decimal,,,,,0,calculator,988300
+484e90,23d573f50294d835caa741d54f45b404676170e99df5377ed91da84a32d88740,"Вираз: a = 32 // 3  
+b = a  
+c = b  
+d = a % 3  
+e = c + d  
+Формат: integer",43,False,1.3225301250058692,ok,11,,"a = 32 // 3
+b = a
+c = b
+d = a % 3
+e = c + d",integer,,,,,0,calculator,11
+48d459,f17da5c94a5ca83118262d6c98513397489549eedb22ae860855855e58324f47,"Вираз: mean(45, 48, 43, 32)  
+Формат: decimal",27,False,0.9715543749989592,ok,42,,"mean(45, 48, 43, 32)",decimal,,,,,0,calculator,42
+498893,8e1cb3f0421a2228a665699480fa4bedc0e2b28138f6136b44f9a0e5e362217f,"Вираз: 464 + 299  
+Формат: integer",19,False,0.9715543749989592,ok,763,,464 + 299,integer,,,,,0,calculator,763
+4a2052,38a02c1bd75f8825bdd8e640f4ef8de67d3633dc96d10c47bc37ef9800c8e14a,"Вираз: 801 - 209  
+Формат: integer",19,False,0.9715543749989592,ok,592,,801 - 209,integer,,,,,0,calculator,592
+4a939d,8cb5f6f0a999ff0df4a0e98f2267d819cf6464bf33089f11a1ba3d79d6d8b5af,"Вираз: a = 193 // 8  
+Формат: integer",19,False,0.9715543749989592,ok,24,,a = 193 // 8,integer,,,,,0,calculator,24
+4b5c1a,69042316978a4ead356bfc0c15537b731884fcb74414b89d82197be7641dc0ba,"Вираз: 339 + 612  
+Формат: integer",19,False,0.9836956250001094,ok,951,,339 + 612,integer,,,,,0,calculator,951
+4ba535,1d3726f23f518396cb4a08a7c3be99f4bd7759dc0fe0d1556f98595ef46d50e5,"Вираз: 54 % 4  
+Формат: integer",16,False,0.9836956250001094,ok,2,,54 % 4,integer,,,,,0,calculator,2
+4bcb0e,6faf40ab6130841c47dda4f5c261babfeefb121189c51a17f110e30ab97dc16f,"Вираз: (17 * 60) + 46  
+Формат: integer",22,False,0.9836956250001094,ok,1066,,(17 * 60) + 46,integer,,,,,0,calculator,1066
+4c180e,8a0af5210c0b89006c746c5d9a10f7e1d8821fee433623dae05c60cfe114b75a,"Вираз: mean(19, 20, 12, 13)  
+Формат: decimal",27,False,0.9836956250001094,ok,16,,"mean(19, 20, 12, 13)",decimal,,,,,0,calculator,16
+4c2249,941c3986aa1c98c2fab79906a973e0c2891f8fd2e85906c7b30648ff951b3e39,"Вираз: (372 % 2 == 0) + (215 % 2 == 0) + (894 % 2 == 0) + (513 % 2 == 0) + (244 % 2 == 0) + (983 % 2 == 0) + (318 % 2 == 0) + (257 % 2 == 0)  
+Формат: integer",105,False,2.515547750001133,ok,4,,(372 % 2 == 0) + (215 % 2 == 0) + (894 % 2 == 0) + (513 % 2 == 0) + (244 % 2 == 0) + (983 % 2 == 0) + (318 % 2 == 0) + (257 % 2 == 0),integer,,,,,0,calculator,4
+4d52f4,a51d013384b7b12ea25420bc7819fcc1a7e33a288224bee85e823d1042335f12,"Вираз: a = 13 * 8  
+b = 19 * 8  
+c = a + b  
+Формат: integer",35,False,2.515547750001133,ok,256,,"a = 13 * 8
+b = 19 * 8
+c = a + b",integer,,,,,0,calculator,256
+4dd75f,b6899b5ff7227d86048a37ec976d2f1b70916838d60ea7e626b4a055700a5f3b,"Вираз: 74 + 6 * 3  
+Формат: integer  
+
+Пояснення:  
+1. Спочатку виконуємо множення: 6 × 3 = 18.  
+2. Додаємо результат до 74: 74 + 18 = 92.  
+
+Вираз: 74 + 6 * 3  
+Формат: integer",92,False,2.515547750001133,ok,92,,74 + 6 * 3,integer,,,,,0,calculator,92
+4f54cf,65bfa66fe08a2528d5774987db99502283ebdd91348503f72dace8cadd1e6cfd,"Вираз: round_school(0.076 * 100, 2)  
+Формат: decimal",28,False,2.515547750001133,ok,7.6,,"round_school(0.076 * 100, 2)",decimal,,,,,0,calculator,7.6
+501430,c763fe7fce5401bcca81cfc213169069663b8ae57e108fcbf8cc0e1ec925068d,"Вираз: h = 240 / 30  
+Формат: integer",20,False,0.9698663250019308,ok,8,,h = 240 / 30,integer,,,,,0,calculator,8
+506210,15f08431918fc3375a5187efbd76d06154f9afc138ed8c66a2e4f63093d870c8,"Вираз: mean(40, 42, 47)  
+Формат: decimal",23,False,0.9698663250019308,ok,43,,"mean(40, 42, 47)",decimal,,,,,0,calculator,43
+50e98d,79613f21cb7ceab7c970b1a54f5a4049d3ee4ad369006fafddb7600bec13d261,"Вираз: 254 - 147  
+Формат: integer",19,False,0.9698663250019308,ok,107,,254 - 147,integer,,,,,0,calculator,107
+52cdc0,4257e11e61fdc3f4c0c3a7b8da37938f38be223cef10231778500af16ab2e947,"Вираз: (13 * 1000) + 700  
+Формат: integer",25,False,0.9698663250019308,ok,13700,,(13 * 1000) + 700,integer,,,,,0,calculator,13700
+5366ec,9917e252549ffbd73e9a0812ecc8f8c79285220c19e7a4c9ad1f3025ca1508ec,"Вираз: 600 - 281  
+Формат: integer",19,False,0.8269018249993678,ok,319,,600 - 281,integer,,,,,0,calculator,319
+538689,74bed6f80fbef57d9efeb2e58904615ee8cb4021a7be7ab908a90f05630e44aa,"Вираз: a = 145 // 12  
+Формат: integer",20,False,0.8269018249993678,ok,12,,a = 145 // 12,integer,,,,,0,calculator,12
+549813,6663c8acb4c8342c8cd26c989c338e6598057e4f358d61a6ee231ef3de8bef97,"Вираз: 1518 / 3  
+Формат: integer",18,False,0.8269018249993678,ok,506,,1518 / 3,integer,,,,,0,calculator,506
+571635,c2f76b7f827d54e6c27a2ffddb5369d5ee7e350e19a4e5b08bc8afa200970d69,"Вираз: 18 ** 2  
+Формат: integer",16,False,0.8269018249993678,ok,324,,18 ** 2,integer,,,,,0,calculator,324
+573bd1,4a7e57828459777084ff631f220b4bce003094eb8fd3ff9ee21158d2a74f8144,"Вираз: 8 * 4 * 3  
+Формат: integer",18,False,2.3048741499951575,ok,96,,8 * 4 * 3,integer,,,,,0,calculator,96
+579dec,0f6600287621cdca7f37559f5458dd1c024f1e13b441e2e27c983cab5066c9cb,"Вираз: x = 308 + 64  
+Формат: integer",20,False,2.3048741499951575,ok,372,,x = 308 + 64,integer,,,,,0,calculator,372
+57c7f4,95f79c21837f5bac0cf2ad33cd3c28c1216fa8871160adfb9ec0ff1afddaa74d,"Вираз: gcd(150, 165)
+Формат: integer
+
+Вираз: a = 150
+b = 165
+c = gcd(a, b)
+d = a // c
+Формат: integer
+
+Вираз: a = 150
+b = 165
+c = gcd(a, b)
+d = a // c
+Формат: integer",94,False,2.3048741499951575,ok,10,,"a = 150
+b = 165
+c = gcd(a, b)
+d = a // c",integer,,,,,0,calculator,10
+581dc2,18c25813d6502da9a29fcee9fa863009cfe194181991c3a7dcc94744709ff009,"Вираз: (11 * 60) + 13  
+Формат: integer",22,False,2.3048741499951575,ok,673,,(11 * 60) + 13,integer,,,,,0,calculator,673
+582ad4,cbf0c527628103b00b6337cbd44cfcc5c774dcca976e28f427ee6b6a5ebdd988,"Вираз: linear(1, 23, 40)  
+Формат: integer",22,False,0.8751704000023892,ok,17,,"linear(1, 23, 40)",integer,,,,,0,calculator,17
+5b3158,e5cfc9ee3d3210204619fb8cfe3006fcfad1231114765a232903e050f5a33174,"Вираз: lcm(36, 45)  
+Формат: integer",19,False,0.8751704000023892,ok,180,,"lcm(36, 45)",integer,,,,,0,calculator,180
+5b9a38,5ad561edcd9c514dcf6ac56af5898040b446f3dea47be54a4fb7bd153978dcdd,"Вираз: gcd(70, 30)  
+Формат: integer",19,False,0.8751704000023892,ok,10,,"gcd(70, 30)",integer,,,,,0,calculator,10
+5bd247,b80e22b896d2dc257f9a637c9fc57bd104aeee4039326c4ad45a5ca0c05b6da0,"Вираз: 616 / 2  
+Формат: integer",17,False,0.8751704000023892,ok,308,,616 / 2,integer,,,,,0,calculator,308
+5c0dc6,babbc1e77974435a6de8bdadc096bc20a2c36dffea4a899dae08a2710d2d986f,"Вираз: a = 78 * 6  
+b = 56 * 6  
+c = a + b  
+Формат: integer",35,False,1.2017304000037257,ok,804,,"a = 78 * 6
+b = 56 * 6
+c = a + b",integer,,,,,0,calculator,804
+5d64fb,0e0753f75fe6eb883d3bf0150b5a89330d362032b164a0264c6121906497472c,"Вираз: 12 * 4  
+Формат: integer",16,False,1.2017304000037257,ok,48,,12 * 4,integer,,,,,0,calculator,48
+5e933f,6d32faef4763562258219ffcd26576f5a067cc4a6ed7f33afd8ca00c4ac60103,"Вираз: 100 - 14 * 7  
+Формат: integer",21,False,1.2017304000037257,ok,2,,100 - 14 * 7,integer,,,,,0,calculator,2
+5ec8df,994dc44c5d02c4d4265f693fe49f80a894098400302271454f8ea6322d61f889,"Вираз: x = 12 * 27  
+Формат: integer",19,False,1.2017304000037257,ok,324,,x = 12 * 27,integer,,,,,0,calculator,324
+5fc816,2bfc3464cedb0f89cfb16fdf579e08b8d84af65343a9e72aebcd436a3b5e9267,"Вираз: 655 - 249  
+Формат: integer",19,False,0.9453163250000216,ok,406,,655 - 249,integer,,,,,0,calculator,406
+5ff31b,30e5d94e697bb7e7eca3a6d0a4021217845dbfddd39f50098e8713cbaa6acb9f,"Вираз: (16 * 100 + 3) * 100
+Формат: integer",26,False,0.9453163250000216,ok,160300,,(16 * 100 + 3) * 100,integer,,,,,0,calculator,160300
+60581c,c4c5d1db8fbcf2ce4fd416f9e4e824589f418456edf54551c09a991d924962ab,"Вираз: 558 + 495  
+Формат: integer",19,False,0.9453163250000216,ok,1053,,558 + 495,integer,,,,,0,calculator,1053
+61b1c6,eccdfc4353338bf8515ab56c1061ee4da85afb95e3963cc615c1c6f515495431,"Вираз: round_school(622371, -2)  
+Формат: integer",24,False,0.9453163250000216,ok,622400,,"round_school(622371, -2)",integer,,,,,0,calculator,622400
+61d188,a2012e6fdb4230438fe9c9609c614d8698703c525e8dd87c0ab609d176f64fd3,"Вираз: (692 - 282)
+Формат: integer",19,False,0.8290621999985888,ok,410,,(692 - 282),integer,,,,,0,calculator,410
+637c11,4507a791077c1b9c31855b034ece4349a10ae8b7083e2d218a7ad3c695a45399,"Вираз: 604 / 2  
+Формат: integer",17,False,0.8290621999985888,ok,302,,604 / 2,integer,,,,,0,calculator,302
+63989a,4d438515ab70b0abf04ab1e3f7a5e421c86899de3aca0c4a95724db828ae2259,"Вираз: 942 - 729  
+Формат: integer",19,False,0.8290621999985888,ok,213,,942 - 729,integer,,,,,0,calculator,213
+63a362,262758bae066d18fdb51816962f44f121f02cb4fa51ea603d8de0497c6d601a7,"Вираз: 244 * 42  
+Формат: integer",18,False,0.8290621999985888,ok,10248,,244 * 42,integer,,,,,0,calculator,10248
+650f9d,d3dccc8cdd893206f7dbda61b912a9413ef7e29b3630dcc0d5b9306b74c85c5c,"Вираз: round_school(552 * 0.25, 0)
+Формат: decimal",26,False,2.5288236499982304,ok,138,,"round_school(552 * 0.25, 0)",decimal,,,,,0,calculator,138
+65678a,3a5b7158acaf8464c95382f259c8f7ce41aeaaf40b32a51d368fedf2213bf746,"Вираз: 350 * 0.2  
+Формат: decimal",19,False,2.5288236499982304,ok,70,,350 * 0.2,decimal,,,,,0,calculator,70
+6933df,5ca2e4a59fb8a2480fa9ef0983c403eea3735bbe2f022fba2740a50425086712,"Вираз: sqrt(9)  
+Формат: integer",14,False,2.5288236499982304,ok,3,,sqrt(9),integer,,,,,0,calculator,3
+69fd7f,a7e81c89ad4bd787e55679e8b53bc5bb9fcc16c809a1e115cefa81af85628584,"Вираз: (725 % 5 == 0) + (157 % 5 == 0) + (777 % 5 == 0) + (355 % 5 == 0) + (890 % 5 == 0) + (684 % 5 == 0) + (422 % 5 == 0) + (781 % 5 == 0)  
+Формат: integer",105,False,2.5288236499982304,ok,3,,(725 % 5 == 0) + (157 % 5 == 0) + (777 % 5 == 0) + (355 % 5 == 0) + (890 % 5 == 0) + (684 % 5 == 0) + (422 % 5 == 0) + (781 % 5 == 0),integer,,,,,0,calculator,3
+6a24b2,d02543a713ec12d5fde194528f872f90e3840eafc800281bd9adaf04aecabb04,"Вираз: 126 - 12 * 7  
+Формат: integer",21,False,1.0276905249993433,ok,42,,126 - 12 * 7,integer,,,,,0,calculator,42
+6aad3d,6cb18ac9992187bddc48ec81179ae6b29d4d51fc74e0262affd9ef0f8825bb3a,"Вираз: 2 * 100
+Формат: integer",16,False,1.0276905249993433,ok,200,,2 * 100,integer,,,,,0,calculator,200
+6c34a5,1499a8c8b76d8aea1e71e3e6d9db8646c337df4301a381649d2bde5528c95b18,"Вираз: mean(24, 27, 30, 35)  
+Формат: decimal",27,False,1.0276905249993433,ok,29,,"mean(24, 27, 30, 35)",decimal,,,,,0,calculator,29
+6d46c6,3dc6b73e7b4290676dbc7d382e368c0483c7684f2a55a43e38f9d68fced824d8,"Вираз: 6.954 * 10  
+Формат: decimal",20,False,1.0276905249993433,ok,69.54,,6.954 * 10,decimal,,,,,0,calculator,69.54
+6e35de,b51d73a99f17d0150d6b0fde50557a3cfc7cb9a8b7aedbbf4a718a688d9a7481,"Вираз: (193 % 10 == 0) + (380 % 10 == 0) + (784 % 10 == 0) + (805 % 10 == 0) + (261 % 10 == 0) + (778 % 10 == 0) + (470 % 10 == 0) + (319 % 10 == 0)  
+Формат: integer",113,False,2.683514225005638,ok,2,,(193 % 10 == 0) + (380 % 10 == 0) + (784 % 10 == 0) + (805 % 10 == 0) + (261 % 10 == 0) + (778 % 10 == 0) + (470 % 10 == 0) + (319 % 10 == 0),integer,,,,,0,calculator,2
+6f797e,4240371c9b25e32dc443b54ed980bc58051f812fa80614447b9f732cf45eeeed,"Вираз: (428 % 5 == 0) + (145 % 5 == 0) + (855 % 5 == 0) + (464 % 5 == 0) + (367 % 5 == 0) + (745 % 5 == 0) + (520 % 5 == 0) + (997 % 5 == 0)  
+Формат: integer",105,False,2.683514225005638,ok,4,,(428 % 5 == 0) + (145 % 5 == 0) + (855 % 5 == 0) + (464 % 5 == 0) + (367 % 5 == 0) + (745 % 5 == 0) + (520 % 5 == 0) + (997 % 5 == 0),integer,,,,,0,calculator,4
+706478,89671fb0aafa3721f099be2eb3d084291bb061f7e2cb0c205e0975c1d9c35645,"Вираз: 290 // 10
+Формат: integer",17,False,2.683514225005638,ok,29,,290 // 10,integer,,,,,0,calculator,29
+70706a,a88d8b5bd4a57e443f085a1ca5e255736e1d507a9e878e91c1bd2623870819a6,"Вираз: 4300 / 100
+Формат: decimal",19,False,2.683514225005638,ok,43,,4300 / 100,decimal,,,,,0,calculator,43
+71074e,6cba302a206e609ea0f545f9ce065ed791958efd7f823e7fe0c22bbae2c1d9e8,"Вираз: a = 252 / 4  
+Формат: decimal",19,False,1.0190640750006423,ok,63,,a = 252 / 4,decimal,,,,,0,calculator,63
+723d82,4db11c80eac5f1be85750e94a6e088c6b4e3d59bf5fb48b693d02829c71b0d0d,"Вираз: round_school(2.521 * 1000, 0)  
+Формат: decimal",29,False,1.0190640750006423,ok,2521,,"round_school(2.521 * 1000, 0)",decimal,,,,,0,calculator,2521
+7244f7,0a4988d3d79840b64304b2941ffd40b820d8272f15dce08b7378c15a7a49653b,"Вираз: a = 98 / 0.4  
+Формат: decimal",20,False,1.0190640750006423,ok,245,,a = 98 / 0.4,decimal,,,,,0,calculator,245
+731258,cf5b46d1e86e5d6c2aa303f652f4839b1893f033169a17b57445f5d1eba87574,"Вираз: mean(48, 47, 56, 53)  
+Формат: decimal",27,False,1.0190640750006423,ok,51,,"mean(48, 47, 56, 53)",decimal,,,,,0,calculator,51
+74bf58,066512d114c610bb91b37fed6157afd5be2082c7a858a477ae81be6b27134ea4,"Вираз: 496 - 147  
+Формат: integer",19,False,0.8745266250043642,ok,349,,496 - 147,integer,,,,,0,calculator,349
+75595a,f980fae1a25b7a54e624f76764aafbb5136eebe8ddd9262bc9913e27f364637e,"Вираз: a = 168 / 4  
+Формат: integer",19,False,0.8745266250043642,ok,42,,a = 168 / 4,integer,,,,,0,calculator,42
+76542d,d099fc31a85cde9a7fab38f899a6ef667c9dbfef8b2c87befd093e1a4c44f61a,"Вираз: 207 / 10  
+Формат: decimal",18,False,0.8745266250043642,ok,20.7,,207 / 10,decimal,,,,,0,calculator,20.7
+77342c,8732f8f5fdf8188398c6f5c4ebe7bda5d4b8037923808c990fecffcae6d65f70,"Вираз: 26.93 - 10.1  
+Формат: decimal",22,False,0.8745266250043642,ok,16.83,,26.93 - 10.1,decimal,,,,,0,calculator,16.83
+77d74e,a643e8ac3a9763d9fea0cd4a93576ad8bb14695b39e516790733fe7a00cbd62f,"Вираз: 5.688 * 10  
+Формат: decimal",20,False,2.584210325003369,ok,56.88,,5.688 * 10,decimal,,,,,0,calculator,56.88
+7879e9,061755b3bacb1f9e37805475418142111a5a91e67a5099348b0605b4b8e09acd,"Вираз:  
+a = 12 * 3  
+b = a + 29  
+b  
+
+Формат: integer",32,False,2.584210325003369,ok,65,,"a = 12 * 3
+b = a + 29
+b",integer,,,,,0,calculator,65
+790edb,e680e20d00b7ba8d1d7ded6a9065fea4db3970632aff7b38b9d58677a217981a,"Вираз: (707 % 3 == 0) + (612 % 3 == 0) + (817 % 3 == 0) + (268 % 3 == 0) + (334 % 3 == 0) + (427 % 3 == 0) + (106 % 3 == 0) + (324 % 3 == 0)  
+Формат: integer",105,False,2.584210325003369,ok,2,,(707 % 3 == 0) + (612 % 3 == 0) + (817 % 3 == 0) + (268 % 3 == 0) + (334 % 3 == 0) + (427 % 3 == 0) + (106 % 3 == 0) + (324 % 3 == 0),integer,,,,,0,calculator,2
+7b0dc7,6c2eea8a463ae72a7eef9fd95bd484efa9d17d082cf97689698a51ee608596f4,"Вираз: 54 - 8 * 3  
+Формат: integer",19,False,2.584210325003369,ok,30,,54 - 8 * 3,integer,,,,,0,calculator,30
+7c57ae,61911493c833975c70d56c160ad82d0afe4c2dbba099c377fb8e3f4cb12a3eda,"Вираз: gcd(70, 56)  
+Формат: integer",19,False,2.2193719249989954,ok,14,,"gcd(70, 56)",integer,,,,,0,calculator,14
+7d0248,10d85666061cd06831afd5091d60eb05cc39234e02431f94c3b43096bfe81f61,"Вираз: 22 + 3 * 3  
+Формат: integer  
+
+Пояснення:  
+1. Спочатку виконуємо множення: 3 × 3 = 9.  
+2. Додаємо результат до 22: 22 + 9 = 31.  
+
+Вираз: 22 + 3 * 3  
+Формат: integer",90,False,2.2193719249989954,ok,31,,22 + 3 * 3,integer,,,,,0,calculator,31
+7d7f7f,a0cf02554930655f19484440320c9aa3ef7c7495b4506a2aab767f216f2699f9,"Вираз: a = 90 / 3  
+Формат: integer",18,False,2.2193719249989954,ok,30,,a = 90 / 3,integer,,,,,0,calculator,30
+7e7bd5,074f4057a4f183aae0108cdfe982e209c38b85d790daa66f53e9be184ed15025,"Вираз: gcd(42, 60)
+Формат: integer
+
+Вираз: a = 42
+b = 60
+c = gcd(a, b)
+d = a // c
+Формат: integer",53,False,2.2193719249989954,ok,7,,"a = 42
+b = 60
+c = gcd(a, b)
+d = a // c",integer,,,,,0,calculator,7
+7ec9cb,49ef1bef2252d88d334b9f0a82880928e7046d8c1824383e78d7cc2aaacf8676,"Вираз: a = 34 // 3  
+Формат: integer",18,False,1.0710168500008876,ok,11,,a = 34 // 3,integer,,,,,0,calculator,11
+802ed0,3d0e34df940160818db16b6dc397448b773b57974c37b9f1fdcabf36121fa9e9,"Вираз: (130 / 25) * 100  
+Формат: integer",24,False,1.0710168500008876,ok,520,,(130 / 25) * 100,integer,,,,,0,calculator,520
+80ab2e,949766e50bd47381a345a605b8275341aac9deb88aebcb0dae77e4c347659131,"Вираз: a = 83 // 3  
+Формат: integer",18,False,1.0710168500008876,ok,27,,a = 83 // 3,integer,,,,,0,calculator,27
+81b477,89c8fd2ea7b1f00a2faaeea3ff60bcb0ce141b2b51371b7cd656726622b38204,"Вираз: mean(45, 50, 43, 48, 34)  
+Формат: decimal",31,False,1.0710168500008876,ok,44,,"mean(45, 50, 43, 48, 34)",decimal,,,,,0,calculator,44
+8234ef,babda90d78f640b19bc26c6ec17800579bdf2b87bdcde84e7254164be3f3ad74,"Вираз: 59 * 24  
+Формат: integer",17,False,2.404448150002281,ok,1416,,59 * 24,integer,,,,,0,calculator,1416
+82438d,09767992c873ea0becf1270176e630e79f535e6ba4a56fb2d949a12c63f01765,"Вираз: a = 34  
+b = 748  
+b / a  
+Формат: integer",28,False,2.404448150002281,ok,22,,"a = 34
+b = 748
+b / a",integer,,,,,0,calculator,22
+82fc5b,1e50933219b27a5046e76dd3aab4dd0253df55bd7f854b1873babbc5d2095925,"Вираз: a = 64 / 4  
+Формат: integer",18,False,2.404448150002281,ok,16,,a = 64 / 4,integer,,,,,0,calculator,16
+836fe7,eefb05089e6f5fc0ef2d7aad5a27e67cbf949f42c5fb003c0a417943a1b71e30,"Вираз: 48 + 12 * 8  
+Формат: integer  
+
+Пояснення:  
+1. Спочатку виконуємо множення: 12 × 8 = 96.  
+2. Додаємо 48 до отриманого результату: 48 + 96 = 144.  
+
+Вираз: 48 + 12 * 8  
+Формат: integer",99,False,2.404448150002281,ok,144,,48 + 12 * 8,integer,,,,,0,calculator,144
+83f713,90ec18ce245276a04dc14281bbe358fe78b9e77200aedaa8ee3077b605688191,"Вираз: round_school(774802, -2)  
+Формат: integer",24,False,0.9618307999990066,ok,774800,,"round_school(774802, -2)",integer,,,,,0,calculator,774800
+845074,bc116aa43ce35a7d73d3d66f946fadc081ce7a1a847b1da3c2b0ae65ae44fb2d,"Вираз: 8.9 + 2.1  
+Формат: decimal",19,False,0.9618307999990066,ok,11,,8.9 + 2.1,decimal,,,,,0,calculator,11
+84a94d,6adae8fefeec4ddbf5062d682d21c43272c12dcca8135070fe68bdf18fc62941,"Вираз: 848 - 531  
+Формат: integer",19,False,0.9618307999990066,ok,317,,848 - 531,integer,,,,,0,calculator,317
+84d9ab,d90e34fc9f3f4b42f48dd7c8530d0485b737f678d875e13e6f13902f38577097,"Вираз: 2036 / 4  
+Формат: integer",18,False,0.9618307999990066,ok,509,,2036 / 4,integer,,,,,0,calculator,509
+858508,68d32d9408e3a2d52fd25dddbdc5eb936857d3b6c04927f7abedc72efe4d9225,"Вираз: 52 * 8  
+Формат: integer",16,False,1.6212097000025096,ok,416,,52 * 8,integer,,,,,0,calculator,416
+8586ab,f28c76616bb6d9306203eb4bca6ba40b9e3b16931495ff3fbc49df562a15ac15,"Вираз: gcd(45, 54)
+Формат: integer
+
+Вираз: a = 45 // gcd(45, 54)
+b = 54 // gcd(45, 54)
+b
+Формат: integer",60,False,1.6212097000025096,ok,6,,"a = 45 // gcd(45, 54)
+b = 54 // gcd(45, 54)
+b",integer,,,,,0,calculator,6
+85bed1,2bc34fbe1cc960cc10cb39ee14c0f8c9c3a3ef8c0265278669e6f3f83c8de432,"Вираз: 147 - 18 * 7  
+Формат: integer",21,False,1.6212097000025096,ok,21,,147 - 18 * 7,integer,,,,,0,calculator,21
+864889,e203b8ecf2e026fa5b84132bd0726d46c43d25cbcb8fab25e0302da68cd29661,"Вираз: a = 4 * 100
+b = a + 100
+b
+Формат: integer",29,False,1.6212097000025096,ok,500,,"a = 4 * 100
+b = a + 100
+b",integer,,,,,0,calculator,500
+8658a0,07dfde45c82c31db493df80ce8300d12ecb67ee1f6a1823dd72204807a951032,"Вираз: x = 255 + 264  
+Формат: integer",21,False,0.9642594500037376,ok,519,,x = 255 + 264,integer,,,,,0,calculator,519
+88615e,72daa759bfc6a49844e380bae8ac3368ddfde8c0a0a10d553e27e53849cb4d4c,"Вираз: a = 3  
+b = 12  
+b / a  
+Формат: integer",26,False,0.9642594500037376,ok,4,,"a = 3
+b = 12
+b / a",integer,,,,,0,calculator,4
+89be9c,5c4d56e86d5699ece1f6c901015af8c800735f3529d8be50fe31f92ead5f6cae,"Вираз: 886 + 815  
+Формат: integer",19,False,0.9642594500037376,ok,1701,,886 + 815,integer,,,,,0,calculator,1701
+8aaaf2,baff913d347611ac297f6bb1805e0f4cf7cf63de84c31ac57f75f7b96592f7e3,"Вираз: 65 % 3  
+Формат: integer",16,False,0.9642594500037376,ok,2,,65 % 3,integer,,,,,0,calculator,2
+8b23f0,f38125e19e943738e0ff3ff74055b8b5a150bb5f3d217abdb63a20235887d26f,"Вираз: 12**2 + 40  
+Формат: integer",19,False,2.177345725001942,ok,184,,12**2 + 40,integer,,,,,0,calculator,184
+8df5db,7bf6e045d9e6dce14f3d5d19664d2ec0503e3d556b4a6c83d7165d37e56e7700,"Вираз: gcd(30, 72)
+Формат: integer
+
+Вираз: a = 30
+b = 72
+c = gcd(a, b)
+d = a // c
+Формат: integer
+
+Вираз: a = 30
+b = 72
+c = gcd(a, b)
+d = a // c
+Формат: integer",88,False,2.177345725001942,ok,5,,"a = 30
+b = 72
+c = gcd(a, b)
+d = a // c",integer,,,,,0,calculator,5
+8dfe3a,61ca3cc56b67bc050bf320c14a59d7963a44d0c6eaf755029eae09721d503bac,"Вираз: round_school(37669, -2)  
+Формат: integer",23,False,2.177345725001942,ok,37700,,"round_school(37669, -2)",integer,,,,,0,calculator,37700
+8e09d8,1e1238b94e9af8fb0a9f1096830bc5e3b2c3e37dd97717d15f51f35d86efa566,"Вираз: linear(1, 21, 466)  
+Формат: integer",23,False,2.177345725001942,ok,445,,"linear(1, 21, 466)",integer,,,,,0,calculator,445
+8ff59c,9d17350245d2f554f971fb8ad53a6f4f5cc3cad2e6ef4fef5e15bc138bde2c17,"Вираз: round_school(599659, -2)  
+Формат: integer",24,False,2.4036538250002195,ok,599700,,"round_school(599659, -2)",integer,,,,,0,calculator,599700
+914fe8,76312d27e6366bb197d2507249be320503137dd6d483e0736943f86ac2129bbd,"Вираз: 15 + 9 * 8  
+Формат: integer  
+
+Пояснення:  
+1. Спочатку виконуємо множення: 9 × 8 = 72.  
+2. Додаємо 15 до отриманого результату: 15 + 72 = 87.  
+
+Вираз: 15 + 9 * 8  
+Формат: integer",95,False,2.4036538250002195,ok,87,,15 + 9 * 8,integer,,,,,0,calculator,87
+9297d6,2d4baa26972d5d5afb865fe5cac1fe14ac18acf116e32737b83a0c1c55e1bf9f,"Вираз: 411 * 56  
+Формат: integer",18,False,2.4036538250002195,ok,23016,,411 * 56,integer,,,,,0,calculator,23016
+93a83c,831babc5e908c322aca3c5abb7e91c60deb0578a757f3b7cf3888bdd77521f46,"Вираз: mean(23, 14, 20)  
+Формат: decimal",23,False,2.4036538250002195,ok,19,,"mean(23, 14, 20)",decimal,,,,,0,calculator,19
+94996a,b9b16e0eff9ac56f851534d42d889d9431a8d79d3864a02705ab99bd0fda0d83,"Вираз: (250 % 3 == 0) + (453 % 3 == 0) + (603 % 3 == 0) + (449 % 3 == 0) + (517 % 3 == 0) + (658 % 3 == 0) + (376 % 3 == 0) + (221 % 3 == 0)  
+Формат: integer",105,False,2.526231324998662,ok,2,,(250 % 3 == 0) + (453 % 3 == 0) + (603 % 3 == 0) + (449 % 3 == 0) + (517 % 3 == 0) + (658 % 3 == 0) + (376 % 3 == 0) + (221 % 3 == 0),integer,,,,,0,calculator,2
+959807,899485a1597705fd2489aff29c526d77b426a305a04de1f7291bca6cf6a10d44,"Вираз: lcm(15, 10)  
+Формат: integer",19,False,2.526231324998662,ok,30,,"lcm(15, 10)",integer,,,,,0,calculator,30
+9604bf,c48332d3f73aaa8a8012adff70d9177a450c945ed30887385a9bb17248a10c2a,"Вираз: 15.16 - 7.5  
+Формат: decimal",21,False,2.526231324998662,ok,7.66,,15.16 - 7.5,decimal,,,,,0,calculator,7.66
+97e625,a217de878e1bec73e4f70e59cc5747dd85a4df41874b417c3b5912443665942b,"Вираз: linear(7, 0, 203)  
+Формат: integer",22,False,2.526231324998662,ok,29,,"linear(7, 0, 203)",integer,,,,,0,calculator,29
+98bc7f,e0da05863218ee228155c5fb9cd6474fd9ccb03f850f17c012aa0c817906b967,"Вираз: (574 % 5 == 0) + (979 % 5 == 0) + (548 % 5 == 0) + (434 % 5 == 0) + (407 % 5 == 0) + (450 % 5 == 0) + (765 % 5 == 0) + (520 % 5 == 0)  
+Формат: integer",105,False,2.575005750004493,ok,3,,(574 % 5 == 0) + (979 % 5 == 0) + (548 % 5 == 0) + (434 % 5 == 0) + (407 % 5 == 0) + (450 % 5 == 0) + (765 % 5 == 0) + (520 % 5 == 0),integer,,,,,0,calculator,3
+9a6aa6,9bff0e765850a2511cbc7a27e373643566396cec31d711098214abc132c0ab5c,"Вираз: lcm(20, 28)  
+Формат: integer",19,False,2.575005750004493,ok,140,,"lcm(20, 28)",integer,,,,,0,calculator,140
+9b3be0,dd263f601b1ceb5a4a9e09408ad3beecccb4ab21c22fa0a1719338d2781616ee,"Вираз: gcd(112, 42)  
+Формат: integer",20,False,2.575005750004493,ok,14,,"gcd(112, 42)",integer,,,,,0,calculator,14
+9c6396,fbeee97bc374a7902c1dc53a9a24e936b44cf1cadbb51debea086274a057ef8a,"Вираз: Fraction(926, 1000)
+Формат: fraction",21,False,2.575005750004493,ok,463/500,,"Fraction(926, 1000)",fraction,,,,,0,calculator,463/500
+9d6cd5,ebe4b90cf0bf34df02feb5104c7d13bf3178c0bdd3f89125696d383b75b0d23f,"Вираз: gcd(70, 80)  
+Формат: integer",19,False,0.9942769749977742,ok,10,,"gcd(70, 80)",integer,,,,,0,calculator,10
+9f8abc,785aec00f8a81cdfe96b1b846f52a1d3b6d864b8ef64d1250a417b8b28f708f4,"Вираз: 2**3 + 26  
+Формат: integer",18,False,0.9942769749977742,ok,34,,2**3 + 26,integer,,,,,0,calculator,34
+a0aaaa,e32c4cd745e0cb9231c9a622093a796968483864d38f3478d90aa382aef2e15a,"Вираз: round_school(5500 / 100, 0)
+Формат: integer",26,False,0.9942769749977742,ok,55,,"round_school(5500 / 100, 0)",integer,,,,,0,calculator,55
+a0bda4,6ff7b9d4a3f392ebbd7d2b8941565d026b79713d89d5d5967dfaae5ca84c1460,"Вираз: a = 140 // gcd(140, 200)  
+Формат: integer",28,False,0.9942769749977742,ok,7,,"a = 140 // gcd(140, 200)",integer,,,,,0,calculator,7
+a0ff79,7f0749afb6b61adc7995087a60b7b028b1670f2a483c39a2cff3b2314ba3d7a1,"Вираз: mean(2, 9, 13)  
+Формат: decimal",21,False,0.941928550004377,ok,8,,"mean(2, 9, 13)",decimal,,,,,0,calculator,8
+a23b7a,2aa7c05dff5166718ac63956c75ad7aab838061b256b45b350fcd74ab58aff6d,"Вираз: a = 290 / 10  
+Формат: integer",20,False,0.941928550004377,ok,29,,a = 290 / 10,integer,,,,,0,calculator,29
+a41f7a,4fb3f271e0729ad6939024ded88bdc133b0a85b2a685506aa6fdd487cfdead71,"Вираз: 23.15 - 16.6  
+Формат: decimal",22,False,0.941928550004377,ok,6.55,,23.15 - 16.6,decimal,,,,,0,calculator,6.55
+a4e03f,dd4736437799fdd4c27857036654b85e4ee9471c544199b6af1c2864607209e5,"Вираз: 169 * 49  
+Формат: integer",18,False,0.941928550004377,ok,8281,,169 * 49,integer,,,,,0,calculator,8281
+a509ce,35ec6aee382f52761f32d2b0a68dba01e3e773fdfa27693dce8d9285b96636f2,"Вираз: (94 + 81) // 7  
+Формат: integer",21,False,1.1679168999980902,ok,25,,(94 + 81) // 7,integer,,,,,0,calculator,25
+a55020,08ca508d44da8342924b0863d2c83106c04096a3459ce28d58c998bcf15830a4,"Вираз: 42 * 1000
+Формат: integer
+
+Вираз: 42 * 1000
+Формат: integer",36,False,1.1679168999980902,ok,42000,,42 * 1000,integer,,,,,0,calculator,42000
+a5dc58,1880f889a83d629093a9fc4789e707402ed15f9bbde1bf2f6270f3b857379625,"Вираз: 260 * 96  
+Формат: integer",18,False,1.1679168999980902,ok,24960,,260 * 96,integer,,,,,0,calculator,24960
+a7d833,de792e69d5e08d3b630b9586bf2f85aa516808fd62568d530d542177b9a1b230,"Вираз: 776 + 716  
+Формат: integer",19,False,1.1679168999980902,ok,1492,,776 + 716,integer,,,,,0,calculator,1492
+a97fee,3354b1fc634694be301fc2e04913dc91ac48158bb7776bde6ff88088919aa4e2,"Вираз: 2709 / 3  
+Формат: integer",18,False,0.8449226499942597,ok,903,,2709 / 3,integer,,,,,0,calculator,903
+a981dd,3db607a6cd13d3d41eabc71307c9ad3f1c924af72529e19c6ca4788670657e35,"Вираз: (183 % 11)
+Формат: integer",18,False,0.8449226499942597,ok,7,,(183 % 11),integer,,,,,0,calculator,7
+a9f530,cfe6ad96d59672cbf8e3c4a6dc47cb4a06139373d8162ad53c474eebc266b98f,"Вираз: 807 + 757  
+Формат: integer",19,False,0.8449226499942597,ok,1564,,807 + 757,integer,,,,,0,calculator,1564
+abae35,b61f26b8b27b045b8a09975580a10890c8d45288d32615ded556a11475515793,"Вираз: a = 264 // 11  
+Формат: integer",20,False,0.8449226499942597,ok,24,,a = 264 // 11,integer,,,,,0,calculator,24
+ac6856,8ac8fd761c686610792fbef632125d2f4aa44767fafe67baa0a720ce7035d968,"Вираз: round_school(604.7 / 10, 1)
+Формат: decimal",26,False,1.4076679499994498,ok,60.5,,"round_school(604.7 / 10, 1)",decimal,,,,,0,calculator,60.5
+ad2996,3ce10a9ca2173dcce65b3219dc3f3ffaa8f4d64388fa70935f4ba7d2e5010102,"Вираз: lcm(8, 36)  
+Формат: integer",18,False,1.4076679499994498,ok,72,,"lcm(8, 36)",integer,,,,,0,calculator,72
+aea3ba,3f0ead18ec22828792d264f5d3004f72449625e3585de05d671d4308311d364c,"Вираз: x = 266 + 80  
+Формат: integer",20,False,1.4076679499994498,ok,346,,x = 266 + 80,integer,,,,,0,calculator,346
+aebf78,bc4781284a6cb69d869fb9f588bca8645bdee8f2a671b57dacdc39023790eb78,"Вираз: (3 * 1000) + 479  
+Формат: integer  
+
+Вираз: (3 * 1000) + 479  
+Формат: integer",49,False,1.4076679499994498,ok,3479,,(3 * 1000) + 479,integer,,,,,0,calculator,3479
+af2c91,0e2e58c39668755432c21290f19e8de5b3378f8158d1acd1072058ff43d2a96a,"Вираз: a = 31  
+b = 8  
+c = a * b  
+Формат: integer",28,False,1.3386275500015472,ok,248,,"a = 31
+b = 8
+c = a * b",integer,,,,,0,calculator,248
+b21e45,18354093e8024a90363454e8bfcb92f87a10a22fa659a3e5d086d29dd12e89be,"Вираз: a = 47 // 6  
+b = a  
+c = b  
+d = a % 6  
+e = c + d  
+Формат: decimal",43,False,1.3386275500015472,ok,8,,"a = 47 // 6
+b = a
+c = b
+d = a % 6
+e = c + d",decimal,,,,,0,calculator,8
+b2ef16,91f76921a0e49e1ed691723425d20cd426f7d0972171077380518549c13d7677,"Вираз: (16 * 100 + 5)
+Формат: integer
+
+Вираз: (16 * 100 + 5)
+Формат: integer",42,False,1.3386275500015472,ok,1605,,(16 * 100 + 5),integer,,,,,0,calculator,1605
+b33a09,eb5280f817479e927d16d4c54e66c31baaf253c1ecdc86b0b45f223fbed3503e,"Вираз: sqrt(144)  
+Формат: integer",16,False,1.3386275500015472,ok,12,,sqrt(144),integer,,,,,0,calculator,12
+b3eff5,80d11b8ccde4481392663387ff7233f3df18d40897e83d95337001c7c61ca995,"Вираз: 795 * 0.2  
+Формат: decimal",19,False,0.8712605250038905,ok,159,,795 * 0.2,decimal,,,,,0,calculator,159
+b464c5,d912abe86ea25413dbab28fd2112356b5b9676e3bc5cb2d663e967ec126d5fcf,"Вираз: 139 + 483  
+Формат: integer",19,False,0.8712605250038905,ok,622,,139 + 483,integer,,,,,0,calculator,622
+b46ef0,44952d1e648356e524e814aa1e1d7e962c3a7029d2beaf123465fd0c5c16b27f,"Вираз: 14.96 - 4.9  
+Формат: decimal",21,False,0.8712605250038905,ok,10.06,,14.96 - 4.9,decimal,,,,,0,calculator,10.06
+b5828d,b25866f7ba2eb416292a744b433e557913830818f0c2a2d7b17bc4abeb6c4b00,"Вираз: lcm(40, 64)  
+Формат: integer",19,False,0.8712605250038905,ok,320,,"lcm(40, 64)",integer,,,,,0,calculator,320
+b5ab3e,d94530f38331a2450e87ef5c29364d0fdf8ed4381c50ed00ef7baee0e6685f5b,"Вираз: lcm(6, 16)  
+Формат: integer",18,False,0.82821580000018,ok,48,,"lcm(6, 16)",integer,,,,,0,calculator,48
+b5fc68,ebf7f2fb44d6004cab94084ffc339e252ed9cbe1a4803f27775cebded8834116,"Вираз: 2.8 + 9.5  
+Формат: decimal",19,False,0.82821580000018,ok,12.3,,2.8 + 9.5,decimal,,,,,0,calculator,12.3
+b870e4,e0115da4479c646e4714b5ab08d90cced83ed8b5965cbc5eea635092baba45eb,"Вираз: 9.4 + 8.6  
+Формат: decimal",19,False,0.82821580000018,ok,18,,9.4 + 8.6,decimal,,,,,0,calculator,18
+b88fb0,bd1d49458c68f0ce55df54bf604e2f4710da3524d6412896528864cc4fbfd211,"Вираз: 24 * 3  
+Формат: integer",16,False,0.82821580000018,ok,72,,24 * 3,integer,,,,,0,calculator,72
+b89aa4,6a98c0a15e71c84d5c3a239049b41a09919860f8f6f785b128571cfe638bfda1,"Вираз: 26.11 - 13.3  
+Формат: decimal",22,False,0.8710246749978978,ok,12.81,,26.11 - 13.3,decimal,,,,,0,calculator,12.81
+b9e511,83bfbb97fe677e12ad9aac991f3fbd266258dbe48d46c153556559246f9514e8,"Вираз: 22.31 - 12.4  
+Формат: decimal",22,False,0.8710246749978978,ok,9.91,,22.31 - 12.4,decimal,,,,,0,calculator,9.91
+baea42,6c0c6aaea251f2d8b3ae52bbaf9969cc94738ea7ec762084b725c0686423a070,"Вираз: 39 * 60  
+Формат: integer",17,False,0.8710246749978978,ok,2340,,39 * 60,integer,,,,,0,calculator,2340
+bcc1a9,c813b3947643f4e449905578a1e70246c88275a8858cdecad2d5e469ea69d896,"Вираз: 96 * 52  
+Формат: integer",17,False,0.8710246749978978,ok,4992,,96 * 52,integer,,,,,0,calculator,4992
+bd0b9c,49099876bf945edf012fae53997064c655f59d13c991ad1d2b28053b5d3baf2a,"Вираз: gcd(60, 72)  
+Формат: integer",19,False,1.134815899997193,ok,12,,"gcd(60, 72)",integer,,,,,0,calculator,12
+bea757,9335648200b7feea40b70fe4cdd3b0b646f43567563cb84eb436bf9e9237ec97,"Вираз: linear(6, 0, 180)
+Формат: integer",21,False,1.134815899997193,ok,30,,"linear(6, 0, 180)",integer,,,,,0,calculator,30
+bf04b7,95ee151935f8768c5b33b8278666a16efce5ff82e9083602d983c3f2767a8329,"Вираз:  
+a = 4 * 25  
+b = a - 3  
+b  
+
+Формат: integer",31,False,1.134815899997193,ok,97,,"a = 4 * 25
+b = a - 3
+b",integer,,,,,0,calculator,97
+bf3fc9,79e448337a5420c9e95a4f059041ca788571bd48293cddd22d6b19db6a5ff112,"Вираз:  
+a = 599  
+b = 416  
+c = a - b  
+
+Формат: integer",33,False,1.134815899997193,ok,183,,"a = 599
+b = 416
+c = a - b",integer,,,,,0,calculator,183
+c1611e,d2bff23f8d5e937883fd44ca950e09901120a0070f0a4fd7103355279f51ee1f,"Вираз: 21 * 100 // 10
+Формат: integer",21,False,1.108338875004847,ok,210,,21 * 100 // 10,integer,,,,,0,calculator,210
+c1e61f,54e97ef8708f769e32dd15046f796a95fc5829e3dc9c875553df8e66e7555fe6,"Вираз: 17 * 1000
+Формат: integer",18,False,1.108338875004847,ok,17000,,17 * 1000,integer,,,,,0,calculator,17000
+c32fb1,306fd26fd10bbcbe9ef6fcff36c3aa1a0b9a22bb7904ede217abe469d23bc15c,"Вираз:  
+a = 12 * 16  
+b = a - 64  
+b  
+
+Формат: integer",33,False,1.108338875004847,ok,128,,"a = 12 * 16
+b = a - 64
+b",integer,,,,,0,calculator,128
+c44de1,b60d65f545051f33f091e4bd9b328b2e8c07b1a28da17031be2b3b5460cad31b,"Вираз: 20020 / 5  
+Формат: integer",19,False,1.108338875004847,ok,4004,,20020 / 5,integer,,,,,0,calculator,4004
+c4d433,a0a22518416e1cf16c56431a4e958244ad0b3d06e34b24897ee746862f7955b2,"Вираз: x = 10 * 20  
+Формат: integer",19,False,0.8488963499985402,ok,200,,x = 10 * 20,integer,,,,,0,calculator,200
+c5c428,e5f8149e517bb4af561625e47b64d7f156b0317b7962797242202d9afc479cc2,"Вираз: (13 * 60) + 9  
+Формат: integer",21,False,0.8488963499985402,ok,789,,(13 * 60) + 9,integer,,,,,0,calculator,789
+c6653c,7a7e4ea4c0706d9c8e4a87a0cd629d8f8da3d356baa11fec1fd151bb09aed965,"Вираз: a = 52 // 9  
+Формат: integer",18,False,0.8488963499985402,ok,5,,a = 52 // 9,integer,,,,,0,calculator,5
+c6b667,3fff033d8921cd5aa56bf6f320d54218fe779d7301e05ece4be4ce6efa3e645f,"Вираз: 50 * 1000
+Формат: integer",18,False,0.8488963499985402,ok,50000,,50 * 1000,integer,,,,,0,calculator,50000
+c6c8cf,62088366b9a65b6182add6e0fe1e15ee0a35f2f53191c4cbb6397f5e07ce8488,"Вираз:  
+a = 208  
+b = a - 118  
+c = b - 61  
+c  
+
+Формат: integer",40,False,1.2488833500028704,ok,29,,"a = 208
+b = a - 118
+c = b - 61
+c",integer,,,,,0,calculator,29
+c73c8f,1048b78d613fc5fb602445c11b8c16ab489e095f36b42d57e099df98e6659d72,"Вираз: 4 ** 2  
+Формат: integer",15,False,1.2488833500028704,ok,16,,4 ** 2,integer,,,,,0,calculator,16
+c846f7,437d8dc6d267c448a8a1bf63d84f3f5dd834a16c356d0f1b0c4bcc0dda9d59a2,"Вираз: lcm(16, 10)  
+Формат: integer",19,False,1.2488833500028704,ok,80,,"lcm(16, 10)",integer,,,,,0,calculator,80
+cabe9d,c23e90128dd5c37f29ab5f002601c0f8761d27c62b06fb945e871857c9b7d118,"Вираз: 6 * 60  
+Формат: integer",16,False,1.2488833500028704,ok,360,,6 * 60,integer,,,,,0,calculator,360
+cb07fc,835970359ad2d0664d26c11ea4b9033ebee4794d60e7e7acd1ac0d80a6bd428d,"Вираз: a = 76 * 6  
+b = 110 * 6  
+c = a + b  
+Формат: integer",36,False,2.5358084499966935,ok,1116,,"a = 76 * 6
+b = 110 * 6
+c = a + b",integer,,,,,0,calculator,1116
+ccd2fa,ccf37ab136c78310d99cfed56e9c2e180020409603f1fae799b2ab467b27edcc,"Вираз: (290 % 2 == 0) + (581 % 2 == 0) + (336 % 2 == 0) + (875 % 2 == 0) + (429 % 2 == 0) + (956 % 2 == 0) + (743 % 2 == 0) + (781 % 2 == 0)  
+Формат: integer",105,False,2.5358084499966935,ok,3,,(290 % 2 == 0) + (581 % 2 == 0) + (336 % 2 == 0) + (875 % 2 == 0) + (429 % 2 == 0) + (956 % 2 == 0) + (743 % 2 == 0) + (781 % 2 == 0),integer,,,,,0,calculator,3
+cce719,28c35fe5d7beb508717fd5dec99048c04a1505fc5ce4dabc672562d20e241e24,"Вираз: round_school(500996, -2)  
+Формат: integer",24,False,2.5358084499966935,ok,501000,,"round_school(500996, -2)",integer,,,,,0,calculator,501000
+cd7276,88d8ee11b00f668614d28f47fae325eb214507dbf9bc96bd5155a09bc9259fca,"Вираз: a = 18  
+b = 36  
+b / a  
+Формат: decimal",27,False,2.5358084499966935,ok,2,,"a = 18
+b = 36
+b / a",decimal,,,,,0,calculator,2
+cd926f,a0c9cff7c723949f61d00a10f35debafc63d5320ac8b104c44f2bd0ba2ceb985,"Вираз: gcd(45, 120)
+Формат: integer
+
+Вираз: a = 45 // gcd(45, 120)
+b = 120 // gcd(45, 120)
+b
+Формат: integer",64,False,1.7102284749998944,ok,8,,"a = 45 // gcd(45, 120)
+b = 120 // gcd(45, 120)
+b",integer,,,,,0,calculator,8
+cda984,82ac3456cae8f3d2b3f771abe4fb32ca81f0ddd0c5a34427bf4d732d1d5eeb62,"Вираз: (8 * 21) + (11 * 40)  
+Формат: integer",26,False,1.7102284749998944,ok,608,,(8 * 21) + (11 * 40),integer,,,,,0,calculator,608
+ce1075,e5db99793665fa6355872df906a52e4dc506c8a345846fb26bf2c75bebf0abb1,"Вираз: 6.3 + 5.9  
+Формат: decimal",19,False,1.7102284749998944,ok,12.2,,6.3 + 5.9,decimal,,,,,0,calculator,12.2
+ce2eda,1d56d91fe2ede4facf2ab728e64be5070b6848c23ff4b54c7d9310c9a85fe99a,"Вираз: 760 * 0.4  
+Формат: decimal",19,False,1.7102284749998944,ok,304,,760 * 0.4,decimal,,,,,0,calculator,304
+cf69ce,ec988c1b7f43f8c93d687d88bf70153091cb51f832ab6b37e4a938aaa89af098,"Вираз: a = 4 // gcd(4, 12)  
+Формат: integer",23,False,0.8931622750023962,ok,1,,"a = 4 // gcd(4, 12)",integer,,,,,0,calculator,1
+d0b638,357e796cc7a741d2199644d7e314cadb792461208ad6b41bc3ce32f7abff147c,"Вираз: 606 / 2  
+Формат: integer",17,False,0.8931622750023962,ok,303,,606 / 2,integer,,,,,0,calculator,303
+d325ec,31a2e34ee8ea2d42141048b658ed7c18acc02c45276cf80cbdb5e64b45617ed6,"Вираз: gcd(60, 75)  
+Формат: integer",19,False,0.8931622750023962,ok,15,,"gcd(60, 75)",integer,,,,,0,calculator,15
+d371a2,943605523f46cf07edb013528f9842c5507a6d8ae0141a6f8a2903cef90f6dd4,"Вираз: round_school(737, -2)  
+Формат: integer",21,False,0.8931622750023962,ok,700,,"round_school(737, -2)",integer,,,,,0,calculator,700
+d3ff77,19286285e70984b86f71606730bb5fb863ed3fdf76018729a56d246fc969588b,"Вираз: 56 * 1000
+Формат: integer
+
+Вираз: 56 * 1000
+Формат: integer",36,False,1.1482798750002985,ok,56000,,56 * 1000,integer,,,,,0,calculator,56000
+d3fff0,16ea32e0d2834cca5427f95f62bc5a8bf45c0129ffda1b82bb04c3cebbc17efb,"Вираз: round_school(7.277 / 100, 2)  
+Формат: decimal",28,False,1.1482798750002985,ok,0.07,,"round_school(7.277 / 100, 2)",decimal,,,,,0,calculator,0.07
+d43cc5,2d1a80c5bb2ab8057189f36db07d8bde7ce7d74090514e62f7530f411e9e4eee,"Вираз: 63 * 35  
+Формат: integer",17,False,1.1482798750002985,ok,2205,,63 * 35,integer,,,,,0,calculator,2205
+d4e520,e754d4f0cb1b9cf6c1307ef8073a106ce8af5803deee1f2b8a2ea3f379c1d896,"Вираз: 1236 / 6  
+Формат: integer",18,False,1.1482798750002985,ok,206,,1236 / 6,integer,,,,,0,calculator,206
+d51560,9943998c2c410d308f8795b31942fe484e3b20a3d3b48768fc916a0a695f2872,"Вираз: (12 * 60) + 52  
+Формат: integer",22,False,2.544309525001154,ok,772,,(12 * 60) + 52,integer,,,,,0,calculator,772
+d6986e,2db418d7b89195c1877ac4f2ab3a3a704b7430973ee5c737560f7b89b6f08421,"Вираз: linear(1, 379, 811)  
+Формат: integer",24,False,2.544309525001154,ok,432,,"linear(1, 379, 811)",integer,,,,,0,calculator,432
+d884d5,88593240fa0fdc55867a82cce0e45cbf5f608ffce1b4ca95da6cbd37e03aa252,"Вираз: (753 % 5 == 0) + (942 % 5 == 0) + (665 % 5 == 0) + (182 % 5 == 0) + (431 % 5 == 0) + (669 % 5 == 0) + (196 % 5 == 0) + (332 % 5 == 0)  
+Формат: integer",105,False,2.544309525001154,ok,1,,(753 % 5 == 0) + (942 % 5 == 0) + (665 % 5 == 0) + (182 % 5 == 0) + (431 % 5 == 0) + (669 % 5 == 0) + (196 % 5 == 0) + (332 % 5 == 0),integer,,,,,0,calculator,1
+db813e,36445125cd96ece138a653247f10347119f8f94ba80148d186673d4bff8f7010,"Вираз: 332 - 105  
+Формат: integer",19,False,2.544309525001154,ok,227,,332 - 105,integer,,,,,0,calculator,227
+dc6438,8412b0b03bfcbf3d35b9b737919c5bae41cf1b0ce7446b227e38c175619db96e,"Вираз: gcd(12, 48)
+Формат: integer
+
+Вираз: a = 12 // gcd(12, 48)
+b = 48 // gcd(12, 48)
+c = a / b
+Формат: decimal",64,False,2.5261172000027727,ok,0.25,,"a = 12 // gcd(12, 48)
+b = 48 // gcd(12, 48)
+c = a / b",decimal,,,,,0,calculator,0.25
+dd6131,59e66c7ba878170a7cd093cf94d358f4c32882505ccd2b9645801fbd4190d101,"Вираз: lcm(64, 24)  
+Формат: integer",19,False,2.5261172000027727,ok,192,,"lcm(64, 24)",integer,,,,,0,calculator,192
+dd9a7e,4f83360bd849731d630b770095d5048dd1c6af0e67b0eefcb8034ca74d9b3af7,"Вираз: (159 % 2 == 0) + (622 % 2 == 0) + (772 % 2 == 0) + (415 % 2 == 0) + (732 % 2 == 0) + (699 % 2 == 0) + (395 % 2 == 0) + (645 % 2 == 0)  
+Формат: integer",105,False,2.5261172000027727,ok,3,,(159 % 2 == 0) + (622 % 2 == 0) + (772 % 2 == 0) + (415 % 2 == 0) + (732 % 2 == 0) + (699 % 2 == 0) + (395 % 2 == 0) + (645 % 2 == 0),integer,,,,,0,calculator,3
+ded258,556c9a45e02194cc17194564ef304d3e6257168f4213a3cf2a313cacae45cb19,"Вираз: 9.55 - 5.9  
+Формат: decimal",20,False,2.5261172000027727,ok,3.65,,9.55 - 5.9,decimal,,,,,0,calculator,3.65
+e0ce74,fa523552ffc4386b329511cfda08555600b3bd8314155ddbc1d2251cf4bc4369,"Вираз: 25 * 10
+Формат: integer",16,False,1.2800740750026307,ok,250,,25 * 10,integer,,,,,0,calculator,250
+e1dfff,8446bf8c89cce95194468ef026a37c3bb1bcf1dd0690f821354ab25ed8c496e4,"Вираз: 5624 / 8  
+Формат: integer",18,False,1.2800740750026307,ok,703,,5624 / 8,integer,,,,,0,calculator,703
+e2cbbb,63d970d03146563d99e26d2936d80cd7b1bff54a791f138b1081d078982058d1,"Вираз: 739 + 656  
+Формат: integer",19,False,1.2800740750026307,ok,1395,,739 + 656,integer,,,,,0,calculator,1395
+e2f01c,524e03bcbec0c8498838923a269e2ec61b9925e3afe4111bbc29c0707031a7ff,"Вираз: a = 79 // 9  
+b = a  
+c = b  
+d = a % 9  
+e = c + d  
+Формат: decimal",43,False,1.2800740750026307,ok,16,,"a = 79 // 9
+b = a
+c = b
+d = a % 9
+e = c + d",decimal,,,,,0,calculator,16
+e32159,f082a983256340f52bad62cca2b884e898ab623fcc7aaf5d98fe5910f6092516,"Вираз: x = 248 + 66  
+Формат: integer",20,False,1.262757149997924,ok,314,,x = 248 + 66,integer,,,,,0,calculator,314
+e38161,83bcc1f25324632458e9c91c71223bbf8dcef98e43dd5d815312b8d9c790a21a,"Вираз:  
+a = 898  
+b = a - 197  
+c = b - 231  
+c  
+
+Формат: integer",41,False,1.262757149997924,ok,470,,"a = 898
+b = a - 197
+c = b - 231
+c",integer,,,,,0,calculator,470
+e4a698,1a53c938f0ef751a46bfa3c5c62baf5cba9452cb0c167a5f6675811176864369,"Вираз:  
+a = 448  
+b = 339  
+c = a - b  
+
+Формат: integer",33,False,1.262757149997924,ok,109,,"a = 448
+b = 339
+c = a - b",integer,,,,,0,calculator,109
+e4e7dc,06ddec0a34787043cd050ccb1412e3fdf2ad1dd1aab035698d6e1edc21574fb2,"Вираз: a = 603 + 105  
+Формат: integer",21,False,1.262757149997924,ok,708,,a = 603 + 105,integer,,,,,0,calculator,708
+e58af8,237f21b6399bf07790be9ead9aa809a1daefa73dbf6c22a18355b6c4b8f95994,"Вираз: round_school(99432, -2)  
+Формат: integer",23,False,0.9341314749981393,ok,99400,,"round_school(99432, -2)",integer,,,,,0,calculator,99400
+e5eab8,aadffce27ff08d80cc28f779fd2ae6e526ab0ba68b755b62f8c609cd59e4a74b,"Вираз: linear(14, 0, 378)  
+Формат: integer",23,False,0.9341314749981393,ok,27,,"linear(14, 0, 378)",integer,,,,,0,calculator,27
+e6b3e0,e589c04a8d252c6af6bd72d2dcacc2ffbab9de8b152d71b7bf3437a4a3207ea9,"Вираз: a = 8 // gcd(8, 24)  
+Формат: integer",23,False,0.9341314749981393,ok,1,,"a = 8 // gcd(8, 24)",integer,,,,,0,calculator,1
+e6f1cf,0230ba1e4b5c210c52e8e6f6975fd1ca7d192d762942830d9ca1aa731564bda0,"Вираз: 54416 / 8  
+Формат: integer",19,False,0.9341314749981393,ok,6802,,54416 / 8,integer,,,,,0,calculator,6802
+e858e7,34f699545dcc127017e9ff7f834aaf0ef54d7361953309cff565ad1a8fcca50c,"Вираз: mean(12, 16, 10, 6)  
+Формат: decimal",26,False,0.9878180999949109,ok,11,,"mean(12, 16, 10, 6)",decimal,,,,,0,calculator,11
+e87c72,e51d45218caf8cae3f7429fd1a5cfbca1e5e9510b3adc817080afe34ac2a71e4,"Вираз: round_school(780 * 0.05, 2)  
+Формат: decimal",27,False,0.9878180999949109,ok,39,,"round_school(780 * 0.05, 2)",decimal,,,,,0,calculator,39
+ea01b4,a9db8b6958173fb9f6a41f6d549f0f87bc8c91014750e416cb7acae2e2a47c29,"Вираз: a = 124 + 319  
+Формат: integer",21,False,0.9878180999949109,ok,443,,a = 124 + 319,integer,,,,,0,calculator,443
+ea1468,1e81ccb99593eaf04b2ebfa1f612913120dd1ec761fdc9f84f445dc69f119aa4,"Вираз: (12 * 60) + 24  
+Формат: integer",22,False,0.9878180999949109,ok,744,,(12 * 60) + 24,integer,,,,,0,calculator,744
+eb436d,894b331e20f82cb0b82488e7b1d4bce49498906f22dacf1d24f20e71afcf66a0,"Вираз: a = 149 // 12  
+Формат: integer",20,False,0.8521368500005337,ok,12,,a = 149 // 12,integer,,,,,0,calculator,12
+eb461d,5a08c71adedbe49ff042106d56c65ee4472e8a0edeb91671eea4cee87d68c1fa,"Вираз: 17000 / 1000
+Формат: decimal",21,False,0.8521368500005337,ok,17,,17000 / 1000,decimal,,,,,0,calculator,17
+ecbf31,40b9b67c1f44b70c0e4ba2ca1611d2a60e568c9ee0747790c4c24b92b49fe1ea,"Вираз: 92 % 3  
+Формат: integer",16,False,0.8521368500005337,ok,2,,92 % 3,integer,,,,,0,calculator,2
+ed1d9d,3e3cc9db7b694f6457b79b2c008792f8079d8bbacfb48de1f0e151d172b276ea,"Вираз: 797 + 755  
+Формат: integer",19,False,0.8521368500005337,ok,1552,,797 + 755,integer,,,,,0,calculator,1552
+edf178,fca7e4d08d4d10549ab2547bec2cd11a4797f87cac70c9abc9de992be58b944c,"Вираз: a = 3 * 1000 + 442  
+Формат: integer  
+
+Вираз: a = 3 * 1000 + 442  
+Формат: integer",51,False,1.4533501499972772,ok,3442,,a = 3 * 1000 + 442,integer,,,,,0,calculator,3442
+efa4f9,7f8c568371dbb4a11ab6eb03ba534d70f71bdb6d26767448fe991fd2f015d1e2,"Вираз: 740 - 495  
+Формат: integer",19,False,1.4533501499972772,ok,245,,740 - 495,integer,,,,,0,calculator,245
+f0248f,f5b7944b5c4b29e3a665486f799798040d87c5258111df396fa03d1e3eacaca0,"Вираз: 4**2 - 6  
+Формат: integer",17,False,1.4533501499972772,ok,10,,4**2 - 6,integer,,,,,0,calculator,10
+f0437d,d75ce7f1a99a01540d6dc1bd271e548edbd1a3aa7b74e9926c90330a6d78d21f,"Вираз: a = 190 / 0.25  
+Формат: decimal",22,False,1.4533501499972772,ok,760,,a = 190 / 0.25,decimal,,,,,0,calculator,760
+f0b2a5,c2c9e1880d8e25217bdbd1599dddc01a68378fa16273a5f572fa3c22fe198b44,"Вираз: (250 % 9 == 0) + (317 % 9 == 0) + (243 % 9 == 0) + (612 % 9 == 0) + (948 % 9 == 0) + (352 % 9 == 0) + (420 % 9 == 0) + (729 % 9 == 0)
+Формат: integer",104,False,2.4975275750039145,ok,3,,(250 % 9 == 0) + (317 % 9 == 0) + (243 % 9 == 0) + (612 % 9 == 0) + (948 % 9 == 0) + (352 % 9 == 0) + (420 % 9 == 0) + (729 % 9 == 0),integer,,,,,0,calculator,3
+f20baa,db16f320e32121040cb82e77a12e27921d819528d88b2e29987a584d9f35d8e1,"Вираз: x = 272 + 275  
+Формат: integer",21,False,2.4975275750039145,ok,547,,x = 272 + 275,integer,,,,,0,calculator,547
+f2ca86,9422a692f1fd64c05751e3f07bf22631a2c2ae45f8c1d27147396807885b9ace,"Вираз: linear(14, 0, 434)  
+Формат: integer",23,False,2.4975275750039145,ok,31,,"linear(14, 0, 434)",integer,,,,,0,calculator,31
+f4039d,f4e57897acf55ec094cae672bae0a3a213cddcbedd2ef6ef5cf4d847472a6fa2,"Вираз: round_school(21816, -2)  
+Формат: integer",23,False,2.4975275750039145,ok,21800,,"round_school(21816, -2)",integer,,,,,0,calculator,21800
+f4e2ea,571620ee8d221fc5af96a36b87831bf2f70f30ae8ba6a2e0682d9109c5ce8041,"Вираз: 8.6 + 8.9  
+Формат: decimal",19,False,0.8863806999943336,ok,17.5,,8.6 + 8.9,decimal,,,,,0,calculator,17.5
+f54cd1,276c8229913675ee266fabca4ed935e1d82a0f0efc31d492722f80bcea2c6def,"Вираз: round_school(27457, -2)  
+Формат: integer",23,False,0.8863806999943336,ok,27500,,"round_school(27457, -2)",integer,,,,,0,calculator,27500
+f59d39,bbfdf53d540d70a1720375ef7c97f311c3ff9d0b39eb14a4f6e5459d8125bea4,"Вираз: round_school(118, -1)  
+Формат: decimal",21,False,0.8863806999943336,ok,120,,"round_school(118, -1)",decimal,,,,,0,calculator,120
+f655f7,b7cce9d0ca70504ec9831b61d4d67e36b043ecaf2f15de1cc8dd0d4a573f5f3e,"Вираз: 36 * 10
+Формат: integer",16,False,0.8863806999943336,ok,360,,36 * 10,integer,,,,,0,calculator,360
+f69e75,f37ddf7db651da1c2e5551b9e8ffbcdc51e2591b525214a01d4aab6f12e3df0e,"Вираз: 3**5 - 9  
+Формат: integer",17,False,0.9072377250049612,ok,234,,3**5 - 9,integer,,,,,0,calculator,234
+f7a366,85493b944546768b6e8f2531fd49660f42e29d52c8f9ff6f7336987e9be40833,"Вираз: round_school(906647, -2)  
+Формат: integer",24,False,0.9072377250049612,ok,906600,,"round_school(906647, -2)",integer,,,,,0,calculator,906600
+f85e9b,75a8266b64b7fb243672ce4064c5c9ee56ca509d721ed8f5be8e04b8d57d58bd,"Вираз: 468 * 64  
+Формат: integer",18,False,0.9072377250049612,ok,29952,,468 * 64,integer,,,,,0,calculator,29952
+f87437,c0e321e2d72f1cdd04060abe4550b4ca941f17afade6df3d4a2081ee65897a56,"Вираз: linear(9, 0, 63)
+Формат: integer",20,False,0.9072377250049612,ok,7,,"linear(9, 0, 63)",integer,,,,,0,calculator,7
+fa0d5d,9ae32368875faa6ca447c3ece58d54449e366bb35087b10f4a3e3dfbc0652137,"Вираз: Fraction(103, 100)
+Формат: fraction",20,False,0.8507090749990311,ok,103/100,,"Fraction(103, 100)",fraction,,,,,0,calculator,103/100
+faa13e,42945fde8f680bb083c1bcae1a32d813e135a5252a4f8836f9555a76b1e0ddec,"Вираз: 27921 / 3  
+Формат: integer",19,False,0.8507090749990311,ok,9307,,27921 / 3,integer,,,,,0,calculator,9307
+fad0eb,48a0557ce16c32dfeead93220dabca75624b151dd3d5519f451a496a2d843bee,"Вираз: 21.98 - 3.2  
+Формат: decimal",21,False,0.8507090749990311,ok,18.78,,21.98 - 3.2,decimal,,,,,0,calculator,18.78
+fadb89,eac6c3539a3ab5bc1d06036a7eb79f2eda6d43a0a961ccb671401fbddb5fb2a3,"Вираз: 268 + 392  
+Формат: integer",19,False,0.8507090749990311,ok,660,,268 + 392,integer,,,,,0,calculator,660
+ff5c37,4cc7540a0d35f8459505a2a7de3fb8f7af4c3dc2ab5b44587a2ef5bf8e0f55af,"Вираз: (478 % 5 == 0) + (608 % 5 == 0) + (845 % 5 == 0) + (274 % 5 == 0) + (962 % 5 == 0) + (338 % 5 == 0) + (775 % 5 == 0) + (925 % 5 == 0)  
+Формат: integer",105,False,4.687297099997522,ok,3,,(478 % 5 == 0) + (608 % 5 == 0) + (845 % 5 == 0) + (274 % 5 == 0) + (962 % 5 == 0) + (338 % 5 == 0) + (775 % 5 == 0) + (925 % 5 == 0),integer,,,,,0,calculator,3
+ffb95f,f470b1358ad976b8b29df1fa81ca26c1de835277f3476d9eaa23a6db72b4eed3,"Вираз: 6 * 9 * 12  
+Формат: integer",19,False,4.687297099997522,ok,648,,6 * 9 * 12,integer,,,,,0,calculator,648

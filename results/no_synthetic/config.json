@@ -1,0 +1,15 @@
+{
+  "rule": "only examples whose task statement is from train",
+  "curriculum": [
+    {
+      "replay": 0.7142857142857143,
+      "error": 0.14285714285714288,
+      "tool": 0.14285714285714288
+    },
+    {
+      "replay": 0.4666666666666666,
+      "error": 0.26666666666666666,
+      "tool": 0.26666666666666666
+    }
+  ]
+}

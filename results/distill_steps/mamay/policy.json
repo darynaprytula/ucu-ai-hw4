@@ -1,0 +1,7 @@
+{
+  "chosen_epoch": 3,
+  "dev_greedy": 0.9426229508196722,
+  "dev_calculator": 0.9508196721311475,
+  "calculator": true,
+  "rule": "calculator check kept if dev accuracy is not lower"
+}
