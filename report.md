@@ -1,13 +1,13 @@
 ---
-title: Homework 1 -- Your Title Here
-author: John Doe
+title: Homework 4 -- Ukrainian School Math with Small LLMs
+author: Daryna Prytula
 course: Artificial Intelligence · UCU
-date: 2026-10-12
+date: 2026-12-13
 ---
 
 ## Introduction
 
-Write your report here using regular **Markdown**. This text is an example — replace it.
+У завданні потрібно було навчити Gemma-3-4B-it і MamayLM-Gemma-3-4B-IT розв'язувати українські текстові задачі з математики за 5 клас, метрикою для цього була точність після нормалізації відповіді. У трейні було 1 526 задач з відповідями, кроками розв'язання та типовими помилками учнів, у тесті – 3 561 задача, всі разом вони охоплюють 29 навичок.
 
 ## Method
 
